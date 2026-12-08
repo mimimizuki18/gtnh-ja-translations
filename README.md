@@ -18,6 +18,7 @@ GT New Horizons 2.9.0 用の日本語化ファイル一式です。
 | IC2 | 未訳の追加 |
 | Twist Space Technology (TST) 0.8.0 | 全訳 |
 | Programmable Hatches 0.2.1p7 | 全訳（説明文の一部は jar への追加が必要。下記参照） |
+| [123Technology](https://github.com/CallmeSHaobe/123Technology) 2.2.1.4 | 全訳＋クエストライン（GTNH には同梱されていない追加MOD。入れていなければ何も起きません） |
 
 `load/GregTech[ic2]/lang/en_US.lang` と `load/Twist Space Technology[gtnhcommunitymod]/lang/en_US.lang` は、
 NEI の「翻訳しない（英語表示）」モードで英語名が正しく出るようにするための英語ファイルです。
@@ -49,6 +50,9 @@ powershell -ExecutionPolicy Bypass -File programmable-hatches\install-ph-ja.ps1 
 - GTNH のバージョンが違うと、キーのずれで一部が英語になったり、古い表記が残ったりします。
 - 公式の日本語訳が更新された場合、このパックの内容が古くなることがあります。
 - 誤訳や抜けを見つけたら Issue で教えてください。
+- 123Technology などの GT アドオンを、このパックを入れる前に日本語設定で起動していた場合、機械の名前と説明が
+  `.minecraft/GregTech_ja_JP.lang` に英語のまま保存されていることがあります。ゲームを閉じて、そのファイルから
+  該当する機械の `S:gt.blockmachines.<機械ID>.tooltip`（と `.tooltip_secondary`）の行を消すと、説明は次回起動時に日本語で作り直されます。
 
 ## ライセンス
 

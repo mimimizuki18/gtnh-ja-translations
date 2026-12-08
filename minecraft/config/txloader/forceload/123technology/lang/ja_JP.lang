@@ -1,0 +1,1833 @@
+# 123Technology 2.2.1.4 日本語訳
+
+# Speaking Stone
+ote.tn.speaking_stone=語る石
+ote.speaking_stone.tooltip=右クリックでGUIを開きます。放送半径1ブロックにつき1 EU/tを消費します。
+ote.speaking_stone.builtin_failed=語る石はこのストリームを再生できませんでした。内蔵デコーダーは暗号化されていないMPEG-TS/AAC-LCのHLSメディアプレイリストのみ対応です。他のソースにはFFmpegが必要な場合があります。
+ote.speaking_stone.cnr1=中国の声（CNR）
+ote.speaking_stone.cnr2=CNR 経済ラジオ
+ote.speaking_stone.cnr4=CNR 音楽ラジオ
+ote.speaking_stone.cctv_news=CCTV-13 ニュース（音声のみ）
+ote.speaking_stone.bbc_radio_one=BBC Radio 1（イギリス）
+ote.speaking_stone.fip=FIP（フランス）
+ote.speaking_stone.france_culture=France Culture
+ote.speaking_stone.abc_classic=ABC Classic（オーストラリア）
+ote.speaking_stone.gui.presets=放送局プリセット
+ote.speaking_stone.gui.presets.domestic=中国の放送局
+ote.speaking_stone.gui.presets.international=海外の放送局
+ote.speaking_stone.gui.presets.back=戻る
+ote.speaking_stone.now_playing_unavailable=ライブ放送
+ote.speaking_stone.gui.stream_url=ストリームURL
+ote.speaking_stone.gui.stream_url.help=欄の外をクリックで適用。マルチプレイでのカスタムURLにはクライアント側の許可が必要です。
+ote.speaking_stone.gui.broadcast_on=放送: 有効
+ote.speaking_stone.gui.broadcast_off=放送: 無効
+ote.speaking_stone.gui.radius=半径（ブロック）
+ote.speaking_stone.gui.cost=%s EU/t
+ote.speaking_stone.gui.status_active=状態: 放送中
+ote.speaking_stone.gui.status_idle=状態: 放送していません
+ote.speaking_stone.gui.now_playing=再生中: %s
+ote.speaking_stone.gui.now_playing.none=再生中: -
+ote.speaking_stone.ffmpeg_failed=語る石はFFmpegを起動できませんでした。設定された実行ファイルのパスを確認してください。
+ote.speaking_stone.stream_failed=語る石はストリームを読み込めませんでした。URLと接続を確認してください。
+ote.speaking_stone.audio_failed=語る石は音声を出力できませんでした。オーディオデバイスを確認してください。
+
+# Common machine structure hints
+oth.hint.any_input_bus=任意の入力バス
+oth.hint.any_output_bus=任意の出力バス
+oth.hint.any_input_hatch=任意の入力ハッチ
+oth.hint.any_output_hatch=任意の出力ハッチ
+oth.hint.any_energy_hatch=任意のエネルギーハッチ
+oth.hint.any_muffler_hatch=任意のマフラーハッチ
+oth.hint.any_dynamo_hatch=任意のダイナモハッチ
+oth.hint.front_bottom=前面の下
+oth.hint.heat_proof_casing=耐熱機械筐体
+oth.hint.heating_coils=加熱コイル（上位コイルを含む）
+oth.hint.two_middle_layers=中央の2層
+oth.hint.any_bottom_casing=最下層の任意の筐体
+oth.hint.top_middle=最上段の中央
+oth.hint.fluid_outputs_bottom=液体出力、最下層の任意の筐体
+oth.hint.pollution_gases_top=汚染ガス（CO2/CO/SO2）、最上層の任意の筐体
+oth.hint.pollution_scales_muffler=汚染ガスの出力量はマフラーハッチのTierに応じて変わります
+oth.hint.any_plastic_concrete=任意のプラスチックコンクリート
+oth.hint.input_bus=入力バス
+oth.hint.output_bus=出力バス
+oth.hint.fluid_input_hatch=液体入力ハッチ
+oth.hint.energy_hatch=エネルギーハッチ
+oth.tooltip.author=作者:
+ote.cm.mtc.0=1 - マフラー、エネルギー、アイテム/液体の入出力ハッチ: 熱処理機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+
+# Drone platform
+item.SuicideDronePig.name=PIG 自爆ドローン
+item.SuicideDroneAngelica.name=アンジェリカ 自爆ドローン
+item.SuicideDroneNuclear.name=PIG 自爆ドローン（グレー核塗装）
+item.SuicideDroneNvidia.name=PIG 自爆ドローン（黒NVIDIA塗装）
+ote.drone.tooltip.pig=標準のP-1G塗装
+ote.drone.tooltip.angelica=アンジェリカ仕様
+death.attack.droneBlast=%1$sは%2$sの爆発に巻き込まれた
+ote.drone.tooltip.nuclear=放射能マーク入りのグレー塗装
+ote.drone.tooltip.nvidia=緑のNVIDIAロゴ入りの黒塗装
+ote.tn.drone_launch_platform=「ランセット」級 自爆ドローン発射台
+ote.tt.drone_launch_platform=若者たちの究極兵器 - OTHドローン発射台
+ote.tm.drone_launch_platform.0=ドローンアイテムを消費して座標を攻撃、またはこのディメンションのドローンダウンリンクを自動で狙います
+ote.drone.gui.target=手動ターゲット（現在のディメンション）
+ote.drone.gui.coordinate_selector=座標セレクター
+ote.drone.gui.coordinate_selector.help=このディメンションで記録したEnder IOの座標セレクターを入れると、その座標をコピーし連続発射を解除します。セレクターは消費されません。
+ote.drone.gui.mode.coordinates=モード: 座標
+ote.drone.gui.mode.downlink=モード: ダウンリンク狙い
+ote.drone.gui.mode.help=自動: このディメンション内で16～4096ブロック離れた、最も近い読み込み済みのGTドローンダウンリンクを、所有者に関係なく攻撃します。手動座標は無視されます。目標がなければアイテムは消費されません。切り替えると解除されます。障害物回避はありません。
+ote.drone.gui.enabled=連続発射: オン
+ote.drone.gui.disabled=連続発射: オフ
+ote.drone.gui.help=目標と発射速度を入力して欄から離れ、有効にしてください。5秒ごとにドローンを1機使います。編集すると発射が解除されます。
+ote.drone.gui.speed=速度 km/h
+ote.drone.gui.speed.help=50～300 km/h、初期値200。20 TPSで1ブロック＝1メートルとして計算。動力巡航時の対気速度も決まります。
+ote.drone.info.1=物理的な入力バスのみ。電力不要。5秒ごとに1回発射
+ote.drone.hint.input_bus=任意の堅牢な鋼の機械筐体（A）
+ote.drone.info.rail_length=設計図のスタック数でレールの区画数（7～64）が決まります。固定の先端と末端で2ブロック追加。全長: 9～66。
+ote.drone.info.2=爆発の威力: PIG 4、アンジェリカ 8。爆発はブロックを破壊します。
+ote.drone.info.3=コントローラーの正面方向へ射出され、プロペラ推力と翼の揚力で飛行を維持します。
+ote.drone.info.4=前方の発射経路を空けておいてください。障害物回避はありません。飛行中は経路周辺と目的地のチャンクが自動で読み込まれます。
+entity.123technology.entitySuicideDrone.name=自爆ドローン
+
+# Machine names
+ote.tn.imba=IMBA 電気高炉
+
+# Rocket assembly workshop
+ote.tm.nasa.0=統合ロケット組立工房
+ote.tm.nasa.1=ある種の「アイテム」を素早く製造します。責任を持って使ってください。
+ote.tm.nasa.2=標準では損失のあるオーバークロックを使います。T8設計図チップで完全オーバークロックが解放されます。
+ote.tm.nasa.3=専用ハッチに設計図チップを入れるとレシピが解放され、稼働できるようになります。
+ote.tm.nasa.4=稼働中は、組立中のアイテムがコントローラーの右側の発射台に表示されます。
+ote.tm.nasa.5=「遅れているというレッテルを月の裏側まで投げ捨てろ！」
+otht.cm.nasa.0=1 - エネルギーハッチ、入出力バス、入出力ハッチ、設計図チップハッチ1つを指定の筐体位置に設置。構造プレビューを参照。
+
+# Machine status
+ote.computer.chat.wireless.enabled=ワイヤレスモードを有効にしました
+ote.computer.chat.wireless.disabled=ワイヤレスモードを無効にしました
+ote.bin.chat.processing_time=現在の処理時間: %s tick
+otht.machine.mode.unknown=不明なモード %s
+
+# Recipe display
+oth.recipe.eio.anySoulVial=任意のソウルバイアル
+oth.recipe.eio.anySpawner=任意のスポナー
+oth.recipe.eio.boundSpawner=束縛されたスポナー
+oth.recipe.main.formerNineInOne=これはかつて九合一でした。
+oth.recipe.main.any256000Items=任意のアイテム各256,000個
+oth.recipe.main.anyItem=任意のアイテム
+oth.recipe.wetware.humanReplica=§b§n人間レプリカ-RK800-01
+oth.recipe.deepSeiko.unlockCondensate=機械アップグレード→ 凝縮物を解放
+oth.recipe.deepSeiko.condensateRequirement=凝縮物アダプターを4個消費
+oth.recipe.deepSeiko.naniteUpgrade=機械アップグレード→ スウォーム T%s→ T%s
+oth.recipe.deepSeiko.naniteRequirement=Tier %2$sのナノスウォームが%1$s個必要
+oth.recipe.deepSeiko.ultimateUpgrade=機械アップグレード→ 最終目標（総演算量 ×2）
+oth.recipe.deepSeiko.ultimateRequirement=UXV筐体 %s + 磁化ナノスウォーム %s + スターゲートプレート %s
+
+# Items and bee breeding
+oth.item.tallHatLaodeng.tooltip=動かぬ証拠
+oth.bee.mutation.activeMachineBelow=繁殖には下で稼働中のGT機械が必要
+
+#MetaItems
+MetaItemOTH.0.name=イリジオサマリウムの粉
+tt.123=§7IrOsSm☆
+MetaItemOTH.1.name=NeI合金の粉
+tt.nei=NeI
+MetaItemOTH.2.name=灰
+tt.snas=SnAs
+MetaItemOTH.3.name=青い犬のインゴット
+tt.dog=Dog
+MetaItemOTH.5.name=WTF THE SANB
+MetaItemOTH.6.name=§5カシミール基板
+MetaItemOTH.7.name=§5時空回路基板
+MetaItemOTH.8.name=§5パラドックス無効化装置
+MetaItemOTH.9.name=§5創世情報注入器
+MetaItemOTH.10.name=§5時空エネルギー受信器
+MetaItemOTH.11.name=§5カシミールフィン
+MetaItemOTH.12.name=§5超次元カシミール発生器
+MetaItemOTH.13.name=§a§lIsa粉砕ナノスウォーム
+MetaItemOTH.14.name=§7§lエーテル磁化ナノスウォーム
+MetaItemOTH.15.name=§4恩情
+MetaItemOTH.16.name=§5マイクロカシミール発生器
+MetaItemOTH.17.name=§5時空変態ハイブ
+MetaItemOTH.18.name=ファイナルプリズム
+MetaItemOTH.19.name=機械特異点
+MetaItemOTH.20.name=§7コズミックSoC
+MetaItemOTH.21.name=§5パラドックス無限SoC
+MetaItemOTH.22.name=§3ユニバーサルSoC
+oth.nac.board.plastic=プラスチック回路基板
+oth.nac.board.advanced_plastic=高度なプラスチック回路基板
+oth.nac.board.advanced=高度な回路基板
+oth.nac.exotic.processed_board=加工済みエキゾチック回路基板
+oth.nac.exotic.mainframe_casing=エキゾチック回路筐体
+oth.nac.exotic.resolver_array=エキゾチックもつれ解決アレイ
+oth.nac.exotic.oganesson_bolt=準安定オガネソンのボルト
+oth.nac.exotic.infinity_fine_wire=インフィニティの細いワイヤー
+oth.nac.exotic.kevlar_foil=ケブラーの箔
+oth.nac.exotic.astral_titanium_bolt=アストラルチタンのボルト
+MetaItemOTH.23.name=§5超長距離テレメトリーユニット
+MetaItemOTH.25.name=§4スライスした脳
+MetaItemOTH.26.name=§4封入したスライス脳
+MetaItemOTH.30.name=エキゾチックもつれ計算アレイ
+MetaItemOTH.31.name=エキゾチックもつれ解決アレイ
+MetaItemOTH.64.name=アンチモン星屑
+MetaItemOTH.65.name=原始レアアース触媒
+IsaMillModule.1.name=§aNeI合金粉砕複合体
+IsaMillModule.2.name=§aイリジオサマリウム合金粉砕複合体
+IsaMillModule.3.name=§cハイポジェン粉砕複合体
+IsaMillModule.4.name=§7エターナル粉砕複合体
+tt.boardCasimir=§aカシミールフィンを植え込める基板。外界とはほとんど相互作用しない。時空の果て？
+tt.boardTrans=§a過去、現在、未来、そして無限の可能性を内包する小さな空間。
+tt.capTrans=§a無限の記憶容量を持つチップ。時間がもたらすあらゆるパラドックスを、ひとつの時空に収められる。
+tt.dioTrans=§a多次元時空からの情報汚染を防ぐため、各時空は形成時に一方向の情報の流れを注入される。それこそが創世の唯一の光である。
+tt.energyHatchSpacetime=§a一般的な時空回路では、外部からのエネルギー入力でも限定的な演算が可能。
+tt.finCasimir=§a時空の基本単位にまで届く一対の微小なフィン。真空の量子の海から無尽蔵のエネルギーを汲み出せる。※真空崩壊に注意！
+tt.induTrans=§a通常の給電では超次元の限界を容易に突破できない。そのため、異なる時空へ同時に給電できる小型装置が必要となる。
+tt.beeISA=§7ナノスウォーム§aの究極形態…
+tt.beeMag=§6群れがざわめいている…
+tt.itemEnqing=§e§l光を宿す瞳…。§4§l太陽工場§e§lにレーザー光源を供給する
+tt.yellowPeach=§e黄桃草から育った。缶詰のように甘い。
+tt.yellowPeach.effect=§b満腹度を12回復し、30秒間§d移動速度上昇 V§bを付与する。
+tt.leCasimir=§a次元間の虚空にフィンを伸ばしてエネルギーを汲み出すモジュール式電源。高位の時空回路に欠かせない部品。
+tt.resTrans=§a封入された多次元時空生成装置。演算中に必要な大規模な時空アニーリングのための多次元時空基盤を提供する。
+tt.glassSingularity=§5§l「生命を溶かす虹を放て」
+tt.machineSingularity=§a§l手のひらサイズに圧縮された。
+tt.socCosmic=§4§o天の川の星の流れが天空に静止している、まるで§b§l§o凍りついた§4§oかのように…
+tt.socInf=§7§k//§9§l時間に生命を、歳月に文明を。§7§k//
+tt.socNor=§c§l万物は一つ…
+tt.transTrans=§a任意の封入空間内で距離と時間の制約を突破し、超次元通信を可能にする。
+tt.neiISA=NEIを確認…
+tt.IOS=123、愛してるよ
+tt.HYP=壊れない…
+tt.SPE=過去、現在、未来を粉砕する
+tt.brains=まだ脈打っている…
+tt.slicedBrains=我思う、ゆえに我あり。
+tt.wrapBrains=回路基板の中の脳は幸福なのだと想像しなければならない。
+tt.ani=アンチモン含有率99.8%
+
+#Tab
+itemGroup.tabothtech=とってもスゴいクリエイティブタブ ～123Technology
+
+#Normal Items
+item.sl.name.p0=ソーラーライター
+item.sl.name.p1=上級者専用
+tt.sl.0=光はすべての闇を払う
+tt.br.0=私はまだ生きているのか…？
+tt.br.1=私はかつて生きていたのか…？
+tt.br.2=我思う、ゆえに我あり。
+tt.br.3=まだ脈打っているようだ…
+tt.br.4=最初の脳は、どこから来たのだろう…？
+tt.br.5=こういうことをするには、それなりの代償を払わなければならないものだ。
+tt.lb.0=お腹いっぱいで満足
+tt.tst.0=§7ああTST、TSTよ、君がいれば人生は素晴らしく悩みなし～
+tt.ww.0=§b§lここはGTNH、Dream-Masterの言うことを聞け
+tt.690.0=§z§l一発で空母打撃群を壊滅
+tt.690.1=§4警告: 投げた者が責任を負う。大規模な爆発を引き起こす。
+item.itemZhangww.name=維維豆乳
+item.ingotHotDog.name=ホットドッグインゴット
+item.itemLeekBox.name=ニラ饅頭
+item.Dasima.name=Dasimaのツルハシ
+item.ShikanokoNoko.name=しかのこのこの特製武器
+otht.recipe.MegaIsaForge=§5§l§nIsa鍛造所 - 老登メーカー
+otht.recipe.OTEMegaQFT=§c§lディラック反転
+item.itemSunLighter.name=§c§oソーラーライター
+item.itemNukeThrowable.name=GTX690 戦術核グラフィックカード
+item.itemPoweredElytra.name=電動ブースト炭素繊維強化エリトラ
+tt.poweredElytra.boost=滑空中に前進キー（初期設定W）を押し続けると最大80ブロック/秒まで加速します。
+tt.poweredElytra.cost=加速には速度1ブロック/秒あたり10,000 EU/sを消費します。IV充電器を使ってください。
+item.itemLonginus.name=ロンギヌスの槍
+tt.longinus.throw=右クリックを0.5秒押し続けてから離すと投げます。槍を拾えば再び投げられます。
+tt.longinus.damage=命中時に1,000ダメージ。耐久無限。
+entity.123technology.entityLonginus.name=投げられたロンギヌスの槍
+death.attack.longinus=%1$sは%2$sのロンギヌスの槍に貫かれた
+death.attack.longinus.item=%1$sは%2$sの%3$sに貫かれた
+item.itemPositronCannon.name=陽電子砲
+tt.positron.charge=蓄積エネルギー
+tt.positron.use=右クリックを2秒押し続けると自動で発射します。途中で離すと中止。高速で幅の広いビームはエンティティとブロックを貫通し、起爆時に軌跡が消えます。
+tt.positron.cost=1発あたり100,000,000 EU。Tier 8（UV）の充電器が必要。クリエイティブでは無料。
+tt.positron.noEnergy=陽電子砲の発射には最低100,000,000 EUが必要です。
+item.itemRecord.name=§eイリジオサマリウムのレコード
+item.record.PRK_A.desc=普天堡電子楽団 - 攻撃戦だ
+item.record.PRK_B.desc=普天堡電子楽団 - 千里馬は駆ける
+item.record.EVA_A.desc=高橋洋子 - 残酷な天使のテーゼ
+item.record.EVA_B.desc=ARIANNE - Komm, süsser Tod（甘き死よ、来たれ）
+item.record.EVA_C.desc=CLAIRE - Fly Me To The Moon
+item.record.NGG_U.desc=Rick Astley - Never Gonna Give You Up
+item.itemTST.name=TSTの小さなバーガー
+item.TallHatLaodeng.name=白いクリスマス帽（老登用）
+item.BrainsHuman.name=§n人間の脳
+
+#Bee
+for.bees.species.weiwei=§c§m維維豆乳
+for.bees.species.gate=§b§mスターゲート
+for.bees.species.hyp=§4ハイポジェン
+for.bees.species.glas=ガラス
+for.bees.species.jiucai=ニラ饅頭
+for.bees.species.ironoth=鉄ブロック
+for.bees.species.chg=§a色付き§bガラス
+for.bees.species.shengxi=§d§n§l§o生気
+for.bees.species.enqing=§4§l恩情
+for.bees.species.grassoth=§a草
+oth.comb.hypogen=ハイポジェンの巣板
+oth.comb.chromaticglass=色彩ガラスの巣板
+oth.comb.glass=ガラスの巣板
+
+#Entities
+entity.123technology.Ayanami.name=綾波レイ
+entity.123technology.DogYellow.name=§e黄色い犬
+entity.123technology.CustomPlayer.name=§4自己複製体
+
+#Blocks
+tile.modelTallHat.name=白いクリスマス帽（ブロック）
+tile.modelAyanami.name=綾波レイ
+oth.ayanami.action.selected=綾波の動作: %s
+oth.ayanami.action.standing=立つ
+oth.ayanami.action.nod=うなずく
+oth.ayanami.action.look_around=見回す
+oth.ayanami.action.wave=手を振る
+oth.ayanami.dialogue.key=レイと話す
+oth.ayanami.dialogue.title=レイと話す
+oth.ayanami.dialogue.send=送信
+oth.ayanami.dialogue.entry=Enterで送信、Escで終了。
+oth.ayanami.action.awakening=覚醒
+oth.ayanami.interact.handoff_busy=レイは今は何も受け取れません。少し待ってください。
+oth.ayanami.interact.inventory_full=レイはこれ以上アイテムを持てません。
+oth.ayanami.interact.not_custodian=そのアイテムは別の人から預かったものです。
+oth.ayanami.interact.no_inventory_room=インベントリがいっぱいです。レイがアイテムを持ったままにします。
+oth.ayanami.speech.received=預かっておくわ。返してほしいときは言って。
+oth.ayanami.speech.returned=はい。あなたがくれたものよ。
+oth.ayanami.speech.arrival_wake=…ここは、どこ？
+oth.ayanami.speech.awakening=持っていた覚えはない。でも、手がどこに向かえばいいか知っている。
+oth.ayanami.speech.longinus_again=今度は、持ち方を覚えている。
+oth.ayanami.ambient.1=雨の音が近くなった。
+oth.ayanami.ambient.2=ここの夜は、思っていたより静か。
+oth.ayanami.ambient.3=帰り道は…こっちのはず。
+oth.ayanami.ambient.4=もうひとつ。明日聞くわ。
+oth.ayanami.action.strike=攻撃
+oth.ayanami.dialogue.idle=メッセージを入力してEnterを押してください。
+oth.ayanami.dialogue.settings=設定
+oth.ayanami.dialogue.close=閉じる
+oth.ayanami.dialogue.settings_loading=サーバー設定を読み込み中...
+oth.ayanami.dialogue.settings_denied=このプレイヤーはゲーム内設定を利用できません。
+oth.ayanami.dialogue.max_reply_chars=返答の最大文字数
+oth.ayanami.dialogue.error.reply_length_invalid=返答の長さは32～1800で入力してください。
+oth.ayanami.dialogue.usage_heading=トークン使用量 - 直近のチャットリクエスト
+oth.ayanami.dialogue.usage_last=入力 %s / 出力 %s / 合計 %s
+oth.ayanami.dialogue.usage_unavailable=使用量データがありません
+oth.ayanami.dialogue.endpoint=APIのベースURL（/v1）またはチャットエンドポイントのフルURL
+oth.ayanami.dialogue.history_you=あなた
+oth.ayanami.dialogue.history_rei=レイ
+oth.ayanami.dialogue.history_empty=まだ会話がありません。
+oth.ayanami.dialogue.model=モデル
+oth.ayanami.dialogue.model_presets=モデルプリセット
+oth.ayanami.dialogue.model_custom=カスタムID
+oth.ayanami.dialogue.reasoning_protocol=推論API
+oth.ayanami.dialogue.thinking_mode=思考
+oth.ayanami.dialogue.reasoning_effort=推論の強さ
+oth.ayanami.dialogue.reasoning_protocol_auto=自動判別
+oth.ayanami.dialogue.reasoning_protocol_none=追加フィールドなし
+oth.ayanami.dialogue.reasoning_protocol_deepseek=DeepSeek
+oth.ayanami.dialogue.reasoning_protocol_openai=OpenAI
+oth.ayanami.dialogue.thinking_mode_default=モデルの既定値
+oth.ayanami.dialogue.thinking_mode_off=オフ
+oth.ayanami.dialogue.thinking_mode_on=オン
+oth.ayanami.dialogue.reasoning_effort_default=モデルの既定値
+oth.ayanami.dialogue.reasoning_effort_minimal=最小
+oth.ayanami.dialogue.reasoning_effort_low=低
+oth.ayanami.dialogue.reasoning_effort_medium=中
+oth.ayanami.dialogue.reasoning_effort_high=高
+oth.ayanami.dialogue.reasoning_effort_xhigh=超高
+oth.ayanami.dialogue.reasoning_effort_max=最大
+oth.ayanami.dialogue.error.reasoning_unsupported=このモデルまたは推論APIは選択したオプションに対応していません。
+oth.ayanami.dialogue.error.output_budget=思考が出力の上限を使い切りました。推論の強さを下げてください。
+oth.ayanami.dialogue.error.provider_options=APIがリクエストを拒否しました。URL、モデルID、推論オプションを確認してください。
+oth.ayanami.dialogue.api_key=APIキー
+oth.ayanami.dialogue.api_key_configured=キー設定済み。空欄のままにすると維持されます。
+oth.ayanami.dialogue.api_key_missing=APIキーが設定されていません。
+oth.ayanami.dialogue.api_key_read_only=この接続ではゲーム内でAPIキーを設定できません。
+oth.ayanami.dialogue.api_key_hint=新しいキーを入力
+oth.ayanami.dialogue.enabled=外部AI
+oth.ayanami.dialogue.completion_tokens=max_completion_tokensを使う
+oth.ayanami.dialogue.option_on=オン
+oth.ayanami.dialogue.option_off=オフ
+oth.ayanami.dialogue.save=保存
+oth.ayanami.dialogue.settings_saving=保存中...
+oth.ayanami.dialogue.settings_saved=保存しました。
+oth.ayanami.dialogue.waiting=レイの返事を待っています...
+oth.ayanami.dialogue.privacy=返答は周囲に公開されます。会話でアイテムが渡ることがあります。
+oth.ayanami.dialogue.invalid_input=有効なメッセージを入力してください。
+oth.ayanami.dialogue.error.item_session=レイがアイテムを使う前に会話が終了しました。
+oth.ayanami.dialogue.error.item_busy=レイは手が離せません。少ししてから試してください。
+oth.ayanami.dialogue.error.item_missing=レイはこの会話のアイテムを見つけられませんでした。
+oth.ayanami.dialogue.error.item_changed=レイのアイテムが変わりました。もう一度頼んでください。
+oth.ayanami.dialogue.error.item_unsupported=そのアイテムまたはスロットはこの操作に対応していません。
+oth.ayanami.dialogue.error.item_not_allowed=このアイテムはサーバーでネイティブ使用が許可されていません。
+oth.ayanami.dialogue.error.item_requires_hold=このアイテムは右クリックの長押しと離す操作が必要です。
+oth.ayanami.dialogue.error.item_hook_denied=ゲームまたはMODがこのアイテムの使用をブロックしました。
+oth.ayanami.dialogue.error.item_hook_failed=ネイティブのアイテム使用に失敗しました。実際のプレイヤーや対象が必要なアイテムかもしれません。
+oth.ayanami.dialogue.error.item_no_effect=空中クリックでは効果がありませんでした。ブロックやエンティティを対象にする必要があるアイテムかもしれません。
+oth.ayanami.dialogue.error.item_interrupted=レイの右クリック長押しが中断されました。
+oth.ayanami.dialogue.error.item_unavailable=レイは今そのアイテム操作を行えません。
+oth.ayanami.dialogue.error.unavailable=会話が閉じられました。近づいてもう一度開いてください。
+oth.ayanami.dialogue.error.disabled=このサーバーでは外部AIが無効です。
+oth.ayanami.dialogue.error.configuration=サーバーのAI設定が不正です。
+oth.ayanami.dialogue.error.permission=外部AIを使えるのはサーバーのOPだけです。
+oth.ayanami.dialogue.error.length=メッセージは400文字までです。
+oth.ayanami.dialogue.error.empty=メッセージを入力してください。
+oth.ayanami.dialogue.error.cooldown=次のメッセージを送るまで少し待ってください。
+oth.ayanami.dialogue.error.busy=サービスが混み合っています。しばらくしてから試してください。
+oth.ayanami.dialogue.error.provider=AIリクエストに失敗しました。キー、モデル、ネットワークを確認してください。
+oth.ayanami.dialogue.error.key_channel=キーの保存には、ローカルホストか、暗号化された接続上の許可された管理者が必要です。
+oth.ayanami.dialogue.error.key_invalid=APIキーが不正です。空白や制御文字が含まれていないか確認してください。
+oth.ayanami.dialogue.error.key_storage=暗号化された認証情報を読み書きできませんでした。サーバー管理者に連絡してください。
+oth.ayanami.dialogue.error.npc_busy=レイは別のプレイヤーと話しています。
+oth.ayanami.dialogue.error.key_missing=サーバーにAPIキーが設定されていません。設定から追加してください。
+oth.ayanami.dialogue.error.settings_denied=サーバーのAPI設定を編集する権限がありません。
+oth.ayanami.dialogue.error.settings_invalid=有効なモデルと、クエリパラメーターのないAPI URLを使ってください。
+oth.ayanami.dialogue.error.settings_changed=サーバーのAPI設定が変更されました。もう一度送信してください。
+tile.modelAsuka.name=惣流・アスカ・ラングレー
+tile.AntimoniaStone.name=アンチモンの石
+tile.AntimoniaDirt.name=アンチモンの土
+tile.AntimoniaGrass.name=アンチモンの草ブロック
+tile.AntimoniaSand.name=アンチモンの砂
+tile.AquaRegia.name=王水
+tile.LCL.name=LCL
+
+#BW Generated
+fluid.FluidGalaxy.name=溶融銀河
+fluid.FluidVoid.name=虚空エントロピー流
+fluid.MoltenStar.name=溶融星屑
+fluid.FUELA.name=§d高オクタン超ナクアダロケット燃料
+fluid.FUELA_DE.name=§d使用済み高オクタン超ナクアダロケット燃料
+fluid.PromoterZPM.name=原子分離促進剤
+fluid.PromoterUEV.name=超次元プラズマ促進剤
+fluid.HCl10.name=スーパー塩酸
+fluid.HCl100.name=エクストリーム塩酸
+fluid.HCl1000.name=ストレンジ塩酸
+fluid.HCl10000.name=マジック塩酸
+fluid.HCl100000.name=ファイナル塩酸
+item.IrOsSm.name=イリジオサマリウム
+fluid.IrOsSm.name=イリジオサマリウム
+item.gunmu.name=§q観測可能なlog0 - 超理学ポリマー
+fluid.gunmu.name=§q観測可能なlog0 - 超理学ポリマー
+item.degunmu.name=§8観測不能なlog0 - 超理学ポリマー
+fluid.degunmu.name=§8観測不能なlog0 - 超理学ポリマー
+oth.tt.gunmu.name=§z§m§l--------------------------------
+bw.werkstoff.12320.name=イリジオサマリウム
+LCL=L.C.L
+
+#BartWorks Werkstoff material names
+Material.fluidgalaxy=溶融銀河
+Material.fluidvoid=虚空エントロピー流
+Material.moltenstar=溶融星屑
+Material.fuela=§d高オクタン超ナクアダロケット燃料
+Material.fuela_de=§d使用済み高オクタン超ナクアダロケット燃料
+Material.promoterzpm=原子分離促進剤
+Material.promoteruev=超次元プラズマ促進剤
+Material.hcl10=スーパー塩酸
+Material.hcl100=エクストリーム塩酸
+Material.hcl1000=ストレンジ塩酸
+Material.hcl10000=マジック塩酸
+Material.hcl100000=ファイナル塩酸
+Material.irossm=イリジオサマリウム
+
+#Galaxy
+otht.tier.0=アンチモン星
+planet.Antimonia=§oアンチモニア - アンチモン星
+planet.Ross123b=§oRoss123b - アンチモン・ロス
+star.starAntimonia=§0アンチモンホール
+solarsystem.antimoniaSystem=アンチモン星系
+death.attack.Acid=非科学的かもしれないが、%1$sは王水に殺された
+
+#Machine_ToolTips
+oth.tm.pollution=§c注意: 電源が落ちて「汚染を排出できません」と出る場合は、マフラーハッチを複数設置してみてください
+
+#Thaumonomicon
+tc.research_category.123technology=123Technology
+tc.research_name.OTH_PEACH_CAN_INFUSION=黄桃缶筐体の注入
+tc.research_text.OTH_PEACH_CAN_INFUSION=奶龍筐体を高価な黄桃缶筐体へと注入する
+tc.research_name.OTH_NAILONG_INFUSION=奶龍筐体の注入
+tc.research_text.OTH_NAILONG_INFUSION=ZPM機械筐体を真の奶龍筐体へと注入する
+tc.research_name.OTH_ABSTRACT_SANCTUM=奶龍聖域コントローラー
+tc.research_text.OTH_ABSTRACT_SANCTUM=三系統の魔術を一つの終端コントローラーへ鍛え上げる
+tc.research_page.OTH_ABSTRACT_SANCTUM.1=LuV機械筐体を核に、ガイアの魂、ブラッディ・イコリウム、未充填の血液注入ダイヤモンド、奶龍筐体を結びつけます。完成した奶龍聖域コントローラーは、注入、Botania、Blood Magicのレシピを引き受けて大量生産できます。
+tc.aspect.sechsieben=Sechsieben
+
+#Machine_Construction
+otht.con=構造の詳細
+
+#Machine_TT
+ote.tt.exc.0=時間コスト
+
+#Machine_Name
+ote.tn.mnio=究極圧縮メガ加工工場
+ote.tn.mifo=神聖Isa鍛造所
+ote.tn.inf=神格ワイヤレスエネルギーハッチ（123）
+ote.tn.leg=伝説ワイヤレスエネルギーハッチ（123）
+ote.tn.max=MAX 1,048,576A ワイヤレスエネルギーハッチ（123）
+ote.tn.long=神将・奇跡も魔法もタダじゃない～ 私ってほんとバカ・麺硬め高菜増しニンニクダブル油多め、ニラ饅頭付き～ 天上天下唯我独尊・世界破壊・無敵ダイヤモンド砲・粗製・原始・安定・高度・異星・完璧・太初・混沌・終焉殲滅～ ワイヤレスエネルギーハッチ();
+ote.tn.mqft=ディラックの潮汐
+ote.tn.mebf=メガ灼熱溶鉱炉
+ote.tn.fz=メガ極寒冷凍機
+ote.tn.sinopec=シノペック総合工場
+ote.tn.chem=RhPd 神秘の化学プラント
+ote.tn.ts=唐山製鉄所
+ote.tn.eec=魂喰らいの牢獄
+ote.tn.sf=赤い太陽が昇る - 偉大なる金首領の恩情部品工場
+ote.tn.lca=大型回路組立機
+ote.tn.cocc=エピックコークス炉 T123
+ote.tn.wfr=圧縮木材核融合炉 Mk 0
+ote.tn.misa=Isa加工総合工場 OTH
+ote.tn.food=食料発電機
+ote.tn.nfg=万能ナクアダ燃料エンジン
+ote.tn.mat=ミニアクティブ変圧器
+ote.tn.mnf=圧縮ナクアダ燃料精製所
+ote.tn.mca=高度高エネルギー回路組立ライン
+ote.tn.lb=比類なき技のゴミ箱
+ote.tn.eio=Ender IO複合施設
+ote.tn.exc=すごい熱交換器
+ote.tn.gd=竜の墓
+ote.tn.ft=異星の漁場
+ote.tn.pump=宇宙採掘モジュール MK-123
+ote.tn.s9in1=小型蒸気加工工場
+ote.tn.bee=Beeyondsの家
+ote.tn.bbpf=超次元ビエビエ・プラズマ鍛造炉
+ote.tn.nasa=統合ロケット組立工房（開発中）
+
+#Machine_Addition
+GT5U.gui.text.nowater=§4灼熱または炉温のため機械がシャーーーットダウンしました
+GT5U.gui.text.HeatErr=§4炉温不足のため機械がシャーーーットダウンしました
+GT5U.gui.text.nolava=§4極寒冷却のため機械がシャーーーットダウンしました
+GT5U.gui.text.noEnqing=§b恩情不足のため機械がシャーーーットダウンしました
+GT5U.gui.text.voltage=§bエネルギーハッチの電圧不足のため機械がシャーーーットダウンしました
+GT5U.gui.text.nohatch=§4エネルギーハッチがあるためワイヤレスモードがシャーーーットダウンしました
+GT5U.gui.text.bin_tier_low=§4構造Tierが不足しています。モード1（リサイクラー）はTier 2、モード2（AE特異点）はTier 3、モード3（ニュートロニウム圧縮機）はTier 4が必要です。構造をアップグレードしてください。
+otht.recipe.EVACannon=§l§6EVA用カスタム陽電子ライフル GT
+otht.evaCannon=%sは陽電子ライフルで灰にされた
+otht.recipe.SINOPEC=§l§aシノペック
+otht.recipe.TSSF=§l§c唐山製鉄所
+otht.recipe.MEEC=§l§4魂喰らいの牢獄
+GT5U.gui.text.casingErr=§4筐体のTier不足のため機械がシャーーーットダウンしました
+GT5U.gui.text.tierMill=§4粉砕機の硬度不足のため機械がシャーーーットダウンしました
+GT5U.gui.text.glassErr=§4ガラスのTier不足のため機械がシャーーーットダウンしました
+GT5U.gui.text.nofb=§4老登がスターマトリックスなしで宇宙組立を使おうとしたため機械がシャーーーットダウンしました
+GT5U.gui.text.bee_needqueen=§4ここでは女王のみ受け付けます。先にプリンセスとドローンを交配してください
+otht.recipe.MegaPCB=§4§lメガPCB工場
+otht.recipe.MegaPCB_A=§4§lSMD工房
+otht.recipe.MegaPCB_B=§4§lNMDウェハー工場
+otht.recipe.MegaPCB_C=§4§l部品集約装置
+otht.nei.isa.1=§a粉砕にはNeI合金粉砕複合体が必要、レシピTier 1
+otht.nei.isa.2=§a粉砕にはイリジオサマリウム合金粉砕複合体が必要、レシピTier 2
+otht.nei.isa.3=§a粉砕にはハイポジェン粉砕複合体が必要、レシピTier 3
+otht.nei.isa.4=§a粉砕にはエターナル粉砕複合体が必要、レシピTier 4
+otht.recipe.COC=§c§lエピックコークス炉 T123
+otht.recipe.WoodenFusionReactor=§b§l圧縮木材核融合炉 Mk 0
+otht.recipe.MISA=§2§lIsa総合工場
+otht.recipe.NQF=圧縮ナクアダ燃料精製所
+otht.recipe.fuel.nq=§7§l万能ナクアダ燃料エンジン
+otht.recipe.MCA=高度高エネルギー回路組立ライン
+otht.recipe.void_nexus=虚空ネクサスマトリックス: エッセンシアの熱量
+otht.recipe.void_nexus_upgrades=§b§l虚空ネクサスマトリックス: アップグレード素材
+otht.recipe.psionic_manifestation=サイオニック顕現モジュール
+otht.recipe.DeepSeikoBEC=§b§lDeepSeiko 凝縮物
+otht.recipe.nasa=§lCNSA - モジュール組立
+otht.recipe.AE2=特異点生成機
+otht.recipe.BIN=ゴミ箱
+otht.recipe.RCY=リサイクラー
+otht.recipe.EIO=§lEnder IO複合施設
+otht.recipe.EXH=§4すごい熱交換
+otht.recipe.steam.pump=蒸気9-in-1 - 給水ポンプ
+
+#Machine_Waila
+otht.waila.wirelesseu=現在のワイヤレスEU消費
+otht.waila.gen=現在の発電量
+otht.waila.bonus.speed=現在の時間倍率
+otht.waila.mode=現在のモード
+otht.waila.123=イリジオサマリウム合金の粉を挿入中
+otht.waila.perfectoc=完全オーバークロック有効中
+otht.waila.bin.input=特異点モードの現在の総アイテム入力
+otht.waila.tier=現在の機械Tier
+otht.waila.isa.tier=現在のIsa Tier
+otht.waila.oc.amount=現在のオーバークロック回数
+otht.waila.bonus.output=現在の出力倍率
+otht.waila.gen.wire=現在の有線発電量
+otht.waila.gen.wireless=現在のワイヤレス発電量
+otht.waila.mode.wireless=ワイヤレスモード有効中
+otht.waila.eff=現在の発電効率
+otht.waila.gen.plasma=現在のkLあたりプラズマ出力
+otht.waila.tier.steam=現在の蒸気Tier
+otht.waila.tier.pipe=現在のパイプTier
+otht.waila.gen.requirefluid=触媒が必要
+
+#9in1
+oth.tm.mnio.0=§c§l老登の究極創造物 - 9-in-1（メガ加工工場）
+oth.tm.mnio.1=§a15種類の工程。GUIのモードボタンでカテゴリを切り替え、プログラム回路20、21、22でカテゴリ内の工程を選びます。
+oth.tm.mnio.2=§a金属カテゴリ: 圧縮機、旋盤、電気磁化装置
+oth.tm.mnio.3=§a液体カテゴリ: 発酵槽、液体抽出機、抽出機
+oth.tm.mnio.4=§aその他カテゴリ: レーザー彫刻機、オートクレーブ、液体固化機
+oth.tm.mnio.5=§aIsaカテゴリ: Isaミル、工業用浮選プラント、真空乾燥機
+oth.tm.mnio.6=§aColカテゴリ: 分子再構成機、醸造機、液体加熱機
+oth.tm.mnio.7=§b並列数と時間コストの式は、とある§9氷の妖精§bから
+oth.tm.mnio.8=§b電圧Tierが1上がるごとに並列数-9、最小9、基本64。
+oth.tm.mnio.9=§bレシピ時間 = NEIの時間 * (1 + (エネルギーハッチのTier * 16%))
+oth.tm.mnio.10=§bEU消費: (1 / コイルTier) * 0.1、最小0.01
+oth.tm.mnio.11=§bハイポジェンコイルで安定ブラックホール、エレクトラムフラックス合金コイルでHIPが解放
+oth.tm.mnio.12=§b3/4オーバークロック（1回ごとにEU 4倍、速度3倍）。
+oth.tm.mnio.13=§e9-in-1、我らは汝を崇める！ ---Sukune_News
+ote.tm.m9in1.mode.0=圧縮-旋盤-磁化（金属）
+ote.tm.m9in1.mode.1=発酵-液体抽出-抽出（液体）
+ote.tm.m9in1.mode.2=レーザー彫刻-オートクレーブ-液体固化（その他）
+ote.tm.m9in1.mode.3=Isa-浮選-真空乾燥（Isa）
+ote.tm.m9in1.mode.4=分子-醸造-液体加熱（Col）
+ote.cm.mnio.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: マルチ機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.cm.mnio.1=神は言われた、「光あれ」。すると9-in-1があった。
+ote.cm.mnio.2=天に二日なし。9-in-1こそ我らの心の唯一の太陽。
+
+#EIO
+ote.tm.eio.0=§l中登の究極創造物 - Ender IO複合施設
+ote.tm.eio.1=モンスターの魂はついに解放される。
+ote.tm.eio.2=これが工業化の魅力なのか…？
+ote.tm.eio.3=RF機械を高度なEU機械で置き換えるのは偉大な進歩だ。
+ote.tm.eio.4=ヘッド組立機、ソウルバインダーなど、一部のEIO機械のレシピを処理します。
+ote.tm.eio.5=完全オーバークロック、基本並列数64。
+ote.tm.eio.6=GUIのモードボタンでスポナー束縛（114 EU/t、100 tick）に切り替えます。
+ote.cm.eio.0=1 - 入出力バス、入出力ハッチ、エネルギーハッチ: ソウラリウムブロックと置き換え可。TecTechのエネルギーハッチにも対応。
+ote.tm.eio.mode.0=スポナー束縛モード 有効
+ote.tm.eio.mode.1=スポナー束縛モード 無効
+
+#EpicCoccOven
+ote.tm.cocc.0=§d§n小登の究極創造物、中登の希望、老登の届かぬ夢 - エピックコークス炉
+ote.tm.cocc.1=§n§c小登の力を決して侮るな…
+ote.tm.cocc.2=§o真の究極機械。法外なコストも、ややこしい仕様もない(
+ote.tm.cocc.3=§oやることは特定の素材を燃やしてコークスにするだけ。
+ote.tm.cocc.4=§e変換比: ダイヤモンド（粉）→ コークス 1:1024、石炭（粉）→ コークス 1:16、土→ コークス 1:1（どうやって？）
+ote.tm.cocc.5=§e時間: 1800 * 20tick - (石炭の出力量 / 5)tick、電力: 0 EU/t
+ote.tm.cocc.6=§c§l注意: 機械の汚染が非常に多い。電源が落ちて「汚染を排出できません」と出る場合は、マフラーハッチを複数設置してみてください。
+ote.cm.cocc.0=1 - 入出力バス、入出力ハッチ、マフラーハッチ: 脱酸素鋼機械筐体と置き換え可。
+
+#Fishtorio
+ote.tm.ft.0=§l老登の究極創造物 - 異星の漁場
+ote.tm.ft.1=§b偉大なる創造主Dr.Jumpingを讃えよ！ 彼女の普遍公式「Lord = 6」がなければ、老登たちがこんな機械を使える日は来なかっただろう。
+ote.tm.ft.2=§b具体的な漁獲原理: Jumping恒等式がディメンションブロック固有の不確定性問題を解決し、漁場内に小さなディメンションを作れるようになった。様々な「魚」が漁場内のイカの神によって捕らえられる。
+ote.tm.ft.3=「魚」には魚、セイウチ、ニラ饅頭、くじら座藻、立方体の魚、苔むした石レンガなどが含まれる。※アンチモニアのディメンションブロックも使えるかもしれないが、自己責任で。
+ote.tm.ft.4=コントローラースロットのディメンションブロックで抽選プールが決まります: T0ならT0のディメンションダスト、T1/T2も同様
+ote.tm.ft.9=ディメンションダストのプールの並列数 = 電圧Tier^3、1回5秒のまま、1並列につきハッチTierの1A
+ote.tm.ft.6=ランダム出力、ああ恐ろしきガチャ。草。
+ote.tm.ft.7=恩情1000を入れるとアイテムプール全体から1回抽選。並列数 = 電圧Tier^1.4、1回の実行は常に恩情1000のみで5秒のまま、1並列につきハッチTierの1A
+ote.tm.ft.8=§cアイテムプール全体からは GTNH Core / Universal Singularities / SG Craft のアイテムは出ません
+ote.tm.ft.10=§cさらに次も出ません: クリエイティブMEストレージ/液体セル、エッセンシアセル、ディープダークポータル、クリエイティブ自販機アップグレード（コンフィグで変更可）
+ote.tm.ft.11=§6マルチアンペアとレーザーハッチに対応。§c出力があふれた分は消去されます（常にオン）
+ote.cm.ft.0=1 - 入出力バス、入出力ハッチ、エネルギーハッチ: 漁場機械筐体と置き換え可。ディメンションブロックはコントローラースロットか入力バスに入れます
+GT5U.gui.text.recipe_result.ft_no_dim=§4コントローラースロットにディメンションブロックがありません
+GT5U.gui.text.recipe_result.ft_no_pool=§4このディメンションTierでは抽選できるものがありません
+GT5U.gui.text.recipe_result.ft_no_enqing=§4恩情が足りません（1000必要）
+
+#FoodGenerator
+ote.tm.food.0=ただの発電機。
+ote.tm.food.1=もう食べすぎを心配しなくていい。
+ote.tm.food.2=瘋狂帝がすべての食べ物を燃やす。
+ote.tm.food.3=発電量: 食べ物の満腹度^2 * コイルTier * 機械筐体Tier * 2、最大発電量 1A MAX/t、並列数64、同じ食べ物を一度に最大1スタックまで燃やせます。
+ote.tm.food.4=§c§l注意: 機械の汚染が非常に多い。電源が落ちて「汚染を排出できません」と出る場合は、マフラーハッチを複数設置してみてください。
+ote.tm.food.5=偉大なるお金持ちのお姉さんSafari_xiuを讃えよ！ 彼女がいなければ今日の123はなかった、草。
+ote.cm.food.0=1 - 入出力バス、入出力ハッチ、マフラーハッチ: 脱酸素鋼機械筐体と置き換え可。
+ote.cm.food.1=2 - ダイナモハッチ: 背面の脱酸素鋼機械筐体と置き換え可。
+
+#Dragon Grave
+ote.tm.gd.0=§c§l老登の究極創造物 - 黒竜使い（新型ドラゴン研究集約装置）
+ote.tm.gd.1=§e§oドラゴン研究を何千回も重ね、初めての工業化。
+ote.tm.gd.2=§c§oNHUの神を讃えよ、卵マシンが動き出す…
+ote.tm.gd.3=Tier 3の機械筐体で完全オーバークロックが解放されます。
+ote.tm.gd.4=並列数 = 機械筐体Tier * 128、最高Tierでint並列が解放されます。
+ote.tm.gd.5=§e時間倍率 = 1 - 0.05 * コイルTier
+ote.tm.gd.6=§e機械筐体のTierが実行できるレシピのTierを制限します。
+ote.tm.gd.7=§e構造を変えたときは、本体ブロックを置き直して構造を検出させてください。
+ote.cm.gd.0=1 - エネルギーハッチ、入出力バス、入出力ハッチ: ナクアダポリマー機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+
+#Heat Exchanger
+ote.tm.exc.0=真の熱喰らい - 真空極低温熱交換器
+ote.tm.exc.1=ホットインゴットの製錬で出る廃熱を超臨界蒸気として回収します。
+ote.tm.exc.2=理論上、ホットインゴット冷却レシピのEUの50%を回収します。
+ote.tm.exc.3=物理法則はまだ存在するのか？
+ote.tm.exc.4=電力: 123 EU/t。時間コストは本体ブロックのパラメーターで調整します。
+ote.cm.exc.0=1 - 入出力バス、入出力ハッチ、エネルギーハッチ: タングステンスチール機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+
+#IMBA EBF
+ote.tm.imba.0=§l超OP高炉
+ote.tm.imba.1=§6§l電力消費なし！
+ote.tm.imba.2=§6§lint並列！
+ote.tm.imba.3=§6§lどんな作業も10 tickで完了！
+ote.tm.imba.4=§6§l中性子星内蔵！ 炉温の上限なし！
+ote.tm.imba.5=§1§oEOHBUFの作者からの恩情。
+ote.tm.imba.6=§6「伝説によれば、ある神が酔っぱらってこの機械を設計し、目覚めたときに消し忘れた。こうしてこれは人間界に降りてきたのだ。」
+ote.tm.imba.7=§4§l性能？ 最大！ コスト？ 怪しいほど安い！
+ote.tm.imba.8=§c「うわ、これ本当に建てていいの？」と思うかもしれない。
+ote.tm.imba.9=§9これがあれば、資源不足も非効率も電力不足も存在しない。サーバーを支配できるだけでなく、§mグループチャットで「ハハハ」を連投することもできる！！
+ote.tm.imba.10=§6これは道具ではない。プレイヤーの夢であり、開発者の悪夢だ！
+ote.cm.imba.0=OPすぎる。
+
+#Laoba
+ote.tm.chem.0=§e§l老登の究極創造物 - RhPd反応容器（化学反応器＆化学プラント）
+ote.tm.chem.2=化学プラントモード: 時間 = NEIの時間 * (1 - コイルTier * 0.15)、時間倍率の最小0.1。並列数16、触媒を消費しない、損失のあるオーバークロック。
+ote.tm.chem.3=大型化学反応器モード: 時間 = NEIの時間 * (1 - コイルTier * 0.1)、時間倍率の最小0.1。並列数無制限、完全オーバークロック。
+ote.tm.chem.4=化学プラントのTierはガラスのTierと同じ。大型化学反応器のレシピにはガラスTierの条件はありません。
+ote.tm.chem.7=コントローラースロットにイリジオサマリウム合金の粉を入れると、化学プラントモードで完全オーバークロックと並列数無制限になります。
+ote.cm.chem.0=1 - 入出力バス、入出力ハッチ、エネルギーハッチ: ロジウムめっきパラジウム機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.tm.chem.mode.0=化学プラントモード
+ote.tm.chem.mode.1=大型化学反応器モード
+
+#Bin
+ote.tm.bin.0=ゴミ箱 | リサイクラー | AE特異点生成機 | ニュートロニウム圧縮機
+ote.tm.bin.1=すべてを破壊する、それだけ？
+ote.tm.bin.2=ME入力バスに対応。GUIのモードボタンでモードを切り替え、ワイヤーカッターで処理時間を調整します。
+ote.tm.bin.3=リサイクラーモードの電力は 並列数 * 30 EU/t。
+ote.tm.bin.4=リサイクラーモードでは電圧Tier+1ごとに並列数+2560、入力アイテム数の50%のスクラップを固定で出力します。
+ote.tm.bin.5=特異点生成モードでは並列数1、任意のアイテム256000個ごとに特異点を1個生成します。
+ote.tm.bin.6=ニュートロニウム圧縮機モードでは通常のオーバークロック、並列数256。
+ote.tm.bin.12=構造の中心。
+ote.tm.bin.13=脱酸素鋼機械筐体 0個（最小）。
+ote.tm.bin.14=任意の入力バス、入力ハッチ、出力バス、エネルギーハッチ、ダイナモハッチ。
+ote.cm.bin.0=1 - 入出力バス、入力ハッチ、エネルギーハッチ、ダイナモハッチ。
+ote.tm.bin.mode.0=ゴミ箱モード
+ote.tm.bin.mode.1=リサイクラーモード
+ote.tm.bin.mode.2=AE特異点生成モード
+ote.tm.bin.mode.3=ニュートロニウム圧縮機モード
+
+#LCA
+ote.tm.lca.0=§e§l軽工業計画 - 大型回路組立機
+ote.tm.lca.1=§l素朴でシンプル…
+ote.tm.lca.2=エネルギーハッチのTierがレシピのTierを制限します。
+ote.tm.lca.3=§q§l電子ユニット機械筐体をアップグレードすると、もっと§4§lカッコいい§q§l見た目に（§e§lこれはめちゃくちゃカッコよくて便利！§q§l）
+ote.tm.lca.4=速度 +123%
+ote.tm.lca.5=完全オーバークロック。
+ote.tm.lca.6=構造はまったく複雑じゃない！
+ote.cm.lca.0=1 - マフラーハッチ、エネルギーハッチ: 精密機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.cm.lca.1=2 - 出力ハッチ、出力バス。
+ote.cm.lca.2=3 - 入力ハッチ、入力バス。
+ote.cm.lca.3=ハッチの位置制限が書けないので、詳細は参考程度に、草。
+
+#MCA
+ote.tm.mca.0=§d§l回路組立の究極の秘密 - 高度高エネルギー回路組立ライン
+ote.tm.mca.1=§q安くて便利な回路組立設備。元の回路組立のパッケージング仕様を受け継ぎつつ、アセンブリに直接対応。
+ote.tm.mca.2=§q§o「ちょっとOPすぎない？」
+ote.tm.mca.3=§bガラスのTierで見た目が決まります。構造が形成されない場合は本体ブロックを置き直してください。
+ote.tm.mca.4=基本並列数128。電圧Tierが1上がるごとに並列数+16。
+ote.tm.mca.5=本体ブロックにUEVフィールドジェネレーターを入れると完全オーバークロックが解放されます。
+ote.cm.mca.0=1 - 入出力バス、入出力ハッチ、エネルギーハッチ: 脱酸素鋼機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+
+# Orbital Entanglement
+ote.entanglement.launcher=軌道もつれ発射モジュール
+ote.entanglement.resolver=エキゾチックもつれ解決ステーション
+ote.entanglement.machine_type=§dProject §cExotic §h-「詩の雲」軌道演算モジュール
+ote.tm.la.0=演算衛星を宇宙へ打ち上げ、真の「クラウド」コンピューティングを実現します。
+ote.tm.la.3=星系が解体されることも、詩が書かれることもありません。
+ote.tm.la.4=従来の演算が限界に達したのなら、宇宙をデータセンターにすればいいのでは？
+ote.tm.la.5=EU/t = 実際の並列数 × (既定の時間 / 設定した時間)^0.78 × 1並列あたりの基本EU/t（既定: 1 A UHV）。
+ote.tm.la.6=設定: 並列数上限 [0, 2147483647]、時間 [1, 2147483647] tick。
+ote.tm.la.1=Tier III以上の加速トラックが必要です。
+ote.tm.la.2=演算ポイントはディメンション内で共有されます。
+ote.tm.so.0=宇宙から演算能力を受け取り、解決アレイに結びつけます。アイテムのNBTは使いません。
+ote.tm.so.3=天涯も比隣の如し。
+ote.tm.so.4=従来の演算が限界に達したのなら、宇宙をデータセンターにすればいいのでは？
+ote.tm.so.5=EU/t = 実際の並列数 × (既定の時間 / 設定した時間)^0.91 × 1並列あたりの基本EU/t（既定: 1 A UHV）。
+ote.tm.so.6=設定: 並列数上限 [0, 2147483647]、時間 [1, 2147483647] tick。
+ote.tm.so.1=Tier III以上の加速トラックが必要です。
+ote.tm.so.2=演算ポイントはディメンション内で共有されます。
+ote.entanglement.setting.parallels=並列数上限（0で開始しない）
+ote.entanglement.setting.duration=時間（tick）
+ote.entanglement.structure=宇宙エレベーターのモジュールスロットに設置
+ote.entanglement.balance=ディメンションのポイント: %s
+GT5U.gui.text.recipe_result.oth_entanglement_full=このディメンションのもつれ残高は満杯です。
+GT5U.gui.text.recipe_result.oth_entanglement_no_points=このディメンションにはこのバッチに足りるもつれポイントがありません。
+GT5U.gui.text.recipe_result.oth_entanglement_invalid_launch=発射内容が保存されたクレジット受領記録と一致しません。
+
+#pump
+ote.tm.pump.0=宇宙採掘モジュール
+ote.tm.pump.1=宇宙エレベーターに宇宙採掘機能を追加します。
+ote.tm.pump.2=§lぼくはシーヤンヤン！
+ote.tm.pump.3=宇宙エレベーターから直接給電され、エネルギーハッチは使いません。
+ote.tm.pump.4=設定した惑星とガスの種類で出力される液体が決まります。
+ote.tm.pump.5=液体の消去がオフのときは、空いている出力スペースが並列数とバッチサイズを制限します。
+ote.tm.pump.6=§9動作電圧: 1並列あたり§aMAX§r。エネルギーバッファが総並列数を制限します。
+ote.tm.pump.7=最大§e5§r種類のレシピを同時に処理できます。
+ote.tm.pump.8=§6MK-V§r以上の加速トラックが必要です。
+ote.tm.pump.9=宇宙エレベーター基部機械筐体。
+ote.tm.pump.10=任意の宇宙エレベーター基部機械筐体。
+ote.tm.pump.11=§b§l作者:§lビエビエ大師--HuimaoX
+
+#MEBF
+ote.tm.mebf.1=§l老登の究極創造物 - 工業用高炉
+ote.tm.mebf.2=§b  EU消費: 90%
+ote.tm.mebf.3=§b  速度 +120%
+ote.tm.mebf.4=§6  ブレイジング・パイロシアムは消費しませんが、稼働には入力ハッチに最低123 * 1000Lのブレイジング・パイロシアムが必要です。
+ote.tm.mebf.5=§l「ブレイジング・パイロシアムなんて数千あれば十分、あとはお役御免」---風兄の名言（改変）
+ote.tm.mebf.6=ガラスのTier条件に注意してください。
+ote.tm.mebf.7=構造チェック時に入力ハッチ内のブレイジング・パイロシアムの有無を確認します。
+ote.tm.mebf.0=§l老登の究極創造物 - 工業用高炉
+ote.cm.mebf.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: 灼熱高炉筐体と置き換え可。TecTechのエネルギーハッチにも対応。ガラスの制限あり（本当に！）
+
+#EEC
+ote.tm.eec.0=§e§l老登の究極創造物 - 魂喰らいの牢獄（工業用屠殺場）
+ote.tm.eec.1=§l§4「観自在菩薩、深般若波羅蜜多を行ずる時、五蘊皆空なりと照見して、一切の苦厄を度したまう。」
+ote.tm.eec.2=§l§4高度な技術制御により、この機械はBlood Magicの儀式と接続できず、エンチャント付きや耐久値の減った装備はすべて自動で破壊されます。動力付きスポナーはすべてHV入力バスに入れてください。最大16個まで対応*。
+ote.tm.eec.3=§n§b工業化の魅力……？
+ote.tm.eec.4=並列数: 134217728、固定電力: スポナー1個につき64A MAX、幸運レベル32。
+ote.tm.eec.5=注意: マルチブロック構造のブロック数が多すぎるため、構造プレビューできません。
+ote.tm.eec.6=内訳: ソウルサンド * 2200、ボトミウム合金ブロック * 1493、放射性ナクアダ合金機械筐体 * 12309
+ote.tm.eec.7=黒曜石 * 611、鋼の骨組み * 169、脱酸素鋼機械筐体 * 100
+ote.tm.eec.8=ホウ素ガラス系ブロック * 240、宇宙エレベーター支持構造ブロック * 918、分子機械筐体 * 2271
+ote.tm.eec.9=量子ガラス * 1101、封じ込めフィールド発生器 * 44、シャドウアイアンの柵 * 111
+ote.tm.eec.10=次元ブリッジ機械筐体 * 233、次元注入機械筐体 * 241、時空湾曲機械筐体 * 32
+ote.cm.eec.0=1 - マフラーハッチ、エネルギーハッチ、入力バス（HV）、出力バス、入出力ハッチ: 超次元機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。モンスターの魂があなたに祟りませんように。
+
+#Freezer
+ote.tm.fz.0=§l老登の究極創造物 - 真空冷凍機
+ote.tm.fz.1=§b  EU消費: 100%
+ote.tm.fz.2=§b  速度 +100%
+ote.tm.fz.3=§b  並列数: 1024
+ote.tm.fz.4=§6  ジェリド・クライオシアムは消費しませんが、稼働には入力ハッチに最低123 * 1000Lのジェリド・クライオシアムが必要です。
+ote.tm.fz.5=§q§l「巨大クライオシアムの立ち位置は微妙だ。上にはTSTの冷凍機、下にはバニラのキューブ。巨大クライオシアムは中間に挟まれて、上にも下にも行けない。」
+ote.cm.fz.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: 極寒冷却筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.cm.fz.1=本当に建てたの？
+
+#MegaIsaFactory
+ote.tm.misa.0=§2§lIsa卿の究極創造物 - Isa総合工場
+ote.tm.misa.1=§o魔法のIsaシリーズ。ゴミと化学製品をひとつにまとめる、すごくない？
+ote.tm.misa.2=§oNEIで機械の本体ブロックをクリックすれば、オールインワンの傑作が手に入る…
+ote.tm.misa.3=§d多くの老登お気に入りのワンストップ解決策: ややこしい工程を捨てた、ただTPSを少し節約するために。
+ote.tm.misa.4=完全オーバークロック。
+ote.tm.misa.5=時間倍率: 1 / コイルTier
+ote.tm.misa.6=電力倍率: ガラスTier ^ -0.1
+ote.tm.misa.7=「粉砕複合体」アイテムで機械が実行できるレシピのTierが決まります。
+ote.tm.misa.8=§aさらに§4思いがけない§aサプライズも、へへ…
+ote.cm.misa.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: Isa機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.cm.misa.1=2 - マフラーハッチ: 真空炉筐体と置き換え可。
+
+#MegaIsaForge
+ote.tm.mifo.0=§b§l老登の究極創造物 - 神聖Isa機械（老登メーカー＆宇宙組立機）
+ote.tm.mifo.1=§c§l「私は§4Blood Magicの恩恵§cも§e蜂の甘さ§cも拒んだ」
+ote.tm.mifo.2=§dIsa卿 認定
+ote.tm.mifo.3=§7想像を絶する速度と並列数。
+ote.tm.mifo.4=時間 = NEIの時間 * { 1 / {電圧Tier^[(ガラスTier / 2)+1]}^(1/3)}
+ote.tm.mifo.5=§q本体ブロックにスターマトリックスを入れると宇宙組立モードが解放されます。
+ote.cm.mifo.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: 究極分子機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.tm.mifo.mode.0=Isa鍛造モード
+ote.tm.mifo.mode.1=宇宙組立モード
+
+#MegaNqFF
+ote.tm.mnf.0=§z§l巨大ベイプ8本を瞬殺する壮大な機械 - 圧縮ナクアダ燃料精製所
+ote.tm.mnf.1=§l§oドーナツハッピープラスシリーズ
+ote.tm.mnf.2=上位のコイルほど並列数と加速が増えます:
+ote.tm.mnf.3=Tier 1コイル: 並列数16、オーバークロック1回。Tier 2コイル: 並列数32、オーバークロック2回。
+ote.tm.mnf.4=Tier 3コイル: 並列数64、オーバークロック3回。Tier 4コイル: 並列数256、オーバークロック4回。
+ote.tm.mnf.5=Tier 4コイルで§c専用レシピプール§rが解放されます。
+ote.tm.mnf.6=§bGUIのモードボタンでモードを切り替えます。§c専用レシピプール§bでは上位の1工程レシピが使えます。
+ote.cm.mnf.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: ナクアダ燃料精製所筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.tm.mnf.mode.0=ナクアダ燃料精製所モード
+ote.tm.mnf.mode.1=圧縮ナクアダ燃料精製所モード
+ote.tm.mnf.parallel.max=最大並列数
+
+#MQFT
+ote.tm.mqft.0=§e§l老登たちのもうひとつの創造物 - §b「ディラック反転器」
+ote.tm.mqft.1=§b§l仮想粒子の操作が量子の海に波を起こす…
+ote.tm.mqft.2=§d基礎素材を提供し、複雑な化学的・物理的工程を1ステップで完了させます。
+ote.tm.mqft.3=§d量子の海の仮想粒子に頼るため、出力が入力の規模を超えることがあります。
+ote.tm.mqft.4=§d※質量は保存されています。仮想粒子から実粒子に変換されているだけです。
+ote.tm.mqft.5=ディラック反転モードには思いがけないサプライズがあります。
+ote.tm.mqft.6=§9時間遅延場生成器のTier 1につきレシピ時間 -10%。
+ote.tm.mqft.7=§9安定化場生成器のTier 6未満: 出力そのまま。
+ote.tm.mqft.8=§9安定化場生成器のTier 6以上8以下: 出力2倍。
+ote.tm.mqft.9=§9安定化場生成器のTier 9以上: 出力3倍。
+ote.cm.mqft.0=1 - エネルギーハッチ、入出力バス、入出力ハッチ: 分子機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+
+#MAT
+ote.tm.mat.0=中登のミニ核爆弾: ミニアクティブ変圧器
+ote.tm.mat.1=IV技術が古いため、送電中に本体ブロックを壊すとやはり爆発します。損失は変わりません。
+ote.tm.mat.2=本当に役に立つの？
+ote.tm.mat.3=サマリウムは足りる？ 足りるはず？ さあ！ ミニを試そう！
+ote.tm.mat.4=超大電流レーザーハッチは使わないでください。アクティブが壊れるかもしれません。
+ote.tm.mat.5=§c§l警告: 爆発はドラゴンパイル式で、威力は入力に比例！ サーバーではコンフィグで無効にしてください！
+ote.tm.mat.6=構造の中心。
+ote.tm.mat.7=超機械筐体 0個（最小）。
+ote.tm.mat.8=任意のエネルギーハッチ、レーザーターゲットハッチ。
+ote.tm.mat.9=任意のダイナモハッチ、レーザーソースハッチ。
+ote.cm.mat.0=1 - エネルギーハッチ、ダイナモハッチまたはレーザーハッチ: 超機械筐体と置き換え可。
+
+#NqFuelGU
+ote.tm.nfg.0=トンファの夢
+ote.tm.nfg.1= §l§4「電力が足りない、でしょ？ -v-」
+ote.tm.nfg.2=トンファの強化版。ナクアダ燃料に対応しますが、従来の燃料は使えません～ 真のクリーンエネルギー。
+ote.tm.nfg.3=時間コストは本体ブロックのパラメーターで決まります（単位tick）。ワイヤレスモードの実際の電力は 総発電量 / 時間(tick) です。
+ote.tm.nfg.4=トンファと同じ設計ですが、大きなナクアダボーナスもあります（本当？）
+ote.tm.nfg.5=入力ハッチ内の燃料と促進剤をすべて一度に消費します。
+ote.tm.nfg.6=偉大なるイリジオサマリウムのおかげで、すべての出力電力が3倍になります。
+ote.tm.nfg.7=Tier 2のパイプ筐体でワイヤレスモードが解放されます。停止中にGUIのボタンで切り替えます。
+ote.tm.nfg.8=§a上位の構造には上位の§c促進剤§aが必要です。Tier 1: 原子分離促進剤、Tier 2: 超次元プラズマ促進剤。
+ote.tm.nfg.9=§a効率は稼働時間とともに1秒ごとに+1%上がり、最大は常に200%です。
+ote.tm.nfg.10=計算: 総電力 = 燃料量 * 出力係数(3) * 効率 * 燃料の出力電力 * レシピ時間。
+ote.tm.nfg.12=§a注意: 時間コストを20 tick未満に設定すると効率は蓄積されません。
+ote.tm.nfg.13=§4どうなるかは分かっているよね。
+ote.tm.nfg.14=§e警告: 高Tierのナクアダ燃料で有線モードを強行すると、電力メーターが逆回転します :<。
+ote.tm.nfg.15=§cTecTechのマルチアンペアダイナモハッチとレーザーハッチに対応しますが、できれば1,073,741,824Aのレーザーハッチをキャパシタバンクに直結してください。
+ote.tm.nfg.16=電力くん（発電機）。
+ote.cm.nfg.0=4 - ダイナモハッチまたはレーザーハッチ: 耐放射線ナクアダ機械筐体と置き換え可。TecTechのダイナモハッチにも対応。
+ote.cm.nfg.1=3 - 入力ハッチ、出力ハッチ: 耐放射線ナクアダ機械筐体と置き換え可。
+ote.cm.nfg.2=2 - マフラーハッチ（飾り: 耐放射線ナクアダ機械筐体と置き換え可）。
+ote.tm.nfg.mode.0=ワイヤレスモード 有効
+ote.tm.nfg.mode.1=ワイヤレスモード 無効
+ote.gui.mode.wireless=ワイヤレスモード
+ote.gui.mode.wireless.off=現在: 有線
+ote.gui.mode.wireless.on=現在: ワイヤレス
+ote.gui.mode.wireless.idle_required=稼働中は切り替えられません。
+ote.gui.mode.wireless.pipe_required=Tier 2のパイプ筐体が必要です。
+ote.fluid.gen.1=原子分離促進剤
+ote.fluid.gen.2=超次元プラズマ促進剤
+
+#BBPF
+ote.bbpf.0=§d§l老登の伝説的創造物 - 超次元ビエビエ鍛造炉
+ote.bbpf.1=「§c触媒削減なしのDTPFってこんなに良かったんだ -V-」
+ote.bbpf.2=§l並列数の式: 1230 + コイルTier * 1230
+ote.bbpf.3=「もう触媒の残りカスを心配しなくていい」
+ote.bbpf.4=§a§c星界アレイ製造機§r§aを入れると完全オーバークロック/int並列が有効になり、ワイヤレスモードが解放されます。
+ote.bbpf.5=ワイヤレスモードを切り替えます。
+ote.bbpf.6=ワイヤレス電力が不足すると、入力素材は§c直接破壊されます。
+ote.bbpf.7=§cマルチアンペアハッチ/TecTechのレーザー/エネルギーハッチに対応。
+ote.bbpf.wireless.off=この機械の力は封印されています（ワイヤレス オフ）。
+ote.bbpf.wireless.on=この機械は全力を解放しています（ワイヤレス オン）。
+ote.bbpf.wireless.energyhatch=ワイヤレスモードを有効にする前に、エネルギーハッチをすべて外してください。
+ote.bbpf.wireless.invalid=ワイヤレスモードを使うには星界アレイ製造機が必要です。
+ote.bbpf.8=§6「無数のコアフレイムの怒りよ、我を焼き尽くせ！」§r§7 - 次元を引き裂き、因果そのものを焼く
+ote.bbpf.9=§7コイルTier 1つごとに: エネルギー§c-8%§7、時間§a-8%§7。§fMAX（エターナル）コイル§7ではエネルギーわずか§b1%§7で§b100倍§7の速度
+ote.bbpf.10=§7MLevel 2では並列数がintの上限を突破: §f2,147,483,647§7、もはやコイルTierに縛られない
+ote.bbpf.11=§7ワイヤレスモード: 星界アレイ製造機が必要で、GUIで切り替えます。§cエネルギーハッチは設置しないでください。§7並列数は利用可能なワイヤレスエネルギーで上限が決まり、レシピ開始時に全額請求されます。
+ote.bbpf.12=§7構造: 加熱コイル§f605§7個 - 熱と効率の源
+ote.bbpf.13=§7さらに超越筐体§f1,864§7個、ブリッジ筐体§f153§7個、注入筐体§f250§7個（ハッチ）
+ote.bbpf.14=§7量子ガラス§f54§7個が中心に浮かび、次元の裂け目を見つめている
+
+#computer
+ote.calc.rank=コンピューターケース
+ote.computer.name=§l§u異星§c量子スーパーコンピューター§r
+ote.computer.hint.0=1 - ベースハッチ、光学インターフェース、または電子コンピューター機械筐体
+ote.computer.hint.1=2 - コンピューターケースまたは超機械筐体
+ote.computer.hint.2=3 - 冷却液入力ハッチまたはコンピューター排熱口
+ote.computer.desc=上の数字の羅列を処理するのに必要です。
+ote.computer.cfgi.0=オーバークロック比
+ote.computer.cfgi.1=オーバーボルト比
+ote.computer.cfgo.1=演算量を生成
+ote.computer.desc.0=§l§u異星§c量子スーパーコンピューター
+ote.computer.desc.1=演算量（と熱）を生成するのに使います。
+ote.computer.desc.2=銀河級の演算能力を手のひらに。
+ote.computer.coolant=稼働には超冷却液が必要です。式: 必要な冷却液: (演算量 / 50) × オーバークロック^1.2 × オーバーボルト^0.6 L/tick
+ote.computer.coolantinput=任意の入力ハッチ（冷却液入力ハッチ）
+ote.computer.info.coolant_usage=冷却液消費: %s
+ote.computer.desc.coolant.01=§c[§l冷却システム]§r 冷却液の入力は§cME入力ハッチ§rに対応！
+ote.computer.noliquid=超冷却液が不足しているため演算できません。
+ote.computer.output.x2=§cビエビエ神の加護により、出力される演算量はすべて2倍。§r§l冷却液の消費に注意してください。
+ote.computer.recipe=異星コンピューターで使える部品のレシピ
+
+#SINOPEC
+ote.tm.sinopec.0=§q§l重工業計画 - シノペック総合工場
+ote.tm.sinopec.1=§l§a黒い黄金の終着点…
+ote.tm.sinopec.2=§lワンストップ解決策。
+ote.tm.sinopec.3=コイルTier 10未満: 時間倍率 = 1 - コイルTier * 0.1、10以上は0.1固定。
+ote.tm.sinopec.4=本体ブロックにイリジオサマリウム合金の粉を入れると完全オーバークロックと並列数上限が解放されます。基本並列数64。
+ote.cm.sinopec.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: タングステンスチール機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.cm.sinopec.1=2 - マフラーハッチ: 煙突の最上段中央の機械筐体。実は本体ブロックの隣にも置けます。
+
+#SunFactory
+ote.tm.sf.0=§c§l老登の伝説的創造物 - メガPCB工場 | SMD工房 | NMDウェハー工場 | 部品集約装置
+ote.tm.sf.1=§e§l主体！ 南進！
+ote.tm.sf.2=§5とある半島の神秘的な北の国から輸入された、最先端のハイテク巨大構造物。
+ote.tm.sf.3=§5「恩情」の力で、原料を1ステップで回路基板部品に変えます。
+ote.tm.sf.4=§5恐るべき歩留まりと完璧な精度を誇ります。
+ote.tm.sf.attention=§c§l注意: 恩情の入力にMEクラフティング入力バッファは使えません！
+ote.tm.sf.5=§a稼働には恩情を消費: 1個/tick。
+ote.tm.sf.6=レシピのNEI出力倍率はコンフィグで設定、既定1倍、端数は丸め。
+ote.tm.sf.7=§b本体ブロックにナノスウォームを入れると、スタック数に応じて加速します（log2(スウォーム数)、小数切り捨て）。
+ote.tm.sf.8=§b炭素ナノスウォーム -- -2%
+ote.tm.sf.9=§b時空ナノスウォーム -- 30%
+ote.tm.sf.10=§bエターナルナノスウォーム -- 75%
+ote.tm.sf.11=§bユニバーシウムナノスウォーム -- 150%
+ote.tm.sf.12=sfgチャンネル = 0 でPCB工場が解放。
+ote.tm.sf.13=sfgチャンネル = 2 でSMD工房が解放。
+ote.tm.sf.14=sfgチャンネル = 5 でNMDウェハー工場が解放。
+ote.tm.sf.15=sfgチャンネル = 8 で部品集約装置が解放。
+ote.tm.sf.16=フィールドジェネレーターを変えた後に構造が形成されない場合は、コントローラーを置き直してください。モードは機械のGUIボタンで切り替えます。
+ote.sf.mode.1=PCB工場モード
+ote.sf.mode.2=SMD工房モード
+ote.sf.mode.3=NMDウェハー工場モード
+ote.sf.mode.4=部品集約装置モード
+ote.sf.mode.unknown=不明なモード
+ote.sf.chat.mode.1=§bPCB工場モード§rに切り替えました
+ote.sf.chat.mode.2=§bSMD工房モード§rに切り替えました
+ote.sf.chat.mode.3=§bNMDウェハー工場モード§rに切り替えました
+ote.sf.chat.mode.4=§b部品集約装置モード§rに切り替えました
+GT5U.gui.button.mode_switch=モード切り替え
+ote.cm.sf.0=1 - エネルギーハッチ、入出力バス、入出力ハッチ: 究極分子機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+
+#TangShan
+ote.tm.ts.0=§e§l重工業計画 - 唐山製鉄所
+ote.tm.ts.1=§l§8煙突から黒煙が絶え間なく立ち昇る。
+ote.tm.ts.2=§l§8工業化の避けられぬ道……
+ote.tm.ts.3=§l§8鉄鋼関連の各種合金のワンストップ解決策: GTPP / GT5U、一部のBW。
+ote.tm.ts.4=通常の時間倍率: 1 / コイルTier。
+ote.tm.ts.5=ワイヤレス時の時間 = 240秒 / プログラム回路ID ^ 2
+ote.tm.ts.6=ワイヤレス時のEU消費 = 電力 * 時間 * プログラム回路ID ^ 2
+ote.tm.ts.7=炉温の条件に注意してください。
+ote.tm.ts.8=停止中にGUIのボタンでワイヤレス給電を切り替えます。
+ote.tm.ts.9=ワイヤレス以外のモードでは完全オーバークロック。
+ote.tm.ts.10=
+ote.cm.ts.0=1 - マフラーハッチ、エネルギーハッチ、入出力バス、入出力ハッチ: 脱酸素鋼機械筐体と置き換え可。TecTechのエネルギーハッチにも対応。
+ote.cm.ts.1=2 - マフラーハッチ: 脱酸素鋼機械筐体と置き換え可（煙突上。実は本体ブロックの隣にも置けます）。
+
+#WoodenFusion
+ote.tm.wfr.0=§c§l蒸気時代のファイナルファンタジー - 蒸気核融合炉
+ote.tm.wfr.1=§b§o何らかの不可知な手段で、蒸気を水素プラズマに変換するだけ。
+ote.tm.wfr.2=EU消費: 0、時間: (入力蒸気量(L) / 1000) * 20秒。上位の蒸気ほど稼働時間が短くなります。
+ote.tm.wfr.3=時間: 通常の蒸気 - 100%、過熱蒸気: 50%、超臨界蒸気: 10%。
+ote.tm.wfr.4=出力: 通常の蒸気 - 1000Lで水素プラズマ1L、過熱蒸気: 1000Lで水素プラズマ10L、超臨界蒸気: 1000Lで水素プラズマ100L。
+ote.cm.wfr.0=1 - 入出力ハッチ: 石レンガと置き換え可。
+
+#Steam 9in1
+ote.tm.s9in1.mode.0=給水ポンプ-合金炉-抽出（metalProcess0）
+ote.tm.s9in1.mode.1=鉱石洗浄-粉砕-鍛造（oreProcess0）
+ote.tm.s9in1.mode.2=圧縮-混合-遠心分離（metalProcess1）
+ote.tm.s9in1.0=§l蒸気時代のもうひとつの奇跡 - 蒸気9-in-1
+ote.tm.s9in1.1=§7§o§n伝説によれば、古のNH大陸に謎の機械の物語があった。
+ote.tm.s9in1.2=§7§o§nこの機械があれば、小登も中登も老登も、新登も旧登も、誰も到達できない奇跡の高みに届いた。
+ote.tm.s9in1.3=§7§o§nだがある日、恐ろしき創造主ドラムマスターXXLがその機械を見つけ、破壊してしまった。
+ote.tm.s9in1.4=§7§o§nその代わりに創造主ドラムマスターは新しい高性能機械を世に出した。悪いことではなかったのかもしれない。
+ote.tm.s9in1.5=§7§o§nだが謎の機械の加護を受けた老登たちは、その伝説を永遠に忘れず、並列数+2という良き伝統を受け継いでいく。
+ote.tm.s9in1.6=§7§o§nそこのあなた、老登よ。このでっち上げたばかりの物語を聞いて、偉大なる9-in-1神と彼の並列数+2を永遠に忘れずにいてほしい～UwUb。
+ote.tm.s9in1.7=§l§b蒸気時代の9-in-1、なんと見事な継承か！
+ote.tm.s9in1.8=§c9種類の工程。GUIのモードボタンでカテゴリを切り替え、プログラム回路20、21、22でカテゴリ内の工程を選びます。
+ote.tm.s9in1.9=カテゴリ1: §c給水ポンプ-合金炉-抽出（名前: metalProcess0）、
+ote.tm.s9in1.10=カテゴリ2: §c鉱石洗浄-粉砕-鍛造（名前: oreProcess0）、
+ote.tm.s9in1.11=カテゴリ3: §c圧縮-混合-遠心分離（名前: metalProcess1）、
+ote.tm.s9in1.12=基本並列数256、時間コストはNEIのレシピ時間の85%。レシピが動かない場合は入力分離をオフにしてみてください。高度な入出力バス/ハッチに対応。
+ote.tm.s9in1.13=あまりにもビエビエ。
+ote.cm.s9in1.0=1 - マフラーハッチ、蒸気入力ハッチ、入出力バス、入出力ハッチ: 銅めっきレンガと置き換え可。
+ote.cm.s9in1.1=これが蒸気時代？
+ote.cm.s9in1.2=天に二日なし。9-in-1こそ我らの心の唯一の太陽。
+#Water Factory
+
+#Beeyonds
+ote.tm.bee.0=§a蜂登の第一の創造物 - Beeyondsの家（大型工業用養蜂場）
+ote.tm.bee.1=HVの大型養蜂場。#本当に蜂専用！
+ote.tm.bee.2=真面目な話、工業用養蜂場を使えばいいのでは :)
+ote.tm.bee.3=女王を入れると継続的に生産します。最大12スロット
+ote.tm.bee.4=稼働中の女王1匹につき ceil(3.8^最高エネルギーハッチの電圧Tier) EU/t を消費します。エネルギーハッチの供給が足りないと稼働する女王が減ります
+ote.tm.bee.5=GUIのモードボタンで生産と回収を切り替えます。回収では保管している女王を出力バスに戻します。
+ote.tm.bee.6=12スロットすべて埋まっていると、EVを超える電圧Tier 1つにつき出力+10%、最大1.5倍
+ote.tm.bee.7=各女王が必要とする花を、草の上のガラス囲いの中に置いてください。必要な花が1つでも欠けると生産が止まります
+ote.waila.bee.stored=保管中の蜂
+ote.waila.bee.active=稼働中
+ote.waila.bee.tier=エネルギーハッチのTier
+ote.waila.bee.energy=消費電力
+ote.tm.bee.mode.produce=切り替え: 生産モード
+ote.tm.bee.mode.out=切り替え: 回収モード
+ote.cm.bee.0=1 - エネルギーハッチ（ちょうど1個、レーザーハッチも数える）、入出力バス/ハッチ: プラスチックコンクリートブロックと置き換え可。
+
+
+#MegaThermalCentrifuge
+ote.tn.mtc=ウラル山脈熱分離工場
+ote.tm.mtc.0=§lソ連の究極創造物 - メガ熱遠心分離機
+ote.tm.mtc.1=§b  EUコスト: 100%
+ote.tm.mtc.2=§b  速度 +100%
+ote.tm.mtc.3=§b  並列数: 1024
+ote.tm.mtc.4=§6  構造にはGT++の熱処理筐体を使います
+ote.tm.mtc.5=§l「ウラルの鋼の奔流は止まらない - 鉱石は遠心の業火で祖国の血潮へと鍛えられる」
+
+#LargeQuHub
+ote.tn.quhub=大型Quブランドハブ
+ote.tm.quhub.0=§l小登のコミカルな創造物 - 一つの大きな地域。
+ote.tm.quhub.1=§b対応するのは通常とマルチアンペアのダイナモハッチとエネルギーハッチのみ
+ote.tm.quhub.2=§cレーザーターゲットハッチとレーザーソースハッチには対応していません
+ote.tm.quhub.5=§b設計図で積み重ねるスライス数が決まります。最大スライス数 = コイルTier^3
+ote.cm.quhub.0=1 - エネルギーハッチ / マルチアンペアエネルギーハッチ / ダイナモハッチ / マルチアンペアダイナモハッチ: 脱酸素鋼機械筐体と置き換え可（レーザーハッチ不可）
+
+#WTFHatch
+ote.tm.wtf.0=グローバルネットワークにエネルギーを蓄えます。
+ote.tm.wtf.1=ケーブルには接続しません。このブロックはネットワークからEUを引き出せます。
+ote.tm.wtf.2=エネルギーのあふれを気にする必要はありません。
+ote.tm.wtf.3=ここに百文字ほど省略、草。
+ote.tm.wtf.4=ただの冗談なので、バグったら使わないでね、へへ。
+
+#custom_hatch
+ote.tm.largesteamhatch.name=大型蒸気入力ハッチ
+ote.tm.largesteamhatch.desc=§l§o大量の蒸気を入力するのに使います
+ote.en.hv=HV 1073741824A エネルギーハッチ
+ote.dy.hv=HV 2147483647A ダイナモハッチ
+
+
+#Laser Hatches
+ote.la.lva=LV 1,073,741,824A レーザーソースハッチ
+ote.la.lvb=LV 1,073,741,824A レーザーターゲットハッチ
+ote.la.mva=MV 1,073,741,824A レーザーソースハッチ
+ote.la.mvb=MV 1,073,741,824A レーザーターゲットハッチ
+ote.la.hva=HV 1,073,741,824A レーザーソースハッチ
+ote.la.hvb=HV 1,073,741,824A レーザーターゲットハッチ
+ote.la.eva=EV 1,073,741,824A レーザーソースハッチ
+ote.la.evb=EV 1,073,741,824A レーザーターゲットハッチ
+ote.la.iva=IV 1,073,741,824A レーザーソースハッチ
+ote.la.ivb=IV 1,073,741,824A レーザーターゲットハッチ
+ote.la.luv=LUV 1,073,741,824A レーザーソースハッチ
+ote.la.luvb=LUV 1,073,741,824A レーザーターゲットハッチ
+ote.la.zpm=ZPM 1,073,741,824A レーザーソースハッチ
+ote.la.zpmb=ZPM 1,073,741,824A レーザーターゲットハッチ
+ote.la.uv=UV 1,073,741,824A レーザーソースハッチ
+ote.la.uvb=UV 1,073,741,824A レーザーターゲットハッチ
+ote.la.uhv=UHV 1,073,741,824A レーザーソースハッチ
+ote.la.uhvb=UHV 1,073,741,824A レーザーターゲットハッチ
+ote.la.uev=UEV 1,073,741,824A レーザーソースハッチ
+ote.la.uevb=UEV 1,073,741,824A レーザーターゲットハッチ
+ote.la.uiv=UIV 1,073,741,824A レーザーソースハッチ
+ote.la.uivb=UIV 1,073,741,824A レーザーターゲットハッチ
+ote.la.umv=UMV 1,073,741,824A レーザーソースハッチ
+ote.la.umvb=UMV 1,073,741,824A レーザーターゲットハッチ
+ote.la.uxv=UXV 1,073,741,824A レーザーソースハッチ
+ote.la.uxvb=UXV 1,073,741,824A レーザーターゲットハッチ
+
+oth.clone.whereami=ここはどこ？
+
+#DeepSeiko
+MetaItemOTH.24.name=クジラGPU A1
+MetaItemOTH.27.name=クジラGPU A2
+MetaItemOTH.28.name=クジラGPU A3 フルパワー版
+MetaItemOTH.29.name=クジラのコアデータハードディスク
+item.WhiteRice.name=白米
+item.YellowPeach.name=§e黄桃
+item.SpoiledRice.name=傷んだ米
+tt.ds.rice.0=§b米特異点の材料
+tt.ds.rice.1=§7安定ブラックホールの中で一点に圧縮される
+tt.ds.rice.spoiled.0=§2傷んでしまった…
+tt.ds.rice.spoiled.1=§7米特異点には使えない
+tile.dsCasing.0.name=脂身筐体
+tile.dsCasing.1.name=脂身充填ブロック
+tile.dsCasing.2.name=ヒゲ板グリル
+tile.dsCasing.3.name=尾びれフレーム
+
+#DeepSeiko machines
+ote.tn.ds=でっかい太った魚 DeepSeiko
+gt.blockmachines.deepseiko.name=でっかい太った魚 DeepSeiko
+ote.ds.mode.al=§b切り替え: 組立ラインモード（P0）
+ote.ds.mode.bec=§d切り替え: 凝縮物モード（凝縮物アダプターが必要）
+ote.tm.ds.5b=§d■ 凝縮物: 究極アップグレードを解放してフル性能に
+ote.tm.ds.perf2=§7マルチアンペアエネルギーハッチとレーザーハッチに対応
+ote.ds.struct.0=コントローラー: 鼻先の中央（構造文字 ~）
+ote.ds.struct.1=ハッチ枠（共通位置、構造文字 H）= 任意の標準GTハッチ: バス、入出力ハッチ、エネルギーハッチ、レーザーハッチなど
+ote.ds.struct.2=ブロック: 脂身筐体 / 組立室筐体（腹部 + 下面7マス）/ ヒゲ板グリル / 尾びれフレーム / 凝縮物アダプター
+ote.ds.struct.3=3つのリング = 3つのヒレチャンネル: 左ヒレ（時間）/ 右ヒレ（空間）/ 背ビレ（安定）、レベル1～10。1つのチャンネルはすべて同じレベルにする必要があります
+ote.ds.struct.4=ハッチの位置: 機械の頭部を囲むリング。コントローラーの真下もハッチ枠です
+ote.ds.hatch.universal=任意の標準GTハッチ（バス / 入出力 / エネルギー / レーザーなど）
+ote.tm.ds.0b=§7もしかしたら大いに役立つかも？！
+ote.tm.ds.perf=§7構造ブロックをアップグレードすると、速度、EU、並列数など機械全体が強化されます
+
+#DeepSeiko v1.3
+ote.tm.ds.type=クラス2 凝縮物究極兵器
+ote.tm.ds.0=§b未知のディメンションから来たでっかい太った魚
+ote.tm.ds.1=§b■ 組立ライン: 損失のないオーバークロック + データスティック不要
+ote.tm.ds.2=§b■ 組立ライン: 構造ブロックのTierで追加ボーナス
+ote.tm.ds.3=§d■ 凝縮物: 必要なのはレシピ自体の液体のみ。BECポイントの仕組みはそのままだが、より強力
+ote.tm.ds.4=§d■ 凝縮物: 機械アップグレード画面で解放し、レシピの要求に応じてナナイトのTierを上げます
+ote.tm.ds.5=§d■ 凝縮物: 演算カードで追加の速度（光学、量子、プランク、D99、D199、D999）… そして690？！
+ote.tm.ds.6=§cA§6t§et§ae§bn§dt§ci§6o§en §ai§bs §da§cl§6l §ey§ao§bu §dn§ce§6e§ed§a.
+ote.tm.ds.7=§d作者: §bLokisidus §d&& §9§zDeepSeek 41F
+
+#DeepSeiko v1.4 structure
+tile.dsCasing.4.name=組立室筐体
+tile.dsCasing.5.name=組立室筐体（UXV）
+tile.dsCasing.6.name=凝縮物アダプター
+tile.dsCasing.7.name=脂身筐体（水色）
+tile.dsCasing.8.name=脂身筐体（暗色）
+tile.dsCasing.9.name=左ヒレ
+tile.dsCasing.10.name=右ヒレ
+tile.dsCasing.11.name=背ビレ
+tile.nailongCasing.0.name=奶龍筐体
+tile.nailongCasing.1.name=黄桃缶筐体
+channels.123technology.ds_left_fin=左ヒレチャンネル（1 = 左ヒレブロック、2～10 = 時間遅延場生成器 粗製～鴻蒙）
+channels.123technology.ds_right_fin=右ヒレチャンネル（1 = 右ヒレブロック、2～10 = 時空圧縮場生成器 粗製～鴻蒙）
+channels.123technology.ds_top_fin=背ビレチャンネル（1 = 背ビレブロック、2～10 = 安定化場生成器 粗製～鴻蒙）
+
+#DeepSeiko recipe failure messages
+GT5U.gui.text.recipe_result.ds_need_adapter=凝縮物モードがロックされています（機械点検画面で凝縮物アダプターを4個使ってください）
+GT5U.gui.text.recipe_result.ds_nanite_low=スウォームのTierがこのレシピの条件を下回っています（機械点検画面でアップグレードしてください）
+
+# DeepSeiko GUI dashboard
+ote.ds.gui.mode.al=組立ライン
+ote.ds.gui.mode.bec=凝縮物
+
+item.DeepSeikoToken.name=DeepSeiko デバッグトークン
+tt.ds.token.0=デバッグ用の金トークン（通常プレイ向けではありません）
+
+# DeepSeiko v1.8 machine checkup / debug token
+otht.recipe.DeepSeikoUpgrade=§b§lDeepSeiko アップグレード
+ote.ds.upg.title=機械アップグレード
+ote.ds.upg.bec=凝縮物を解放
+ote.ds.upg.nanite=スウォーム Tier +1
+ote.ds.upg.ultimate=究極アップグレード
+ote.ds.gui.token=デバッグトークン有効: 演算最大 / 全アップグレード / 完璧な給餌
+tt.ds.token.1=コントローラーの演算スロットに入れる: 演算最大 + 全アップグレード
+tt.ds.token.2=消費されず、取り外すとすべて元に戻ります（デバッグ用アイテム、通常プレイ向けではありません）
+
+# DeepSeiko v1.9 console / rings / coolant
+ote.ds.gui.btn.console=DeepSeiko コンソール
+ote.ds.gui.probe.boost=現在のブースト
+ote.ds.gui.probe.ultimate=究極 x2 解放済み
+ote.ds.gui.probe.rings=リングのレベル（時間/空間/安定）
+ote.ds.upg.fill=インベントリから補充
+otht.recipe.DeepSeikoAL=§b§lDeepSeiko 組立
+item.DeepSeikoTokenSilver.name=DeepSeiko デバッグトークン（銀）
+tt.ds.token.silver=組立ラインのレシピページ用タブアイコン（銀、光沢なし）
+ote.ds.gui.speed=速度
+ote.ds.gui.upgrade=アップグレード
+ote.ds.gui.btn.openUpgrade=アップグレードを開く
+item.ComputeCenterD99.name=D99 演算センター
+item.ComputeCenterD199.name=D199 演算センター
+item.ComputeCenterD999.name=D999 演算センター
+tt.ds.compute.d99=演算カード - 係数 0.08
+tt.ds.compute.d199=演算カード - 係数 0.16
+tt.ds.compute.d999=演算カード - 係数 0.25
+item.RiceSingularity.name=米特異点
+item.SpacetimeCoolingCore.name=時空冷却コア
+tt.ds.core.0=§bあらゆるものを冷やせる
+tt.ds.singularity.0=§b白米1234杯を一点に圧縮したもの
+tt.ds.singularity.1=§7擬似安定ブラックホール封じ込めフィールド（安定ブラックホール）が必要
+ote.ds.gui.alNoUpgrade=組立ラインモードでは使えません
+GT5U.gui.text.recipe_result.ds_need_card=凝縮物モードにはコントローラースロットに演算カードが必要です（デバッグトークンも可）
+ote.tm.ds.hint.controller=コントローラー: 頭の先端
+ote.tm.ds.hint.bays=頭部リングの標準枠、任意のハッチ
+ote.tm.ds.hint.rings.2=各チャンネルのレベル1～10: 1 = ヒレブロック、2～10 = フィールド発生器（粗製～鴻蒙）
+ote.tm.ds.hint.rings.6=§b背ビレ（安定）§7: レベルごとに§a速度+2.5%§7、§bEU-2.5%§7 => 最大で§a×1.20 §7/ §b×0.80
+ote.tm.ds.hint.rings.5=§7右ヒレ（空間）: レベルごとに§bEU-5%§7、最小§b×0.50
+ote.tm.ds.hint.rings.4=§7左ヒレ（時間）: レベルごとに§a速度+5%§7（時間短縮）、最大§a×1.50
+GT5U.gui.text.shutdown.ds_no_card=§c演算カードが取り外されました
+
+# CropsNH Rice Crop
+cropsnh_crops.rice=稲
+
+# CropsNH Yellow Peach Grass
+cropsnh_crops.yellowPeachGrass=黄桃草
+cropsnh_crops.yellowPeachGrass.flavour=葉の間に桃がぶら下がっている。缶詰のように甘い。
+
+# CropsNH Bee Grass
+cropsnh_crops.beeGrass=蜂草
+
+# -- DeepSeiko: MUI2 panel / chat / shutdown --
+ote.ds.chat.modeLocked=§cクラフト中はモードを切り替えられません
+ote.ds.lang.computeCard=演算カード
+ote.ds.gui.compute=演算
+ote.ds.gui.boost=速度
+ote.ds.gui.power=電力
+ote.ds.gui.rate=レート
+ote.ds.gui.ring.time=時間
+ote.ds.gui.ring.space=空間
+ote.ds.gui.ring.stab=安定
+ote.ds.gui.throughput=§dスループット: %s pts/tick
+ote.ds.gui.nanite=ナナイト
+ote.ds.gui.ultimate=究極
+ote.ds.gui.state.unlocked=解放済み
+ote.ds.gui.state.locked=ロック中
+ote.ds.gui.state.done=完了
+ote.ds.gui.state.todo=未完了
+ote.ds.info.points=ポイント
+ote.ds.info.rate=レート
+ote.ds.info.perTick=pts/t
+ote.ds.info.eta=残り時間
+ote.ds.info.seconds=秒
+ote.ds.upg.done.bec=§6凝縮物: 完了
+ote.ds.upg.done.nanite=§6ナナイト: 完了
+ote.ds.upg.done.ultimate=§6究極: 完了
+ote.ds.upg.allDone=§6すべてのアップグレード完了
+ote.ds.gui.avatar1=§1今日はまだ何も食べてないの QAQ
+ote.ds.gui.avatar2=§1じっと見てたでしょ - ごはんちょうだい！？！
+oth.clone.speak=クローン: 私は誰--？ %s
+entity.123technology.entityNukeThrowable.name=投擲核
+entity.123technology.DogRed.name=§c赤い犬
+entity.123technology.DogBlue.name=§9青い犬
+#Items
+item.dogSpawnEgg.name=犬のスポーンエッグ
+# AbstractSanctum
+ote.tn.abstract_sanctum=抽象聖域
+ote.abstract_sanctum.mode.craft=クラフトモード
+ote.abstract_sanctum.mode.duplicate=複製モード
+ote.abstract_sanctum.chat.craft=クラフトモードに切り替えました
+ote.abstract_sanctum.chat.duplicate=複製モードに切り替えました
+ote.abstract_sanctum.chat.mode_locked=機械の稼働中はモードを切り替えられません
+ote.abstract_sanctum.gui.mana=マナ
+ote.abstract_sanctum.gui.salt=ワールドソルト
+ote.abstract_sanctum.gui.blood=血
+ote.abstract_sanctum.gui.config=§b✦ 素材倍率 ✦
+ote.abstract_sanctum.gui.range=§8範囲 1.0～10.0、刻み 0.1
+ote.abstract_sanctum.gui.open_usage=§eクリックで関連するNEIレシピとブックマークを表示
+ote.abstract_sanctum.gui.parallel=§6現在の並列数:§f %s
+ote.abstract_sanctum.gui.core.active=§b✦ 聖域コア: §aマナ回路が共鳴中
+ote.abstract_sanctum.gui.core.idle=§5✦ 聖域コア: §7待機中。ルーン配列は安定している
+ote.abstract_sanctum.upgrade.mana=§b永遠のマナプール: マナのコストがゼロになる
+ote.abstract_sanctum.upgrade.salt=§6アカシックレコード: ワールドソルトのコストがゼロになる
+ote.abstract_sanctum.upgrade.blood=§cアーモックのブラッドオーブ: 生命の精髄のコストがゼロになる
+ote.abstract_sanctum.tooltip.0=§d✦ 抽象聖域 ✦ §7- 秘術クラフト統合
+ote.abstract_sanctum.tooltip.1=§d❖ §7「秘術の大量生産？ 俺のマナプールを持っててくれ。」
+ote.abstract_sanctum.tooltip.2=§5❖ §7「魔術師は呪文を唱え、機械は残業する。」
+ote.abstract_sanctum.tooltip.3=§b❖ §7「複製はズルじゃない。スループットだ。」
+ote.abstract_sanctum.tooltip.4=§b✦ クラフトの儀 §7Botania、Thaumcraft、Blood Magicの古のレシピを再現します
+ote.abstract_sanctum.tooltip.5=§6◆ 並列 §7§fクラフト基本1。損失のあるオーバークロック、1回ごとに+2
+ote.abstract_sanctum.tooltip.6=§5✦ 残響複製 §7LVレシピ。3種の資源からアイテムを複製し、触媒の入力は消費しない
+ote.abstract_sanctum.tooltip.7=§6◆ 並列 §7§f損失のないオーバークロック。複製基本64、1回ごとに×2
+ote.abstract_sanctum.tooltip.8=§3◆ マナ回路 §7液体マナと生命の精髄はハッチから入ります
+ote.abstract_sanctum.tooltip.9=§e◆ オガネソンサージ §7液体入力ハッチ（MEパターンバッファは不可）から1回につき144 mB。クラフト並列+4、複製並列+64
+ote.abstract_sanctum.tooltip.10=§a◆ ガラスの権能 §7ZPM以上のガラスでマルチアンペアエネルギーハッチ、UIV以上のガラスでレーザーエネルギーハッチが解放
+ote.abstract_sanctum.tooltip.11=§c✖ エネルギー禁制 §7TecTechのマルチアンペアワイヤレスエネルギーハッチは拒否されます。通常のGTワイヤレスハッチは使えます
+ote.abstract_sanctum.tooltip.12=§b✦ 加速則 §7F(x, y, z)=1+3.23×(∫qx[1, x]+∫qy[1, y]+∫qz[1, z])
+ote.abstract_sanctum.tooltip.13=§8◆ 加速曲線 §7tは対応する素材倍率
+ote.abstract_sanctum.tooltip.14=§8qx(t)=0.01+1/(1+exp(160(t-1.05)))
+ote.abstract_sanctum.tooltip.15=§8qy(t)=0.01+1/(1+exp(8(t-3.50)))
+ote.abstract_sanctum.tooltip.16=§8qz(t)=0.01+1/(1+exp(40(t-1.20)))
+ote.abstract_sanctum.tooltip.17=§9 機械にマナ、ワールドソルト、生命の精髄を十分に供給し続けてください！
+ote.abstract_sanctum.tooltip.18=§6✦ エンドゲームコア §7専用のGUIスロット3つで、マナ、ワールドソルト、生命の精髄のコストをなくせます
+ote.abstract_sanctum.tooltip.19=§9作者: §z§l§bNMCの終焉の使者 - 0g123451
+ote.abstract_sanctum.tooltip.20=§c§lこの機械の稼働中に、邪悪な奶龍の笑い声が世界に響き渡るかどうかを設定できます…
+ote.abstract_sanctum.tooltip.21=§c§lこれが噂の§e奶§c病というやつか？
+otht.recipe.AbstractSanctumCraft=抽象聖域 - クラフト
+otht.recipe.AbstractSanctumDuplicate=抽象聖域 - 複製
+ote.ds.nei.nanite.line1=§bナナイトスウォームを
+ote.ds.nei.nanite.line2=§bTier %s にアップグレードする必要があります
+GT5U.gui.text.recipe_result.ote_no_schematic=§4設計図チップハッチに必要な設計図チップを入れてください。
+ote.tn.rocket_schematic_hatch=設計図チップハッチ
+ote.tt.rocket_schematic_hatch.0=8スロット、T1～T8のロケット設計図のみ受け付けます
+ote.tt.rocket_schematic_hatch.1=設計図チップを消費せずにロケット組立工房へ供給します。
+ote.nasa.missing_schematic_hatch=指定のハッチ位置に設計図チップハッチを1つ設置してください。
+ote.nasa.schematic_hatch_hint=指定のハッチ位置のどこかに1つ設置
+ote.nasa.nei.schematic_hint=設計図チップハッチに入れます。消費されません。
+ote.nasa.waila.perfect_oc.enabled=完全オーバークロック: 有効
+ote.nasa.waila.perfect_oc.disabled=完全オーバークロック: 無効
+otht.tier.1=Ross123b
+
+# ==== entangled condensate fluids ====
+fluid.entangled_oth_void=もつれた虚空エントロピー流
+fluid.entangled_oth_void.name=もつれた虚空エントロピー流
+fluid.entangled_oth_stars=もつれた溶融星屑
+fluid.entangled_oth_stars.name=もつれた溶融星屑
+fluid.entangled_oth_superconductoruiv=もつれたUIV超伝導体ベース
+fluid.entangled_oth_superconductoruiv.name=もつれたUIV超伝導体ベース
+fluid.entangled_oth_superconductorumv=もつれたUMV超伝導体ベース
+fluid.entangled_oth_superconductorumv.name=もつれたUMV超伝導体ベース
+fluid.entangled_oth_mutatedlivingsolder=もつれた変異生体はんだ
+fluid.entangled_oth_mutatedlivingsolder.name=もつれた変異生体はんだ
+
+# ==== GregTech material names ====
+Material.galaxy=溶融銀河
+Material.voidentropy=虚空エントロピー流
+Material.stars=溶融星屑
+Material.lcl=L.C.L
+Material.fuela=§d高オクタン超ナクアダロケット燃料
+Material.fuela_de=§d使用済み高オクタン超ナクアダロケット燃料
+Material.promoterzpm=原子分離促進剤
+Material.promoteruev=超次元プラズマ促進剤
+Material.hcl10=スーパー塩酸
+Material.hcl100=エクストリーム塩酸
+Material.hcl1000=ストレンジ塩酸
+Material.hcl10000=マジック塩酸
+Material.hcl100000=ファイナル塩酸
+Material.irossm=イリジオサマリウム
+Material.gunmu=観測可能なlog0 - 超理学ポリマー
+Material.degunmu=観測不能なlog0 - 超理学ポリマー
+
+# ==== GT fluid names ====
+fluid.galaxy=溶融銀河
+fluid.galaxy.name=溶融銀河
+fluid.voidentropy=虚空エントロピー流
+fluid.voidentropy.name=虚空エントロピー流
+fluid.stars=溶融星屑
+fluid.stars.name=溶融星屑
+fluid.lcl=L.C.L
+fluid.lcl.name=L.C.L
+fluid.fuela=§d高オクタン超ナクアダロケット燃料
+fluid.fuela.name=§d高オクタン超ナクアダロケット燃料
+fluid.fuela_de=§d使用済み高オクタン超ナクアダロケット燃料
+fluid.fuela_de.name=§d使用済み高オクタン超ナクアダロケット燃料
+fluid.promoterzpm=原子分離促進剤
+fluid.promoterzpm.name=原子分離促進剤
+fluid.promoteruev=超次元プラズマ促進剤
+fluid.promoteruev.name=超次元プラズマ促進剤
+fluid.hcl10=スーパー塩酸
+fluid.hcl10.name=スーパー塩酸
+fluid.hcl100=エクストリーム塩酸
+fluid.hcl100.name=エクストリーム塩酸
+fluid.hcl1000=ストレンジ塩酸
+fluid.hcl1000.name=ストレンジ塩酸
+fluid.hcl10000=マジック塩酸
+fluid.hcl10000.name=マジック塩酸
+fluid.hcl100000=ファイナル塩酸
+fluid.hcl100000.name=ファイナル塩酸
+fluid.molten.irossm=溶融IrOsSm
+fluid.molten.irossm.name=溶融IrOsSm
+fluid.molten.gunmu=溶融 観測可能なlog0 - 超理学ポリマー
+fluid.molten.gunmu.name=溶融 観測可能なlog0 - 超理学ポリマー
+fluid.molten.degunmu=溶融 観測不能なlog0 - 超理学ポリマー
+fluid.molten.degunmu.name=溶融 観測不能なlog0 - 超理学ポリマー
+
+### Quest Lines ###
+
+# Void Nexus Matrix
+ote.tn.vnm=虚空ネクサスマトリックス
+ote.tt.vnm=古参たちの魔法と技術の究極創造物 - メガエッセンシア発電機 ┊ サイオニック発電機
+Material.ManifestedPsionics=顕現サイオニクス
+Material.manifestedpsionics=顕現サイオニクス
+item.VoidPotential.name=虚空ポテンシャル
+item.PsionicStabilizer.name=サイオニック安定器
+ote.tn.pmm=サイオニック顕現モジュール
+ote.tm.pmm.machine_type=サイオニック顕現モジュール
+ote.tm.pmm.controller=サイオニック顕現モジュール コントローラー
+ote.pmm.struct.description=5x2x5。土台は秘術筐体で、入力バス、入力ハッチ、出力バスと置き換え可
+ote.tm.pmm.1=自動建築で置かれたブラッディ・イコリウムブロックと置き換えて、虚空ネクサスマトリックスの任意モジュールとして設置します
+ote.tm.pmm.2=「サイオニック調和」を持つ虚空ネクサスマトリックスと、ホストの入力エネルギーハッチからのEUが必要です。発電出力はモジュールの充電には使われません
+ote.tm.pmm.3=「生命の織り契約」でコントローラーのナナイト加速が解放されます。Tierごとに20%
+ote.tm.pmm.4=オーバークロック用の液体はこのモジュールに直接供給してください。ホストはオーバークロック用には受け付けません
+ote.tm.pmm.5=ホストの入力エネルギーはリンクされたモジュールに均等に分配され、使われなかった分は再分配されます。レシピは無制限にTierを飛ばせ、オーバークロックはバッファ内のEUとオーバークロック液体のみで制限されます
+ote.pmm.gui.header=§bサイオニック顕現 // モジュール診断
+ote.pmm.gui.link=§7ホストとのリンク: §f
+ote.pmm.gui.linked=§a接続中
+ote.pmm.gui.unlinked=§c未接続
+ote.pmm.gui.host=§7ホストのTier: §f
+ote.pmm.gui.rated=§7定格入力: §e
+ote.pmm.gui.oc_limit=§7現在使用できるアンペア: §e
+ote.pmm.gui.parallel_limit=§7並列数上限: §b
+ote.pmm.gui.host_buffer=§7ホストの入力バッファ: §6
+ote.pmm.gui.buffer=§7モジュールのバッファ: §6
+ote.pmm.gui.usage=§7現在の消費電力: §c
+ote.pmm.gui.separator=§8━━━━━━━━━━━━━━━━━━━━
+ote.pmm.gui.nanite=§7「生命の織り契約」ナナイト: §a
+ote.pmm.gui.potential=§7「外界の客人」ポテンシャル速度: §d
+ote.pmm.gui.permanent=§7「暗き川」永続速度: §d
+ote.pmm.gui.total_speed=§7ノード加速後の時間: §b
+ote.pmm.gui.overclock=§7オーバークロック回数 / 時間の除数: §e
+ote.pmm.gui.final_duration=§7オーバークロック込みの最終時間: §b
+ote.pmm.gui.progress=§7レシピの進行: §f
+ote.tm.vnm.1=§d✦ 六相の交わる所で、エッセンシアの残響は虚空を照らす永遠の残り火へと鍛えられる。
+ote.tm.vnm.2=§b❖ 虚空の果てなきサイオニックエネルギーがマトリックスに注がれるとき、エッセンシアは現実そのものに認められた究極のエネルギー源となる。
+ote.tm.vnm.3=§d これは見えてはいけないはずだった§kasdasd§h。§kasdasdas.
+ote.tm.vnm.4=§6━━━━━━━━━━━━━━━━━━━━
+ote.tm.vnm.5=§6✦ 構造（警告: この構造は巨大で、クラッシュの原因になる可能性があります）
+ote.tm.vnm.6=§b構造 §7 266 × 233 × 266。コントローラーのオフセット (133, 115, 129)。
+ote.tm.vnm.7=§b設置 §7 推奨するコントローラーの高さ: Y=118。周囲に広く何もない空間を確保してください。
+ote.tm.vnm.8=§b出力 §7 基本並列数 2,000,000。発電はレーザーダイナモハッチのみ受け付けます。
+ote.tm.vnm.9=§b入力 §7 入力バスかデュアル入力ハッチが最低1つ必要。エッセンシアは高度エッセンシア在庫入力バス（ME）から供給する必要があります。
+ote.tm.vnm.10=§b充電 §7 ホストの入力エネルギーハッチはサイオニックモジュールの充電専用で、発電には使われません。
+ote.tm.vnm.11=§b操作 §7 対応するノードを解放した後、ワイヤレス出力とエッセンシア/アイテム入力はそれぞれのGUIボタンで切り替えます。
+ote.tm.vnm.12=§6━━━━━━━━━━━━━━━━━━━━
+ote.tm.vnm.13=§6✦ Tierごとの構造ブロック
+ote.tm.vnm.14=§7C、D、E、G、Hの位置はすべて、同じ構造Tierに記載されたブロックを使う必要があります。
+ote.tm.vnm.15=§6T1 UHV §7C ドラゴン集合筐体(9) / D BartWorksの実ガラス(6) / E 耐熱トリニウムめっき筐体(11) / G Tairitsu高度筐体(10106) / H GoodGeneratorの魔法筐体(0)
+ote.tm.vnm.16=§6T2 UEV §7C ワイバーン集合筐体(10) / D BartWorksの実ガラス(6) / E 耐熱トリニウムめっき筐体(11) / G Tairitsu高度筐体(10106) / H GoodGeneratorの魔法筐体(0)
+ote.tm.vnm.17=§6T3 UIV §7C ドラコニック集合筐体(11) / D 全注入ガラス(2) / E 耐熱トリニウムめっき筐体(11) / G 準安定オガネソン高度筐体(10111) / H GoodGeneratorの魔法筐体(0)
+ote.tm.vnm.18=§6T4 UMV §7C カオティック集合筐体(12) / D 無限サイオニック結晶ガラス(6) / E 重力安定化筐体(0) / G サイオニック注入現実安定化ブロック(3) / H 核融合機械筐体 Mk-IV(0)
+ote.tm.vnm.19=§6T5 UXV §7C 亜空間ポテンシャル遮蔽ブロック(4) / D 安定時空ポテンシャルガラス(7) / E 重力安定化筐体(0) / G 虚空空間安定化ブロック(5) / H サイオニック包装機械安定化シェル(2)
+ote.tm.vnm.20=§7Fとコントローラー付近の秘術筐体（X）はハッチに置き換えられる位置です。自動建築ではサイオニック顕現モジュールの枠（A）にブラッディ・イコリウムブロックが置かれます。
+ote.tm.vnm.21=§6━━━━━━━━━━━━━━━━━━━━
+ote.tm.vnm.22=§6✦ 燃焼触媒
+ote.tm.vnm.23=§7このラウンドのエッセンシア総量をEとします。割り算はすべて整数の切り捨て。上の段階では下位Tierの触媒もすべて必要です。
+ote.tm.vnm.24=§bUEV以上 §f溶融コズミックニュートロニウム§7: 144 × floor(E / 1,000) L。不足すると総EU出力が0.60倍。
+ote.tm.vnm.25=§bUIV以上 §f半安定反物質§7: 10 × floor(E / 1,000,000) L。不足すると総EU出力が0.01倍。
+ote.tm.vnm.26=§bUMV以上 §fプロトマター§7: 1,000 × floor(E / 100,000) L。なければそのラウンドは何も生成しません。
+ote.tm.vnm.27=§bUMV以上 §fクリエイティブエッセンシアセル§7: floor(E / 100,000) 個。なければそのラウンドは何も生成しません。
+ote.tm.vnm.28=§bUXV以上 §f溶融エタニティ§7: 固定6,000 L。なければそのラウンドは何も生成しません。
+ote.tm.vnm.29=§bUXV以上 §fクリエイティブエッセンシアセル§7: さらに固定で64個。なければそのラウンドは何も生成しません。
+ote.tm.vnm.30=§c重要な触媒が1つでも欠けると、そのラウンドは発電しません。
+ote.tm.vnm.31=§7ノードの前提条件を満たし、アップグレード素材は通常のアイテム入力バスから供給してください。
+ote.tn.esib=高度エッセンシア在庫入力バス（ME）
+ote.tm.esib.0=エッセンシアのフィルタースロットが16個。フィルターなしならMEネットワークの全エッセンシアを引き出します。
+ote.tm.esib.1=AEのチャンネルとネットワークの電力が必要。エッセンシアはレシピが実際に開始したときだけ取り出されます。
+ote.tm.esib.2=虚空ネクサスマトリックスと最高Tierの大型エッセンシア発電機で使います。
+ote.esib.gui.title=高度エッセンシア在庫入力バス（ME）
+ote.esib.gui.state=ネットワークの状態
+ote.esib.gui.state.online=オンライン
+ote.esib.gui.state.idle=待機中
+ote.esib.gui.state.offline=オフラインまたは電力なし
+ote.esib.gui.note=フィルタースロットを設定しなくても、MEネットワーク内の全エッセンシアを自動で表示します。
+tt.void_nexus.glass.6.0=§7構造ガラスのTier: §bUIV
+tt.void_nexus.glass.6.1=§8構造サブチャンネルなしの具体的なガラスブロックとして認識されます。虚空ネクサスのガラス位置では、使用可能なガラスブロックを混ぜて使えます。
+tt.void_nexus.glass.7.0=§7構造ガラスのTier: §dUMV
+tt.void_nexus.glass.7.1=§8構造サブチャンネルなしの具体的なガラスブロックとして認識されます。虚空ネクサスのガラス位置では、使用可能なガラスブロックを混ぜて使えます。
+tile.nailongCasing.2.name=サイオニック包装機械安定化シェル
+tile.nailongCasing.3.name=サイオニック注入現実安定化ブロック
+tile.nailongCasing.4.name=亜空間ポテンシャル遮蔽ブロック
+tile.nailongCasing.5.name=虚空空間安定化ブロック
+tile.nailongCasing.6.name=無限サイオニック結晶ガラス
+tile.nailongCasing.7.name=安定時空ポテンシャルガラス
+otht.nei.void_nexus.aspect=§7相: §b%s §8(%s)
+otht.nei.void_nexus.heat=§7基本熱量: §6%s EU
+otht.nei.void_nexus.level=§7熱レベル: §d%s
+otht.nei.void_nexus.note=§8アイコンは表示用です。実際のエッセンシアは高度エッセンシア在庫入力バス（ME）から引き出されます
+ote.vnm.struct.description=266x233x266の外部スキャン。雪の位置にハッチを置けます。コントローラーには杖が必要です。
+ote.vnm.struct.wands=コントローラー本体にThaumcraftの杖が必要です。
+ote.vnm.struct.laser_only=レーザーダイナモハッチのみ受け付けます。
+ote.vnm.struct.module_power=サイオニックモジュールの充電専用です。
+ote.vnm.struct.no_laser=レーザーダイナモハッチが最低1つ必要です。
+ote.vnm.struct.upgrade_mismatch=Tierブロックが一致しません。同じTierに記載されたC、D、E、G、Hのブロックを確認してください。
+ote.vnm.struct.incomplete=構造が不完全です。ホログラムプロジェクターで足りない、または間違ったブロックの位置を確認してください。
+ote.vnm.mode=ワイヤレス出力: %s。アイテム入力: %s
+ote.vnm.potential.deposit_success=入力バスから虚空ポテンシャルを預け入れました
+ote.vnm.potential.withdraw_success=虚空ポテンシャルを出力バスへ排出しました
+ote.vnm.potential.u28_required=§c「己の道を見つける」が必要です
+ote.vnm.potential.full=§c虚空ポテンシャルはすでに上限の200ポイントです
+ote.vnm.potential.no_input=§c入力バスに虚空ポテンシャルのアイテムがありません
+ote.vnm.potential.empty=§c機械に引き出せる虚空ポテンシャルがありません
+ote.vnm.potential.no_output=§c出力バスがないか、空きが足りません
+ote.vnm.wireless=オン
+ote.vnm.laser=レーザーハッチ
+ote.vnm.material=オン
+ote.vnm.essentia=エッセンシア
+ote.vnm.waila.power=発電量
+ote.vnm.waila.stage=段階
+ote.vnm.waila.potential=虚空ポテンシャル
+ote.vnm.waila.deviation=位相偏差
+ote.vnm.waila.heat=平均熱量
+ote.vnm.waila.parallel=並列数
+ote.vnm.waila.modules=リンク中のモジュール
+ote.vnm.waila.u26=スターゲート結晶ボーナス
+ote.vnm.gui.active=マトリックスコア オンライン
+ote.vnm.gui.idle=マトリックスコア オフライン
+ote.vnm.gui.upgrade_map=虚空昇華グリッドを開く
+ote.vnm.gui.upgrade_hint=28個の研究ノード、虚空ポテンシャル、同期状態を確認します
+ote.vnm.gui.wireless=ワイヤレスモードを切り替え
+ote.vnm.gui.u16_required=「虚空へ入る」が必要です
+ote.vnm.gui.u17_required=「大地を形作る者」が必要です
+ote.vnm.gui.mode.animation=§7虚空の稼働アニメーション
+ote.vnm.gui.mode.on=§aオン
+ote.vnm.gui.mode.off=§8オフ
+ote.vnm.gui.mode.wireless=§7エネルギーリンク
+ote.vnm.gui.mode.material=§7燃料入力モード
+ote.vnm.gui.mode.items=§dアイテムモードでは、アイテム入力バスにあるエッセンシアの相を持つアイテムを使います。
+ote.vnm.gui.mode.essentia=§bエッセンシアモードでは、高度MEエッセンシア在庫入力バスからエッセンシアを引き出します。
+ote.vnm.gui.mode.free=§7いつでも切り替え可能
+ote.vnm.gui.required_structure_tier=構造Tier T%s が必要（現在 T%s）
+ote.vnm.gui.synchronized=§b同期済み / 解放済み
+ote.vnm.gui.header=§b✦ 虚空リンク // ネクサス司令
+ote.vnm.gui.stage=§7段階       §f
+ote.vnm.gui.modules=§7モジュール   §b
+ote.vnm.gui.output=§7出力       §6
+ote.vnm.gui.phase=§7位相偏差     §5
+ote.vnm.gui.heat=§7平均熱量     §d
+ote.vnm.gui.heat_short=§7熱量 §d
+ote.vnm.gui.grid=§7並列数      §b
+ote.vnm.gui.veil=§7虚空ポテンシャル §d
+ote.vnm.gui.wand=§7杖のVis     §a
+ote.vnm.gui.wand_short=§7杖 §a
+ote.vnm.gui.star_array=§7星界アレイ燃焼 §e
+ote.vnm.gui.star_array.on=有効 | 六相バランス強制 | 虚空ポテンシャル出力 ×4
+ote.vnm.gui.star_array.off=無効
+ote.vnm.gui.core_crystal=§7スターゲートコア §e
+ote.vnm.gui.core_crystal.on=検出
+ote.vnm.gui.core_crystal.off=未検出
+ote.vnm.gui.stargate=§7スターゲート共鳴 §e
+ote.vnm.gui.separator=§8━━━━━━━━━━━━━━━━━━━━
+ote.vnm.gui.link=§7リンク      §f
+ote.vnm.gui.wireless_on=§bワイヤレス
+ote.vnm.gui.wireless_off=§8レーザー
+ote.vnm.gui.material_on=§dアイテム入力
+ote.vnm.gui.material_off=§bエッセンシア
+ote.vnm.gui.potential.deposit=§a入力バスから虚空ポテンシャルを預け入れます（最大200ポイント）
+ote.vnm.gui.potential.withdraw=§d虚空ポテンシャルをアイテムとして出力バスへ引き出します
+ote.vnm.gui.potential.title=§d✦ 虚空ポテンシャル転送
+ote.vnm.gui.potential.value=§7蓄え  §d
+ote.vnm.gui.potential.open_hint=§8ポテンシャル転送パネルを開く
+ote.vnm.gui.potential.deposit_short=§a▼  預け入れ
+ote.vnm.gui.potential.withdraw_short=§d▲  引き出し
+ote.vnm.gui.potential.auto_on=§b↻  自動出力: オン
+ote.vnm.gui.potential.auto_off=§7↻  自動出力: オフ
+ote.vnm.gui.potential.auto_tooltip=§720 tickごとに、対応する出力バス（ME出力バスを含む）へ虚空ポテンシャルを搬出します
+ote.vnm.gui.potential.u28_required=§7「己の道を見つける」が必要です
+ote.vnm.gui.grid_title=§b✦ 虚空ネクサス // 昇華グリッド
+ote.vnm.gui.grid_summary=§d%s§7/28 ノード  §8| §b並列 %s  §8| §dポテンシャル %s
+ote.vnm.gui.required_stage=最低段階
+ote.vnm.gui.current_stage=現在の段階
+ote.vnm.gui.purchased=§b解放済み・有効
+ote.vnm.gui.purchased_inactive=§e解放済み。効果を発揮するには、より高い現在段階または構造Tierが必要です。
+ote.vnm.gui.purchase.click=§e左クリックでアップグレード素材を納入します。コストはNEIを参照。
+ote.vnm.gui.purchase.requirements=§c現在の段階または構造Tierが足りません
+ote.vnm.gui.purchase.success=§bアップグレード完了。ノードを有効化しました
+ote.vnm.gui.purchase.already=§bこのノードはすでに解放済みです
+ote.vnm.gui.purchase.stage_locked=§c現在の機械の段階が足りません
+ote.vnm.gui.purchase.tier_locked=§c現在の構造Tierが足りません
+ote.vnm.gui.purchase.unformed=§cノードを有効化する前にマトリックスを形成してください
+ote.vnm.gui.prerequisites=前提ノード: %s
+ote.vnm.gui.purchase.prerequisites=§c必要な前提ノードが解放されていません
+ote.vnm.gui.purchase.materials_missing=§cアップグレード素材が足りません。通常のアイテム入力バスとNEIのコストを確認してください。
+ote.vnm.gui.purchase.materials_unavailable=§cアップグレード素材を登録できませんでした
+ote.vnm.gui.lore=§d研究記録
+ote.vnm.gui.effect=§bアップグレード効果
+GT5U.gui.text.recipe_result.void_nexus_wand_charge=ホストの杖がないか、このラウンドに必要なVisが足りません
+GT5U.gui.text.recipe_result.psionic_module_not_connected=サイオニック顕現モジュールが虚空ネクサスマトリックスにリンクされていません
+GT5U.gui.text.recipe_result.psionic_module_harmony_required=ホストが「サイオニック調和」を完了していません
+GT5U.gui.text.recipe_result.psionic_module_advanced_locked=高度な顕現レシピには「己の道を見つける」が必要です
+GT5U.gui.text.recipe_result.psionic_module_insufficient_buffer=モジュールのバッファでは次のtickのレシピ電力を払えません
+
+tc.research_name.OTH_VOID_NEXUS_1=サイオニック理論
+tc.research_page.OTH_VOID_NEXUS_1.description=長い間、エッセンシアはこの世界の基本的な構成要素とみなされてきた。抽出し、保存し、混ぜ合わせ、物質の形を変えるのに使える。<BR>だが我々はエッセンシアそのものの本質を真に理解したことは一度もない。<BR>六つの原初の相は完全に独立しているわけではない。それらの間には微妙なつながりがあるようで、そこには我々が今理解しているどんなものよりも多くのエネルギーが秘められているのかもしれない。<BR>我々はもはやエッセンシアをただ使うだけでは満足しない。<BR>理解しようと試みるのだ。
+tc.research_page.OTH_VOID_NEXUS_1.effect=虚空ネクサスマトリックスの基本発電モードを解放します。
+tc.research_name.OTH_VOID_NEXUS_2=ハイパーガイア結晶通信機
+tc.research_page.OTH_VOID_NEXUS_2.description=ガイア結晶に秘められた力は、我々の予想をはるかに超えていた。<BR>高度生体プロセッサーで内部構造を解析した結果、この結晶は遠くのエネルギー源とつながれることがわかった。エネルギーを蓄えるだけではなく、どうやら世界中のサイオニック活動を感知できるらしい。<BR>この性質をマトリックスで活用できれば、従来の送電の制約の多くを回避できるかもしれない。<BR>我々はより遠くへ信号を送ろうとしている。<BR>返事がどこから来るのかは、まだわからない。
+tc.research_page.OTH_VOID_NEXUS_2.effect=基本発電量 +10%。相の燃焼効率 +5%。<BR>構造Tier倍率: exp(1.5 × (n - 1))
+tc.research_name.OTH_VOID_NEXUS_3=無限の杖充填
+tc.research_page.OTH_VOID_NEXUS_3.description=現在の六相サイクルには容認できない欠陥がある。杖のVisの蓄えでは、マトリックスを長時間動かし続けられないのだ。<BR>頻繁に機械を止め、杖を充填し、再起動しなければならない。<BR>この規模の工業にとって、そんな保守はあまりに原始的だ。<BR>幸い、インフィニティインゴットが問題を解決してくれる。<BR>インフィニティで強化した充填システムとクリスタルマトリックスの杖キャップがあれば、杖のVisの補充を心配する必要はもうない。<BR>それらは固く締めたボルトのように、マトリックスの恒久的な一部となる。
+tc.research_page.OTH_VOID_NEXUS_3.effect=コントローラーの杖が6種の原初Visを一切消費しなくなります。<BR>構造Tier倍率: exp(1)
+tc.research_name.OTH_VOID_NEXUS_4=血のルーン節約器
+tc.research_page.OTH_VOID_NEXUS_4.description=魔力は必ずしも我々の外のどこかから来るわけではない。<BR>血と魔法とエッセンシアには奇妙なつながりがある。血のルーンはそのつながりを利用し、本来なら膨大なエッセンシアを消費する工程を、より直接的なエネルギーの交換へと変える。<BR>当初、我々はこの技術を工業機械に使うことをためらっていた。<BR>だが一連の実験の後、それが機能することを認めざるを得なかった。<BR>認めることを拒んだからといって、消えるわけではない代償もある。
+tc.research_page.OTH_VOID_NEXUS_4.effect=マトリックスは1 tickあたり1,440 Lの生命の精髄を消費して、発電量を15%増やせます。<BR>構造Tier倍率: exp(1.6 × (n - 1))
+tc.research_name.OTH_VOID_NEXUS_5=次元を越えて
+tc.research_page.OTH_VOID_NEXUS_5.description=我々は今や六つの原初の相を安定して抽出・変換できる。<BR>だが既存の構造をどれだけ改良しても、マトリックスの出力は常に同じ天井にぶつかる。<BR>実験を重ねるうちに、問題は機械そのものではないと気づき始めた。<BR>我々の住む空間こそが本当の制約なのかもしれない。<BR>エネルギーが三次元空間を通らなければならないのなら、四つ目の方向を探してみてはどうだろう？<BR>我々の知る世界の向こうには、探索すべき空間がまだあるのかもしれない。
+tc.research_page.OTH_VOID_NEXUS_5.effect=相の燃焼効率 +10%。<BR>Tier 9の相の相対倍率を1.8に引き上げます。
+tc.research_name.OTH_VOID_NEXUS_6=虚空リンク理論
+tc.research_page.OTH_VOID_NEXUS_6.description=我々はマトリックス内に安定した空間の折り目を作ることに成功した。<BR>だがある実験の最中、エネルギーの測定値が説明のつかない形で急変した。<BR>エネルギーの一部が、想定された経路をたどらずに消えたのだ。<BR>それは我々が観測できない領域に入り込んだようだった。<BR>さらなる実験で、これが偶然ではないことがわかった。我々は現実の外にある領域を発見し、初期の結果からそこへのリンクを確立できることが確かめられた。<BR>我々はそれを虚空と呼ぶ。<BR>これからは、自分たちの世界から力を引き出すだけではない。<BR>その向こうへ手を伸ばしてみるのだ。
+tc.research_page.OTH_VOID_NEXUS_6.effect=六相が完全に均衡しているとき、位相倍率は B = 1.8 - 0.8D。<BR>稼働3,600秒ごとに45%の確率で、近くのプレイヤーが一時的な歪み（Warp）を1得ます。<BR>虚空ポテンシャルを解放します。<BR>虚空ポテンシャルは以下の活動で得られ、分岐アップグレードに使う内部通貨です。<BR>連続稼働7,200秒ごとに虚空ポテンシャル+1。<BR>エッセンシア1G消費ごとに虚空ポテンシャル+1。<BR>六相が完全に均衡した状態での稼働900秒ごとに虚空ポテンシャル+1。
+tc.research_name.OTH_VOID_NEXUS_7=魂月の巣
+tc.research_page.OTH_VOID_NEXUS_7.description=虚空は空っぽではない。<BR>最初の安定したリンクを確立した後、我々は奇妙なエネルギーの揺らぎを捉えた。<BR>それには、遠くの天体が呼吸しているかのような明確なリズムがあった。<BR>さらに驚くべきことに、その信号は魂、記憶、知覚に関する豊富な情報を運んでいた。<BR>我々はそのリズムをモデル化し、揺らぎを保持できる構造を作り上げた。<BR>我々はそれを魂月の巣と呼ぶ。<BR>虚空の深みのどこかには、虚空自身の月があるのかもしれない。
+tc.research_page.OTH_VOID_NEXUS_7.effect=時間、魂、星の相の熱量が2倍になります。<BR>発電量 +10%。
+tc.research_name.OTH_VOID_NEXUS_8=飢えたる道具
+tc.research_page.OTH_VOID_NEXUS_8.description=道具は文明の延長である。<BR>最初の石器から物質の構造を変えられる工業機械まで、我々は常に道具に自らの意志を託そうとしてきた。<BR>虚空はその意志を感じ取れるようだ。<BR>ある実験では、ありふれた道具が、その素材だけでは説明できないほど強い反応を示した。<BR>我々は疑い始めた。道具の力は作りから来るのではなく、<BR>使い手がどれほどそれを使いたいと願うかから来るのではないかと。<BR>その力を引き出せれば、機械そのものが我々の使う道具の限界を超えられるかもしれない。
+tc.research_page.OTH_VOID_NEXUS_8.effect=道具、工作、機構の相の熱量が2倍になります。<BR>マトリックスの発電量 +10%。
+tc.research_name.OTH_VOID_NEXUS_9=生命の織り
+tc.research_page.OTH_VOID_NEXUS_9.description=生命とは奇妙な現象だ。<BR>単なる物質の集まりでも、簡単に複製できるエネルギーの配列でもない。<BR>最初の細胞から複雑な生態系まで、生命は隠れた模様に従っているように見える。<BR>虚空の中で、我々はその模様の痕跡を見つけた。<BR>それは無数の細い糸のようで、我々にはほとんど理解できない全体へと織り合わされている。<BR>我々はこれらの糸をマトリックスに織り込み始めた。<BR>新たな可能性が形を成しつつある。
+tc.research_page.OTH_VOID_NEXUS_9.effect=生命、精神、死の相の熱量が2倍になります。<BR>マトリックスの発電量 +10%。
+tc.research_name.OTH_VOID_NEXUS_10=世界を喰らうもの
+tc.research_page.OTH_VOID_NEXUS_10.description=我々は虚空の中で太古のエネルギー反応を発見した。<BR>それには明確な形も決まった境界もない。<BR>ただ周囲のすべてを喰らい、喰らったものを同化するだけだ。<BR>それに意識があるのかは誰にもわからない。<BR>だが我々の存在を感じ取っているようだ。<BR>我々はその振る舞いを模倣し、マトリックスで働かせようとした。<BR>それは途方もなく危険な実験だった。
+tc.research_page.OTH_VOID_NEXUS_10.effect=暴食、傲慢、汚染の相の熱量が2倍になります。<BR>マトリックスの発電量 +10%。
+tc.research_name.OTH_VOID_NEXUS_11=サイオニック調和
+tc.research_page.OTH_VOID_NEXUS_11.description=以前の実験では、あらゆる種類のエネルギーを同じ規則に従わせようとした。<BR>だが魂月の巣、飢えたる道具、生命の織り、世界を喰らうものは、まったく異なる振る舞いをする。<BR>それらは簡単には分類できず、同じように振る舞わせることもできない。<BR>本当の問題は、我々が常にそれらの違いを障害として扱ってきたことだった。<BR>だがこれらの力が共存できるのなら、調和させて働かせることはできないだろうか？<BR>我々はついに気づいた。変わるべきは虚空ではなかった。<BR>我々の理解の仕方だったのだ。
+tc.research_page.OTH_VOID_NEXUS_11.effect=位相倍率: B = 2 - D。<BR>相の燃焼効率 +50%。<BR>マトリックスの発電量 +25%。<BR>稼働3,600秒ごとに75%の確率で、近くのプレイヤーが通常の歪み（Warp）を1得ます。<BR>サイオニック顕現モジュールを解放します。<BR>サイオニック顕現モジュールはUIV電圧で、シジマインゴット1個から1,800秒で顕現サイオニクスを生産できます。<BR>マトリックス本体にサイオニック安定器を供給すると、1ラウンドあたりのEU出力が2倍になります。
+tc.research_name.OTH_VOID_NEXUS_12=月の巣の契約
+tc.research_page.OTH_VOID_NEXUS_12.description=魂月の巣は簡単には手懐けられない。<BR>それが運ぶ力は、物質を超えた何かから来ている。<BR>直接制御はできないが、絆を結ぶことは試みられる。<BR>契約が結ばれれば、我々の関係は力を供給し引き出すだけのものではなくなる。<BR>我々はそれに住まう場所を与える。<BR>その見返りに、それは我々が魂と星の領域のより深くへ手を伸ばすことを許してくれる。
+tc.research_page.OTH_VOID_NEXUS_12.effect=マトリックスの発電量 +15%。<BR>サイオニック顕現モジュールに溶融インフィニティを供給してオーバークロックできるようになります。<BR>オーバークロック1回につき1,440 mLを消費。
+tc.research_name.OTH_VOID_NEXUS_13=道具の契約
+tc.research_page.OTH_VOID_NEXUS_13.description=道具は自らの目的を理解しない。<BR>だが長年使われるうちに、使い手の意志の一部を帯びていく。<BR>我々はついにその意志を保存し、マトリックスの強化に使う方法を見つけた。<BR>契約が結ばれれば、機械は構造を維持するのに外部の道具に頼らなくなる。<BR>それ自体がひとつの道具になれるのだ。<BR>発電し、送電し、自らを改良し続けられる道具に。
+tc.research_page.OTH_VOID_NEXUS_13.effect=マトリックスの発電量 +15%。<BR>サイオニック顕現モジュールの並列数が、ホストのマトリックスの発電量を (max × 100) で割って切り捨てた値 + 4 だけ増えます。
+tc.research_name.OTH_VOID_NEXUS_14=生命の織り契約
+tc.research_page.OTH_VOID_NEXUS_14.description=生命とは、ただ存在するだけのことではない。<BR>無数の循環を通じて、成長し、変化し、自らを作り直す。<BR>我々はついに生命の織りが何のためにあるのかを理解した。<BR>それは生命を創り出そうとはしない。<BR>すでに存在するものに、存続する道を与えるのだ。
+tc.research_page.OTH_VOID_NEXUS_14.effect=マトリックスの発電量 +15%。<BR>サイオニック顕現モジュールのコントローラーに異なるTierのナナイトを入れると、Tierごとに速度+20%。
+tc.research_name.OTH_VOID_NEXUS_15=喰らうものの契約
+tc.research_page.OTH_VOID_NEXUS_15.description=我々はもはや世界を喰らうものを制御しようとはしない。<BR>それをマトリックスの一部にするのではなく、マトリックスをそれの一部にするのだ。<BR>契約が完了すれば、喰らうものは単なる受動的なエネルギー変換モジュールではなくなる。<BR>自ら使えるエネルギーを探し出し、新たな力に変えるだろう。<BR>我々はただ、それが自分の居場所を覚えているようにしておけばいい。
+tc.research_page.OTH_VOID_NEXUS_15.effect=機械の発電量 +15%<BR>サイオニック顕現モジュールを3つ追加で解放します
+tc.research_name.OTH_VOID_NEXUS_16=虚空へ入る
+tc.research_page.OTH_VOID_NEXUS_16.description=我々は今や虚空への安定した接続を確立できる。<BR>だが接触は常に一方通行だった。<BR>観測し、その力を引き出すことはできても、真に理解することはできない。<BR>我々は別の接続方法を試し始めた。<BR>我々の世界から虚空へ信号を送り続けるのではなく、<BR>マトリックスの一部を虚空そのものへ送り込むのだ。<BR>機械はもはや我々の世界の空間法則に完全には従わなくなる。<BR>向こう側に何があるのかはわからない。<BR>だが我々の準備はできている。
+tc.research_page.OTH_VOID_NEXUS_16.effect=ワイヤレスエネルギーモードを解放<BR>顕現サイオニクスを供給すると1ラウンドあたりのEU出力が2.5倍<BR>稼働60秒ごとに100%の確率で、近くのプレイヤーが永続的な歪み（Warp）を1得ます
+tc.research_name.OTH_VOID_NEXUS_17=大地を形作る者
+tc.research_page.OTH_VOID_NEXUS_17.description=物質は世界の最も具体的な表れだ。<BR>岩も金属も、万物を構成する微小な粒子でさえ、共通の規則に従っているように見える。<BR>虚空の中で、我々はその規則が別の形で表れているのを見つけた。<BR>そこでは物質は必ずしも決まった形をとらない。<BR>この現象を研究することで、我々は物質の組成を限定的に変えられるようになった。<BR>世界を形作る力を理解できれば、もはや物質がすでにとっている形に縛られることはないのかもしれない。
+tc.research_page.OTH_VOID_NEXUS_17.effect=EU出力 +20%<BR>アイテム入力モードを解放<BR>このモードでは:<BR>EU出力 -80%<BR>相の燃焼効率 -80%<BR>エッセンシアの代わりにアイテムを直接機械に投入できます
+tc.research_name.OTH_VOID_NEXUS_18=外界の客人
+tc.research_page.OTH_VOID_NEXUS_18.description=我々はついに、虚空が単一の空間ではないことを確かめた。<BR>そこには多くの異なる領域がある。<BR>それぞれが独自の空間的性質とエネルギーの法則を持ち、まったく異なる時間尺度で動いていることさえあるかもしれない。<BR>それらの領域で、我々は分類できない存在の痕跡を見つけた。<BR>それらは既知のどの界にも属したことがないようでいて、界と界の間を自由に移動できる。<BR>我々はその動きを追おうとした。<BR>そしてある実験の最中、マトリックスは我々自身の座標の外から返事を受け取った。
+tc.research_page.OTH_VOID_NEXUS_18.effect=EU出力 +20%<BR>虚空ポテンシャル1～20ポイントは、1ポイントごとにEU出力+5%、サイオニック顕現モジュールの速度+5%（加算）<BR>21～100ポイントは1ポイントごとに+1%<BR>100ポイントを超える分は1ポイントごとに+0.2%
+tc.research_name.OTH_VOID_NEXUS_19=黄金の夢
+tc.research_page.OTH_VOID_NEXUS_19.description=黄金は必ずしも富を意味してきたわけではない。<BR>ある文明の歴史では、永遠、栄光、不滅の力を象徴していた。<BR>虚空の奥深くで、我々は奇妙なエネルギー現象を発見した。<BR>それは物質の価値と文明の記憶を、我々にはほとんど説明できない概念へと結びつける。<BR>それが本当に富と関係があるのかはわからない。<BR>だがそれは、ありふれた物質に予想をはるかに超えるエネルギーを放出させる。<BR>我々はこの現象を黄金の夢と呼ぶ。
+tc.research_page.OTH_VOID_NEXUS_19.effect=EU出力 +20%<BR>終端（Terminus）の相の熱量を4倍<BR>栄光（Gloria）の相の追加ボーナスの上限を元の2倍に引き上げます
+tc.research_name.OTH_VOID_NEXUS_20=果てなき潮
+tc.research_page.OTH_VOID_NEXUS_20.description=潮は太古の力だ。<BR>海を動かし、大陸の縁を描き直し、無数の生き物の暮らしを形作る。<BR>虚空では、この力は空間にも距離にも縛られないようだ。<BR>エネルギーは流れ、集まり、未知の場所へと散っていく。<BR>我々はこの流れを利用して、虚空からマトリックスへエネルギーを引き込もうとした。<BR>実験は成功した。<BR>エネルギーは決して止まらない。<BR>ただ流れ続けるだけだ。
+tc.research_page.OTH_VOID_NEXUS_20.effect=EU出力 +20%<BR>溶融時空を供給してサイオニック顕現モジュールをオーバークロック<BR>1440 mLごとにオーバークロック1回
+tc.research_name.OTH_VOID_NEXUS_21=広大なる山
+tc.research_page.OTH_VOID_NEXUS_21.description=山脈は世界で最も古い証人だ。<BR>幾星霜を経て、数え切れない変化に耐えながら、その形を保ってきた。<BR>我々は虚空の中に似たものを見つけた。<BR>そこにある空間構造の中には、ほとんどありえないほど安定したものがある。<BR>外部の影響を受けないのではない。あらゆる変化を自らの内に取り込むのだ。<BR>マトリックスも同じことができれば、虚空の力が現実の構造に何をもたらすかを心配する必要はもうない。
+tc.research_page.OTH_VOID_NEXUS_21.effect=EU出力 +20%<BR>稼働中に近くのプレイヤーへ歪み（Warp）を与えなくなります
+tc.research_name.OTH_VOID_NEXUS_22=空洞点
+tc.research_page.OTH_VOID_NEXUS_22.description=空洞は無と同じではない。<BR>極限の空間条件下では、物質とエネルギーは我々にはほとんど理解できない状態にまで圧縮されうる。<BR>虚空の空間構造を十分に小さな領域へ縮めると、驚異的なエネルギー密度が得られることがわかった。<BR>これは通常の意味での圧縮ではない。<BR>むしろ、世界をまるごと観測できない一点に押し込めるようなものだ。
+tc.research_page.OTH_VOID_NEXUS_22.effect=EU出力 +20%<BR>3ラウンド稼働するごとに、次のラウンドのEU出力が400%増加し、その後サイクルを繰り返します
+tc.research_name.OTH_VOID_NEXUS_23=空の玉座
+tc.research_page.OTH_VOID_NEXUS_23.description=玉座には必ずしも支配者は要らない。<BR>すべての規則が整い、あらゆる命令がひとりでに実行されるなら、玉座はただの象徴にすぎない。<BR>我々は虚空の中に、外部の介入なしに動き続ける構造を見つけた。<BR>それらには意識も、指示する者も必要ないようだ。<BR>規則そのものがそれらを統べている。<BR>我々はそのような構造をマトリックスに取り入れることにした。
+tc.research_page.OTH_VOID_NEXUS_23.effect=EU出力 +20%<BR>相の入力がなくても、機械はワイヤレス網へ毎tick MAX 1Aを供給します
+tc.research_name.OTH_VOID_NEXUS_24=暗き川
+tc.research_page.OTH_VOID_NEXUS_24.description=虚空の最も深い所に、誰にも観測できない川が流れている。<BR>始まりも終わりもない。<BR>流れ込んだものはすべて、次第に元の形を失っていく。<BR>我々はその源をたどろうとしたが、この川は実際には空間に存在しないことがわかった。<BR>むしろ決して止まらない過程のようなものだ。<BR>エントロピー、腐敗、衰退、そして取り戻せないあらゆる喪失が、すべて同じ方向へ流れているようだ。<BR>その流れを利用できれば、無駄になったエネルギーも失われずに済むのかもしれない。
+tc.research_page.OTH_VOID_NEXUS_24.effect=EU出力 +50%<BR>連続稼働360秒ごとにサイオニック顕現モジュールの速度が永続的に1%上がり、最大で元の速度の1000%まで
+tc.research_name.OTH_VOID_NEXUS_25=虚空を鍛え直す
+tc.research_page.OTH_VOID_NEXUS_25.description=我々は虚空のいくつもの領域を探索してきた。<BR>物質が形作られ、空間が折り畳まれ、エネルギーが異なる法則のもとで流れるのを見てきた。<BR>次第に明らかになってきた。虚空は完全に別の世界ではない。<BR>むしろ、あらゆる可能性が収束する場所のようなものだ。<BR>決まった境界はなく、いかなる絶対的な規則にも従う必要がない。<BR>ならば、我々が変えてもいいのではないか？<BR>我々はもはや探索するだけでは満足しない。<BR>自らの手で虚空を形作ろうとするのだ。
+tc.research_page.OTH_VOID_NEXUS_25.effect=サイオニック顕現モジュールにユニバーシウム、溶融エタニティ、または溶融磁気流体力学的拘束星物質を供給します。それぞれ28800 mL/14400 mL/5670 mLごとに極限オーバークロック1回（8/4）
+tc.research_name.OTH_VOID_NEXUS_26=虚空の囁き
+tc.research_page.OTH_VOID_NEXUS_26.description=虚空を作り変えた後、我々は何かが聞こえるようになった。<BR>それは既知のどの生命体から来たものでもなく、我々にすぐ理解できるメッセージを運んでもいなかった。<BR>まるで何かが我々に応えているかのようだった。<BR>最初は不規則なエネルギーの揺らぎを記録することしかできなかった。<BR>研究を進めるうちに、その揺らぎには警告が込められているようだとわかった。<BR>それは虚空でまもなく起きる変化を予兆していた。<BR>誰が囁いているのかはわからない。<BR>だが我々は耳を傾けることを学んだ。
+tc.research_page.OTH_VOID_NEXUS_26.effect=ホスト機械にスターゲートコア結晶を入れます。稼働1145秒ごとにEU出力ボーナスが14%上がり、最大1919810%。機械が停止している10秒ごとにボーナスが1000%下がり、最小0。スターゲートコア結晶を取り出すとボーナスは即座にすべて消えます
+tc.research_name.OTH_VOID_NEXUS_27=輪廻の終わり
+tc.research_page.OTH_VOID_NEXUS_27.description=時間は単純な直線ではない。<BR>虚空の中で、我々はある出来事がまったく同じ形で繰り返されることを発見した。<BR>それらの反復は偶然でも、記録されたものの再生でもない。<BR>むしろ世界そのものが同じ状態へ戻り続けているかのようだ。<BR>我々はこの現象をマトリックスに取り入れようとした。<BR>エネルギー変換を記録できるなら、それは再び起こせるのだろうか？<BR>過程を繰り返せるなら、毎回同じ代償を払わなければならないのだろうか？<BR>答えは近い。
+tc.research_page.OTH_VOID_NEXUS_27.effect=機械で星界アレイ製造機を燃やせるようになります。<BR>星界アレイ製造機は相と一緒に消費され、そのラウンドを強制的に3600秒にし、供給した相の数に関係なく六相均衡として扱います。そのラウンドの虚空ポテンシャル出力は4倍、エネルギー出力は36000%になります。
+tc.research_name.OTH_VOID_NEXUS_28=己の道を見つける
+tc.research_page.OTH_VOID_NEXUS_28.description=我々は虚空の法則を掌握した。<BR>物質を形作り、空間を越え、エネルギーを操り、ある程度は時間にさえ影響を与えられる。<BR>だが我々の研究はすべて、ひとつの前提の上に成り立っている。<BR>マトリックスは虚空に依存しなければならない、という前提だ。<BR>接続、入力、保守、そして外部からの安定したエネルギー供給が必要なのだ。<BR>我々は自らに問い始めた。<BR>もし虚空が応えなくなったら、マトリックスは動き続けられるのか？<BR>我々は外部からの命令をすべて取り除いてみた。<BR>あらかじめ設定された接続を取り除いた。<BR>既存の規則への依存を取り除いた。<BR>そして最後に、新たな可能性を見つけた。<BR>マトリックスはもはや虚空へ入る道を探す必要はない。<BR>自ら出口を見つけられるのだ。
+tc.research_page.OTH_VOID_NEXUS_28.effect=虚空ポテンシャルの引き出しと預け入れが可能になります<BR>顕現サイオニクスを生産する高度なレシピを解放します
+
+ote.tn.essentia_generator=大型エッセンシア発電機
+gt.blockmachines.OTHLargeEssentiaGenerator.name=大型エッセンシア発電機
+tile.oth.essentia_intake.name=エッセンシア吸入口
+oth.essentia.structure=9 × 3 × 9。コントローラーは最上層の中央にあります。
+oth.essentia.output=最下層の十字部分にダイナモを1つ設置します。最良の拡散セルにより、液体ハッチとダイナモハッチのTierはEV/IV/LuV/UVに制限されます。
+oth.essentia.upgrades=コントローラーに触媒アップグレードを使うと、その燃料系統が解放されます。
+oth.essentia.one_dynamo=ダイナモハッチはちょうど1つだけ設置してください。
+oth.essentia.hatch_tier=液体ハッチかダイナモハッチが拡散セルのTierを超えています。
+oth.essentia.me_tier=高度MEエッセンシア在庫入力バスには、25個の拡散セルすべてがTier 4である必要があります。
+oth.essentia.gui.output=出力: %s EU/t
+oth.essentia.gui.structure=構造Tier %s · 安定度 %s
+oth.essentia.gui.unformed=構造が不完全です
+oth.essentia.gui.fuel=燃焼中の燃料系統: %s
+oth.essentia.gui.reagent=使用中の試薬: %s
+oth.essentia.gui.none=なし
+oth.essentia.gui.family.normal=通常
+oth.essentia.gui.family.air=気体
+oth.essentia.gui.family.thermal=熱
+oth.essentia.gui.family.unstable=不安定
+oth.essentia.gui.family.victus=生命
+oth.essentia.gui.family.tainted=汚染
+oth.essentia.gui.family.mechanics=機械
+oth.essentia.gui.family.sprite=霊
+oth.essentia.gui.family.radiation=放射線
+oth.essentia.gui.family.electric=電気
+oth.essentia.filter=エッセンシア吸入口のフィルター: %s
+oth.essentia.installed=%sを取り付けました
+tc.research_name.OTH_ESSENTIA_GENERATOR=大型エッセンシア発電機
+tc.research_text.OTH_ESSENTIA_GENERATOR=エッセンシアを工業用電力に変換する
+oth.essentia.research=最下層の十字部分にある吸入口へエッセンシアをパイプで送ります。吸入口に単一の相が入った容器を使うとフィルターを設定でき、素手でスニークすると解除できます。1,000単位まで蓄えられます。25個の拡散セルはそれぞれ1、2、5、10の安定度を与えます。燃料1単位あたり、補正後のEU値 × 総安定度 ÷ 25 を生み出します。ダイナモは整数アンペアで出力し、余ったエネルギーは繰り越します。
+item.oth.essentia_upgrade_null.name=空白のエッセンシア触媒
+item.oth.essentia_upgrade_air.name=気体エッセンシア触媒
+item.oth.essentia_upgrade_thermal.name=熱エッセンシア触媒
+item.oth.essentia_upgrade_unstable.name=不安定エッセンシア触媒
+item.oth.essentia_upgrade_victus.name=生命エッセンシア触媒
+item.oth.essentia_upgrade_tainted.name=汚染エッセンシア触媒
+item.oth.essentia_upgrade_mechanics.name=機械エッセンシア触媒
+item.oth.essentia_upgrade_spirit.name=霊エッセンシア触媒
+item.oth.essentia_upgrade_radiation.name=放射線エッセンシア触媒
+item.oth.essentia_upgrade_electric.name=電気エッセンシア触媒
+oth.essentia.reagents=各系統は表示された順に液体を試します。気体: 液体空気 ×1.5 または空気 ×1。熱: 超冷却液 ×9、クライオシアム ×5、IC2冷却液 ×1.5、氷 ×1.2、蒸留水 ×1、水 ×0.5。不安定: キセノン ×4、クリプトン ×3、アルゴン ×2.5、ネオン ×2.2、ヘリウム ×2、窒素 ×1。機械には潤滑油が必要です。この4系統は試薬がないと待機します。
+oth.essentia.reagents_extra=その他の燃料は試薬なしでも燃やせます。生命: 液体経験値 ×2 または生命の精髄 ×6。汚染燃料は穢れのガスを放出することがあります。浄化液は ×60 で穢れを抑え、液体の死は収量を変えてリスクを2倍にします。霊と虚ろな涙は拡散の安定度に対して逆方向に増減します。放射線: 溶融セシウム ×2、ウラン235 ×3、ナクアダ ×4、原子分離触媒 ×16。電気燃料はダイナモのTierに応じて3のべき乗で増えます。
+# ==== TecTech field generator block names ====
+gt.spacetime_compression_field_generator.0.name=粗製時空圧縮場生成器
+gt.spacetime_compression_field_generator.1.name=原始的な時空圧縮場生成器
+gt.spacetime_compression_field_generator.2.name=安定した時空圧縮場生成器
+gt.spacetime_compression_field_generator.3.name=高度な時空圧縮場生成器
+gt.spacetime_compression_field_generator.4.name=極上の時空圧縮場生成器
+gt.spacetime_compression_field_generator.5.name=エキゾチックな時空圧縮場生成器
+gt.spacetime_compression_field_generator.6.name=完璧な時空圧縮場生成器
+gt.spacetime_compression_field_generator.7.name=ティプラー時空圧縮場生成器
+gt.spacetime_compression_field_generator.8.name=ガリフレイ時空圧縮場生成器
+gt.time_acceleration_field_generator.0.name=粗製時間遅延場生成器
+gt.time_acceleration_field_generator.1.name=原始的な時間遅延場生成器
+gt.time_acceleration_field_generator.2.name=安定した時間遅延場生成器
+gt.time_acceleration_field_generator.3.name=高度な時間遅延場生成器
+gt.time_acceleration_field_generator.4.name=極上の時間遅延場生成器
+gt.time_acceleration_field_generator.5.name=エキゾチックな時間遅延場生成器
+gt.time_acceleration_field_generator.6.name=完璧な時間遅延場生成器
+gt.time_acceleration_field_generator.7.name=ティプラー時間遅延場生成器
+gt.time_acceleration_field_generator.8.name=ガリフレイ時間遅延場生成器
+gt.stabilisation_field_generator.0.name=粗製安定化場生成器
+gt.stabilisation_field_generator.1.name=原始的な安定化場生成器
+gt.stabilisation_field_generator.2.name=安定した安定化場生成器
+gt.stabilisation_field_generator.3.name=高度な安定化場生成器
+gt.stabilisation_field_generator.4.name=極上の安定化場生成器
+gt.stabilisation_field_generator.5.name=エキゾチックな安定化場生成器
+gt.stabilisation_field_generator.6.name=完璧な安定化場生成器
+gt.stabilisation_field_generator.7.name=ティプラー安定化場生成器
+gt.stabilisation_field_generator.8.name=ガリフレイ安定化場生成器
+
+tile.eva00_entry_plug.name=零号機エントリープラグの残骸
+entity.123technology.Eva00EntryPlug.name=落下する零号機エントリープラグ
+oth.eva00.crash.landed=[緊急信号] 零号機のエントリープラグが墜落。オーバーワールド (X, Z, Y): (%s, %s, %s)。中央のハッチを右クリックしてください。
+oth.eva00.crash.waiting=エントリープラグの着地は検出されていません。
+oth.eva00.crash.spent=エントリープラグはすでに開いています。
+oth.eva00.crash.blocked=ハッチの横に安全な出口がありません。
+oth.eva00.crash.failed=レイはまだエントリープラグから出られません。少ししてから試してください。
+oth.eva00.crash.summon.overworld_player=このコマンドはオーバーワールドにいるプレイヤーとして実行してください。
+oth.eva00.crash.summon.no_site=近くに安全な着地地点がありません。開けた地形に移動してもう一度試してください。
+oth.eva00.crash.summon.failed=エントリープラグのエンティティを出現させられませんでした。
+oth.eva00.crash.summon.started=[NERV緊急速報] 零号機エントリープラグ降下中。
+
+gui.oth.ayanami.hand.title=綾波レイ · 持ち物
+gui.oth.ayanami.hand.chat=会話
+oth.eva00.crash.summon.landing_failed=着地地点が使えなくなりました。召喚コマンドをもう一度実行してください。
+
+# Exotic Entanglement Resolver Recipes
+oth.recipe.entanglement_resolver=エキゾチックもつれ解決
+oth.recipe.entanglement_resolver.point_cost=もつれコスト: 1回あたり %s
+
+# ==== 123Technology クエストライン（BetterQuesting） ====
+betterquesting.questline.MmDiQmi9SX-d2PbI-qhBiw.name=123Technology
+betterquesting.questline.MmDiQmi9SX-d2PbI-qhBiw.desc=123Technology MOD の機械クエストライン%n制作段階ごとに、このMODのすべてのマルチブロック機械を紹介します
+# ActiveTransform
+betterquesting.quest.Ym4arCtuTyCJaWfPnAvW-A.name=【Tier 8 UV】ミニアクティブ変圧器
+betterquesting.quest.Ym4arCtuTyCJaWfPnAvW-A.desc=§a【Tier 8 UV】ミニアクティブ変圧器§r%n小型化したアクティブ変圧器で、各電圧の間を効率よく昇圧・降圧できます。%n標準の変圧器より小さく配置の自由度が高いので、スペースに制約がある場面に向いています。%nUV段階から、エネルギー変換の利点が最もよく発揮されます。
+# BBPlasmaForge
+betterquesting.quest.IPxWcHigSZ6J7OvJzbfHUw.name=【Tier 10 UEV】超次元ビエビエ鍛造炉
+betterquesting.quest.IPxWcHigSZ6J7OvJzbfHUw.desc=§a【Tier 10 UEV】超次元ビエビエ鍛造炉§r%nビエビエ（BB）をテーマにした超次元プラズマ鍛造炉 - 最上位の金属加工機械。%n超高温のプラズマ環境で極限の素材処理を行えます。%n通常の方法では作れない特殊合金のレシピを処理できる、UEVの究極の金属加工機械です。
+# Beeyonds
+betterquesting.quest.zEr5ERzOS_mj2VoYMSGykg.name=【Tier 3 HV】Beeyondsの家
+betterquesting.quest.zEr5ERzOS_mj2VoYMSGykg.desc=§a【Tier 3 HV】Beeyondsの家§r%nBeeyondsの蜂向けの工業用マルチブロック養蜂場。%n構造: GTの基本機械筐体、強化石、ガラス、草、黒曜石でできていて、HV段階で建てられます。%n大量の蜂を収容して自動管理し、蜂の繁殖と生産の効率を上げます。%n蜂のシステムを工業ラインに組み込む、ハチミツ/蝋/特殊産物の量産に欠かせない設備です。%n§cこの機械はまだ未完成です
+# BlastFurnace
+betterquesting.quest.2DxOrqE1QPe-Zb6b8pis1A.name=【Tier 13 UXV】IMBA 超OP高炉
+betterquesting.quest.2DxOrqE1QPe-Zb6b8pis1A.desc=§a【Tier 13 UXV】IMBA 超OP高炉§r%n電力消費なし！ int並列！ どんなレシピも10 tickで完了！%n中性子星を内蔵！ 炉温の上限なし！%nEOHBUFの作者からの恩恵 - コストが安すぎて人生を疑うレベル！%nこれさえあれば、資源不足も非効率も電力不足も存在しない。%n伝説によれば、ある神が酔っぱらって機械を設計し、目覚めたときに消し忘れたという…
+# ChemReactor
+betterquesting.quest.Ht5muGUBQJGLuA3hwtg-Zw.name=【Tier 6 LuV】ロジウムパラジウム秘伝の化学工場
+betterquesting.quest.Ht5muGUBQJGLuA3hwtg-Zw.desc=§a【Tier 6 LuV】ロジウムパラジウム秘伝の化学工場§r%n老登の究極創造物 - RhPd反応容器（化学反応器＆化学プラント）。%nLuV級のロジウム(Rh)/パラジウム(Pd)触媒を中心にした神秘の化学統合機械。%n化学プラントモード: 時間=NEIの時間*(1-コイルTier*0.15)、最小0.1。並列数16。%n大型化学反応器モード: 時間=NEIの時間*(1-コイルTier*0.1)。並列数無制限、完全オーバークロック。%nガラスのTierで化学プラントのTierが決まります（化学プラントのTier = ガラスのチャンネルTier - 3）。
+# Computer
+betterquesting.quest.BsJCOp-jSlOuziVZCAxxTg.name=【Tier 8 UV】異星量子スーパーコンピューター
+betterquesting.quest.BsJCOp-jSlOuziVZCAxxTg.desc=§a【Tier 8 UV】異星量子スーパーコンピューター§r%n異星文明の量子級スーパーコンピューターで、演算量（Computation）を生成します。%n冷却液の必要量: (演算量/50) × オーバークロック^1.2 × オーバーボルト^0.6 L/tick%n稼働には大量の超冷却液と電力を消費し続けます。冷却液が足りないと機械は停止します。
+# DiracTide
+betterquesting.quest.IKPHqBpQSx6c47p3_Ifgtg.name=【Tier 13 UXV】ディラックの潮汐（Mega QFT）
+betterquesting.quest.IKPHqBpQSx6c47p3_Ifgtg.desc=§a【Tier 13 UXV】ディラックの潮汐（Mega QFT）§r%n仮想粒子の操作が、量子の海に大波を巻き起こす…%n物理学者ディラックの名を冠した場の量子論処理機（Mega QFT 123T UXV強化版）。%n基礎素材を提供し、複雑な化学/物理工程を1ステップで完了させます。%n時間遅延場生成器のTierが1上がるごとにレシピ時間-10%%。%n安定化場生成器のTierが6以上で出力2倍。ディラック反転モードには思いがけないサプライズがあります。
+# EnderIO
+betterquesting.quest.m--rTGr4QBStOg1OYK65GQ.name=【Tier 3 HV】Ender IO複合施設
+betterquesting.quest.m--rTGr4QBStOg1OYK65GQ.desc=§a【Tier 3 HV】Ender IO複合施設§r%n中登の究極創造物 - Ender IO複合施設。%nRF機械の代わりに高度なEU機械で、Ender IO関連のレシピを処理します。%n対応: ヘッド組立機、ソウルバインダーなどEIOの主要レシピ。%n完全オーバークロック、基本並列数64。%n機械のGUIのモードボタンでスポナー束縛モードに切り替えます（固定 114 EU/t、100 tick）。
+# EpicCokeOven
+betterquesting.quest.4Sg7QtBdRgmrVT5f8xoaRQ.name=【Tier 2 MV】エピックコークス・ターミネーター T123
+betterquesting.quest.4Sg7QtBdRgmrVT5f8xoaRQ.desc=§a【Tier 2 MV】エピックコークス・ターミネーター T123§r%n小登の究極創造物、中登の待ち望んだもの - エピックコークス炉 T123。%n真の究極機械。高価なコストも、ややこしい仕様もない。%n変換比: ダイヤモンド(粉)->コークス 1:1024、石炭(粉)->コークス 1:16、土->コークス 1:1%n時間: 1800*20 tick - (石炭の出力量/5) tick、電力: 0 EU/t%n注意: 汚染が多すぎるときは、電源が落ちないようにマフラーハッチを設置してください。
+# FishFactory
+betterquesting.quest.7_NPu68RSfOX7Nj39tgZAw.name=【Tier 4 EV】異星の漁場
+betterquesting.quest.7_NPu68RSfOX7Nj39tgZAw.desc=§a【Tier 4 EV】異星の漁場§r%n老登の究極創造物 - 異星の漁場。%nJumping恒等式（Lord=6）がディメンションブロックの不確定性を解決し、小型ディメンションの漁場を作り上げた。%n獲れるもの: 魚、セイウチ、ニラ饅頭、くじら座藻、立方体、苔石の塀など。%nコントローラーにディメンションブロックを入れます。ガラスのTierでエネルギーハッチのTierが決まります。完全オーバークロック。%nランダム出力 - 憎きガチャの仕組み（ビエビエ）。%n§cこの機械はまだ未完成です
+# FoodGen
+betterquesting.quest.Yn7k_VGBRQ2dok2B6057BA.name=【Tier 3 HV】食料発電機
+betterquesting.quest.Yn7k_VGBRQ2dok2B6057BA.desc=§a【Tier 3 HV】食料発電機§r%n食べ物を燃料にする特殊なマルチブロック発電機。%n発電量の式: 食べ物の満腹度^2 × コイルTier × 機械筐体Tier × 2 EU/t%n最大発電量: 1A MAX/t。並列数64、同じ食べ物を一度に最大1スタックまで燃やします。%n注意: 汚染が多すぎるときは、電源が落ちないようにマフラーハッチを設置してください。%nお金持ちのSafari_xiuを讃えよ！ 彼がいなければ今の123Tはなかった！
+# GraveDragon
+betterquesting.quest.70dLFEOBRd61EnrqLq_WdQ.name=【Tier 10 UEV】竜の墓（黒竜使い）
+betterquesting.quest.70dLFEOBRd61EnrqLq_WdQ.desc=§a【Tier 10 UEV】竜の墓（黒竜使い）§r%n老登の究極創造物 - 黒竜使い（新型ドラゴン研究集約装置）。%n並列数 = 機械筐体Tier * 128、最高Tierでint並列が解放されます。%n時間倍率 = 1 - 0.05 * コイルTier。Tier 3の機械筐体で完全オーバークロックが解放されます。%n機械筐体のTierで実行できるレシピのTierが決まります。構造を変えたときはコントローラーを置き直して検出させてください。
+# HeatExchanger
+betterquesting.quest.Ko9avk6-SliSW2TRNlG7KA.name=【Tier 7 ZPM】真空冷凍熱交換器
+betterquesting.quest.Ko9avk6-SliSW2TRNlG7KA.desc=§a【Tier 7 ZPM】真空冷凍熱交換器§r%n真の熱喰らい - 真空冷凍熱交換器。%n高炉のホットインゴット製錬で出る廃熱を回収し、超臨界蒸気に変えます。%n電力: 123 EU/t。メガ高炉や通常のEBFと組み合わせて使うのがおすすめです。
+# IsaFactory
+betterquesting.quest.26eIyt3pQ0uXJxTSLy45lg.name=【Tier 8 UV】Isa加工総合工場 OTH
+betterquesting.quest.26eIyt3pQ0uXJxTSLy45lg.desc=§a【Tier 8 UV】Isa加工総合工場 OTH§r%n魔法のIsaシリーズ。ゴミと化学製品をひとつにまとめます。%n完全オーバークロック。時間倍率=1/コイルTier。思いがけないサプライズもあります！
+# IsaForge
+betterquesting.quest.DRxHUCDZRuS86P4_DDae7w.name=【Tier 13 UXV】神聖Isa鍛造所
+betterquesting.quest.DRxHUCDZRuS86P4_DDae7w.desc=§a【Tier 13 UXV】神聖Isa鍛造所§r%nIsa卿 認定 - 神級の速度と並列数。%n構造にはダイソン球の部品（sBlockCasingsDyson）も必要で、UXV段階でようやく建てられます。%n時間 = NEIの時間 * { 1 / {電圧Tier^[(ガラスTier/2)+1]}^(1/3) }%nコントローラーにスターマトリックスを入れると宇宙組立モードが解放されます。%n大規模な鉱石粉砕処理の究極の解決策のひとつです。
+# LargeBin
+betterquesting.quest.g-zkLRLuQFiVxePCia28ew.name=【Tier 1 LV】比類なき技のゴミ箱
+betterquesting.quest.g-zkLRLuQFiVxePCia28ew.desc=§a【Tier 1 LV】比類なき技のゴミ箱§r%n比類なき技のゴミ箱 - 大容量のマルチブロック保管/破棄設備。%n大量のアイテムと液体を飲み込めるので、副産物を大規模に処理する場面に向いています。%n容量は普通のバケツやチェストをはるかに超え、廃棄物の管理にうってつけです。
+# LargeCircuitAss
+betterquesting.quest.iTK_XTMBRXaoLSOINt2yAQ.name=【Tier 5 IV】大型回路組立機
+betterquesting.quest.iTK_XTMBRXaoLSOINt2yAQ.desc=§a【Tier 5 IV】大型回路組立機§r%n回路基板の大量生産用に設計された大型マルチブロック組立機。%nLVからUHVまで全電圧の回路組立レシピに対応します。%n並列処理に対応し、中盤以降の回路製造の時間を大きく節約します。%nコイルのTierが高いほど、生産速度が速く並列数も多くなります。%n回路はゲームを通してずっと必要になるので、欠かせない中核設備です。
+# MegaBlastFurnace
+betterquesting.quest.NFVV_eMKQ-SZ2ZtOx1Ky3g.name=【Tier 6 LuV】メガ灼熱溶鉱炉
+betterquesting.quest.NFVV_eMKQ-SZ2ZtOx1Ky3g.desc=§a【Tier 6 LuV】メガ灼熱溶鉱炉§r%nGT++のメガ高炉の123T強化版で、大規模な製錬に特化しています。%n特殊仕様: ブレイジング・パイロシアムは消費しませんが、稼働には入力ハッチに123*1000L以上のブレイジング・パイロシアムが必要です。%nパラメーター: EU消費 90%%、速度 +120%%、並列数 2048。%nガラスのTier条件に注意してください。汚染が多すぎるときはマフラーハッチを設置してください。
+# MegaCircuitLine
+betterquesting.quest.zNzEmOeFTA-7O46iwTuEww.name=【Tier 8 UV】高度高エネルギー回路組立ライン
+betterquesting.quest.zNzEmOeFTA-7O46iwTuEww.desc=§a【Tier 8 UV】高度高エネルギー回路組立ライン§r%nUV以降の高Tier回路を大量生産するために設計された超大型の回路組立ライン。%nコイルのTierで加工速度と並列数の上限が決まります。
+# MegaFactory
+betterquesting.quest.x9mfTjmySFquVCAgti8AWQ.name=【Tier 6 LuV】究極圧縮メガ加工工場
+betterquesting.quest.x9mfTjmySFquVCAgti8AWQ.desc=§a【Tier 6 LuV】究極圧縮メガ加工工場§r%n123Tの中核となる旗艦機械 - 究極圧縮メガ加工工場。%n15種類の工業加工モードを統合（GUIのモードボタンで工程グループを切り替え、プログラム回路20／21／22でグループ内の工程を選択）:%n  金属: 圧縮機、旋盤、電気磁化装置%n  液体: 発酵槽、液体抽出機、抽出機%n  その他: レーザー彫刻機、オートクレーブ、液体固化機%n  Isa: Isaミル、工業用浮選プラント、真空乾燥機%n  Col: 分子再構成機、醸造機、液体加熱機%n並列数の式: 電圧Tierが1上がるごとに並列数-2、最小9、基本256。
+# MegaFreezer
+betterquesting.quest.dS1WL93pSoeFCXQiXIWeVQ.name=【Tier 6 LuV】メガ極寒冷凍機
+betterquesting.quest.dS1WL93pSoeFCXQiXIWeVQ.desc=§a【Tier 6 LuV】メガ極寒冷凍機§r%nGT++のメガ冷凍機の123T強化版。%n特殊仕様: ジェリド・クライオシアムは消費しませんが、稼働には入力ハッチに123*1000L以上のクライオシアムが必要です。%nパラメーター: EU消費 100%%、速度 +100%%、並列数 1024。%n液体金属と冷凍素材の大規模生産に欠かせない機械です。
+# NQFuelEngine
+betterquesting.quest.sYMWOljeSC--rsKZHbuPww.name=【Tier 7 ZPM】万能ナクアダ燃料エンジン
+betterquesting.quest.sYMWOljeSC--rsKZHbuPww.desc=§a【Tier 7 ZPM】万能ナクアダ燃料エンジン§r%nナクアダ（Naquadah）燃料で動く汎用の大型マルチブロック発電機。%n多くの種類のナクアダ燃料に対応し、発電量はUV以上に達します。%n圧縮ナクアダ燃料精製所と組み合わせて、ナクアダのエネルギー体系を完成させましょう。
+# NQFuelRefinery
+betterquesting.quest.7qVpf2YmTRaEHfQjX0O62A.name=【Tier 9 UHV】圧縮ナクアダ燃料精製所
+betterquesting.quest.7qVpf2YmTRaEHfQjX0O62A.desc=§a【Tier 9 UHV】圧縮ナクアダ燃料精製所§r%n高純度のナクアダ燃料を専門に生産する大型精製所。%nナクアダの原料を多段階で精製し、各Tierのナクアダ燃料液体に変換します。%n万能ナクアダ燃料エンジンと組み合わせて、ナクアダのエネルギー生産チェーンを完成させます。
+# RocketAssembler
+betterquesting.quest.HpRJtTKZRxej0sa8ABPBSw.name=【Tier 4 EV】統合ロケット組立工房
+betterquesting.quest.HpRJtTKZRxej0sa8ABPBSw.desc=§a【Tier 4 EV】統合ロケット組立工房§r%nロケット（二重の意味で）用に設計された大型一体型の組立工房。%n構造: IC2の合金ブロック、GTの機械筐体（T3）、GTの標準フレームなどで、EV段階で建てられます。%nロケット部品の製造から最終組立までを統合し、宇宙探索の準備を簡単にします。%n各種ロケットや鉱石ドローンの大量生産に対応し、EVでの宇宙探索段階の出発点になります。%n§cこの機械はまだ未完成です
+# Sinopec
+betterquesting.quest.7bnPYcQUSA6Lh19enEHSbA.name=【Tier 5 IV】シノペック総合工場
+betterquesting.quest.7bnPYcQUSA6Lh19enEHSbA.desc=§a【Tier 5 IV】シノペック総合工場§r%n黒い黄金の終着点…ワンステップで完了。%n中国石化（シノペック）をテーマにした大型化学統合機械で、蒸留/分解/精製などの工程をまとめています。%nコイルTier 10未満: 時間倍率 = 1 - コイルTier*0.1。10以上は0.1固定。%nコントローラーにイリジオサマリウム合金の粉を入れると、完全オーバークロックと並列数上限が解放されます（基本並列数64）。
+# SoulPrison
+betterquesting.quest.0Gwy4-uwSv6XNbfs2A5h6g.name=【Tier 10 UEV】魂喰らいの牢獄（Mega EEC）
+betterquesting.quest.0Gwy4-uwSv6XNbfs2A5h6g.desc=§a【Tier 10 UEV】魂喰らいの牢獄（Mega EEC）§r%n極限絶滅室（EEC）の123T強化版。%n（czqwq確認済み: UIVの光学回路はUEV段階で作れる）%n「魂喰らい」の名はその恐ろしいエネルギー消費に由来します - 十分な電力を確保してください！
+# SteamNineInOne
+betterquesting.quest.DdtSFUYGRUiuG3zYwTzoIw.name=【Tier 0.5 蒸気】小型蒸気加工工場
+betterquesting.quest.DdtSFUYGRUiuG3zYwTzoIw.desc=§a【Tier 0.5 蒸気】小型蒸気加工工場§r%n最も早く作れる123Tのマルチブロック機械で、蒸気時代（Tier 0.5）から建てられます。%n蒸気炉、蒸気圧縮機、蒸気ハンマーなど、さまざまな蒸気レシピを統合しています。%n蒸気（Steam）で動き、電力の入力は不要。消費はおよそ4 EU/t相当です。%n蒸気時代から低電圧の時代へ移る際の中核となるマルチブロック生産設備です。
+# SunFactory
+betterquesting.quest.iALIPjizR6aHhNNYUrcYcA.name=【Tier 12 UMV】赤い太陽の将軍の恩情部品工場
+betterquesting.quest.iALIPjizR6aHhNNYUrcYcA.desc=§a【Tier 12 UMV】赤い太陽の将軍の恩情部品工場§r%n主！体！南！進！%nとある半島の神秘的な北の国から輸入された、最先端のハイテク巨大構造物。%n稼働には恩情を消費: 1個/tick。レシピの出力倍率はコンフィグで調整できます（既定1.5、端数は四捨五入）。%nコントローラーにナノスウォームを入れると加速します（加速=log2(スウォーム数)、小数切り捨て）。
+# TangshanSteel
+betterquesting.quest.9gvz9IoKQF6fjnQNQKGhMQ.name=【Tier 6 LuV】唐山製鉄所
+betterquesting.quest.9gvz9IoKQF6fjnQNQKGhMQ.desc=§a【Tier 6 LuV】唐山製鉄所§r%n煙突から立ち昇る無数の黒煙、工業化の避けられぬ道…%n工業都市・唐山の名を冠した大型製鉄統合機械。%n鉄鋼関連の各種合金をワンステップで生産: GTPP / GT5U、一部のBartWorks合金。%n高炉とアーク炉の機能を統合し、個別に建てるマルチブロックの数を大きく減らします。%nLuV段階の大規模な金属製錬の中核設備です。
+# Welcome
+betterquesting.quest.ay1pLqoySV2Ac95D4uBbkg.name=【ようこそ】123Technology 機械ガイド
+betterquesting.quest.ay1pLqoySV2Ac95D4uBbkg.desc=§a【ようこそ】123Technology 機械ガイド§r%n123Technology MODへようこそ！%n%nこのクエストラインでは、レシピのTier（その機械をいつ作れるか）ごとに、すべてのマルチブロック機械を紹介します:%n  Tier 0.5 -- 蒸気時代（Steam）%n  Tier 1   -- LV  低電圧      (32 EU/t)%n  Tier 2   -- MV  中電圧      (128 EU/t)%n  Tier 3   -- HV  高電圧      (512 EU/t)%n  Tier 4   -- EV  超高電圧    (2048 EU/t)%n  Tier 5   -- IV  絶縁電圧    (8192 EU/t)%n  Tier 6   -- LuV 低超電圧    (32768 EU/t)%n  Tier 7   -- ZPM ゼロポイント (131072 EU/t)%n  Tier 8   -- UV  究極電圧    (524288 EU/t)%n  Tier 9   -- UHV 超究極電圧  (2097152 EU/t)%n  Tier 10  -- UEV 超絶縁電圧  (8388608 EU/t)%n  Tier 11  -- UIV 超絶縁電圧 II  (33554432 EU/t)%n  Tier 12  -- UMV 超絶縁電圧 III (134217728 EU/t)%n  Tier 13  -- UXV 超絶縁電圧 IV  (536870912 EU/t)%n%nクエストの条件: チェックボックスを押すだけ。アイテムを持っている必要はありません。%n楽しいゲームを！ ビエビエ～
+# WoodFusion
+betterquesting.quest.AmKi6k5NQ1ewJ7u-NsUYVA.name=【Tier 7 ZPM】圧縮木材核融合炉 Mk 0
+betterquesting.quest.AmKi6k5NQ1ewJ7u-NsUYVA.desc=§a【Tier 7 ZPM】圧縮木材核融合炉 Mk 0§r%n原木はジョークの名前だけで、機能はちゃんとした核融合炉（Mk 0級）。%n大量のプラズマを生産でき、高度な素材合成のエネルギー基盤になります。%n核融合シリーズの出発点（Mk 0）として、上位の核融合研究の土台を築きます。%nZPM段階の核融合技術の入門機械です。
