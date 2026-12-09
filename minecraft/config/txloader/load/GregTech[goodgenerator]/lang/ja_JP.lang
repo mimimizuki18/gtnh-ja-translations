@@ -89,8 +89,8 @@ antimatterContainmentCasing.name=反物質格納外装
 antimatterContainmentCasing.0.name=反物質格納外装
 protomatterActivationCoil.name=プロトマター活性化コイル
 protomatterActivationCoil.0.name=プロトマター活性化コイル
-antimatterAnnihilationMatrix.name=反物質消滅マトリックス
-antimatterAnnihilationMatrix.0.name=反物質消滅マトリックス
+antimatterAnnihilationMatrix.name=反物質消滅マトリクス
+antimatterAnnihilationMatrix.0.name=反物質消滅マトリクス
 tile.gg.antimatterRender.name=反物質
 
 #Items

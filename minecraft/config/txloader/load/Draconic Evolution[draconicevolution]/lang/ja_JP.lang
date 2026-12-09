@@ -461,7 +461,7 @@ death.attack.chaos=%1$sはカオス・ガーディアンによって引き裂か
 death.attack.damage.de.fusionExplode=%1$sは高エネルギーの核融合爆発によって蒸発した
 death.attack.chaosBurst=%1$sはダークエネルギーによって破壊された
 
-death.attack.de.GuardianFireball=%1$sはカオスガーディアンの焼夷弾攻撃の餌食になった
+death.attack.de.GuardianFireball=%1$sはカオス・ガーディアンの焼夷弾攻撃の餌食になった
 death.attack.de.GuardianEnergyBall=%1$sはカオス・ガーディアンに虫のように叩かれた
 death.attack.de.GuardianChaosBall=%1$sはカオス・ガーディアンのダークエネルギーによって殲滅された
 

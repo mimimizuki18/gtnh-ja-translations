@@ -1,5 +1,5 @@
 kekztech.multiblock.LapotronicSuperCapacitor.machine_type=エネルギー貯蔵、LSC
-kekztech.multiblock.LapotronicSuperCapacitor.casing=ラポトロニック・スーパーキャパシター外装
+kekztech.multiblock.LapotronicSuperCapacitor.casing=ラポトロンスーパーキャパシター外装
 kekztech.multiblock.LapotronicSuperCapacitor.capacitor=ラポトロニックキャパシター
 kekztech.multiblock.LapotronicSuperCapacitor.structure_footer=空でないキャパシターは全体の50%以上あれば十分です
 kekztech.multiblock.SOFuelCell.machine_type=ガスタービン、SOFC

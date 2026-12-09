@@ -71,7 +71,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABjA.desc=GregTech New Horizons は大量
 
 # Quest: Even more challenges needed?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjQ.name=§9§nもっとチャンレジが必要？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABjQ.desc=もう既に何度もModpackをプレイした事がある？すでに §7《§rスターゲート§7／Stargate》§r を作った事がある？もっと難しい物を探している？%n%n心配しないで、そんなあなたに向けた、いくつかの選択肢が用意されていますよ。%n%n - ハードコア: Minecraftのハードコア、もしくはBetterQuestingのハードコアモードでプレイしてください。後者は少しだけ易しい(?)でしょう。一見不可能に見えるかもしれませんが、MinecraftのハードコアモードでUEV+に到達したプレイヤーが存在します。もちろん、何度もリスタートする覚悟が必要です。明らかに、誰にでも出来る事ではないですが...%n%n - ロケット縛り: §oNo-Rocket Run§r と呼ばれているこのチャレンジは、パック側で公式にサポートされています。蜂、IC2農業、 Blood Magic の隕石など、このModpackに含まれるおよそ全ての要素を資源生産に利用しましょう。チャレンジは全体を通して進行が遅く、そして繰り返しが多くなる事に気をつけてください。一例として、最初の §7《§rチタン§7／Titanium》§r を手に入れるために大量の §7《§r灰鉄柘榴石鉱石§7／Andradite Ore》§r 集めるか、§7《§rアルミニウム§7／Aluminium》§rの§7《§rボーキサイト鉱滓§7／Bauxite Slag》§rを経由するか、あるいはマシン等の技術的な補助が少ない中、早期から養蜂を開始する必要があります。%n%n - スカイブロック: そう、スカイブロックです。 §4Garden of Grind§r と呼ばれるこのチャレンジは、究極的に過酷です。このModpackはスカイブロック環境でのプレイは公式にサポートされていませんが、最小限の変更で進行できることを発見したプレイヤーがいます。...ただこのチャレンジに楽しさを期待しないでください。これはゲームと呼ぶにはあまりにも過酷です。%n%n - スピードラン: 何人かのプレイヤーが基本的なルールを定め、 §7《§rコークス炉§7／Coke Oven》§r を作る等のゲーム初期のゴールまでのスピードラン記録を作り初めています。公式Discordでどのようにスピードランが行われているのかを確認してみてください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABjQ.desc=もう既に何度もModpackをプレイした事がある？すでに §7《§rスターゲイト§7／Stargate》§r を作った事がある？もっと難しい物を探している？%n%n心配しないで、そんなあなたに向けた、いくつかの選択肢が用意されていますよ。%n%n - ハードコア: Minecraftのハードコア、もしくはBetterQuestingのハードコアモードでプレイしてください。後者は少しだけ易しい(?)でしょう。一見不可能に見えるかもしれませんが、MinecraftのハードコアモードでUEV+に到達したプレイヤーが存在します。もちろん、何度もリスタートする覚悟が必要です。明らかに、誰にでも出来る事ではないですが...%n%n - ロケット縛り: §oNo-Rocket Run§r と呼ばれているこのチャレンジは、パック側で公式にサポートされています。蜂、IC2農業、 Blood Magic の隕石など、このModpackに含まれるおよそ全ての要素を資源生産に利用しましょう。チャレンジは全体を通して進行が遅く、そして繰り返しが多くなる事に気をつけてください。一例として、最初の §7《§rチタン§7／Titanium》§r を手に入れるために大量の §7《§r灰鉄柘榴石鉱石§7／Andradite Ore》§r 集めるか、§7《§rアルミニウム§7／Aluminium》§rの§7《§rボーキサイト鉱滓§7／Bauxite Slag》§rを経由するか、あるいはマシン等の技術的な補助が少ない中、早期から養蜂を開始する必要があります。%n%n - スカイブロック: そう、スカイブロックです。 §4Garden of Grind§r と呼ばれるこのチャレンジは、究極的に過酷です。このModpackはスカイブロック環境でのプレイは公式にサポートされていませんが、最小限の変更で進行できることを発見したプレイヤーがいます。...ただこのチャレンジに楽しさを期待しないでください。これはゲームと呼ぶにはあまりにも過酷です。%n%n - スピードラン: 何人かのプレイヤーが基本的なルールを定め、 §7《§rコークス炉§7／Coke Oven》§r を作る等のゲーム初期のゴールまでのスピードラン記録を作り初めています。公式Discordでどのようにスピードランが行われているのかを確認してみてください。
 
 # Quest: Oak Trees Are Not Apple Trees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABuA.name=§9§nオークの木はリンゴの木にあらず
@@ -578,7 +578,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3g.desc=バニラの火打石と打ち�
 
 # Quest: THE NETHER
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3w.name=§4§nようこそ地獄("§nTHE NETHER§r§4§n")へ！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3w.desc=呪われたガスト...%n%n探鉱者に怒るピッグマン...%n%n更に危険さを極めたインファーナルのMobたち...%n%nGTNHのネザーは非常に過酷で危険です、楽しんで！%n%n火打石と打ち金による着火は確率で失敗するように改変されています。%nネザーゲートが開通しない場合でも、根気強く何回か繰り返してみてください。%nまたは、着火に別の方法を用いることもできます。%n%n序盤のうちは、ネザーの探索を複数人で行うようにしましょう。もちろん、お友達はいますよね？%n%nもしあながた一人でプレイしているのなら...護衛となるアイアンゴーレムを連れて行くことを検討してください。%n召喚してからゲートに押し込むか、あるいは召喚用のブロックを持ち込んでください。%n%n%nネザーでは"死ぬかもしれない"ではなく"必ず死ぬ"という考えを前提として行動を行うようにしましょう。%n%n失っても構わない、探索用の装備を用意して移動経路を整えるのは、初歩的ですが非常に有効的です。%n%nまた、死亡時に生成される §7《§rお墓§7／Grave》§r は付近にスケルトンをスポーンさせることに注意してください。%n%nお墓からアイテムを回収しに行くとき、インファーナルのウィザースケルトンに殺され続けることを防ぐため、死にそうな危険な場所は事前に湧き潰しを徹底しておくよう心掛けましょう。%n%n%n一部のモンスターは非常に危険であり、特に序盤において脅威となることに注意してください。%n%n一例として、タキシードを着たピッグマンのような見た目をした §7《§rヴァンパイア・ピッグマン§7／Vampire Pigman》§r と、口が縫い合わされた小柄なガストのような見た目をした §7《§r不浄のガスト§7／Unholy Ghast》§r は殆どの攻撃を無効化し、対策なしでは脅威です。%n%n前者は棒や木の剣が、後者はアンデッド特攻付きの武器のみが弱点です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB3w.desc=呪われたガスト...%n%n探鉱者に怒るピッグマン...%n%n更に危険さを極めたインファーナルのMobたち...%n%nGTNHのネザーは非常に過酷で危険です、楽しんで！%n%n火打石と打ち金による着火は確率で失敗するように改変されています。%nネザーゲートが開通しない場合でも、根気強く何回か繰り返してみてください。%nまたは、着火に別の方法を用いることもできます。%n%n序盤のうちは、ネザーの探索を複数人で行うようにしましょう。もちろん、お友達はいますよね？%n%nもしあながた一人でプレイしているのなら...護衛となるアイアンゴーレムを連れて行くことを検討してください。%n召喚してからゲートに押し込むか、あるいは召喚用のブロックを持ち込んでください。%n%n%nネザーでは"死ぬかもしれない"ではなく"必ず死ぬ"という考えを前提として行動を行うようにしましょう。%n%n失っても構わない、探索用の装備を用意して移動経路を整えるのは、初歩的ですが非常に有効的です。%n%nまた、死亡時に生成される §7《§rお墓§7／Grave》§r は付近にスケルトンをスポーンさせることに注意してください。%n%nお墓からアイテムを回収しに行くとき、インファーナルのウィザースケルトンに殺され続けることを防ぐため、死にそうな危険な場所は事前に湧き潰しを徹底しておくよう心掛けましょう。%n%n%n一部のモンスターは非常に危険であり、特に序盤において脅威となることに注意してください。%n%n一例として、タキシードを着たピッグマンのような見た目をした §7《§rヴァンパイアピッグマン§7／Vampire Pigman》§r と、口が縫い合わされた小柄なガストのような見た目をした §7《§r不浄のガスト§7／Unholy Ghast》§r は殆どの攻撃を無効化し、対策なしでは脅威です。%n%n前者は棒や木の剣が、後者はアンデッド特攻付きの武器のみが弱点です。
 
 # Quest: Wiremill v0.2 Alpha
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB7Q.name=§c§nワイヤーミル v0.2 Alpha
@@ -690,7 +690,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAERA.desc=ネザーで §7《§rグロウ
 
 # Quest: The Iron Guy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUw.name=§c§n鉄の男
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUw.desc=一人は寂しい？%n%n拠点防衛で不安？%n%n地獄の底から押し寄せてくるピッグマンのせいで寝不足に悩まされている？%n%n四つの鉄ブロックと一つのカボチャからアイアンゴーレムを召喚し、拠点内に押し寄せるモンスターを倒してもらいましょう！%n%nアイアンゴーレムはかなりの攻撃力を持ち、通常のゾンビピッグマン程度なら簡単に撃退してくれます。更に、厄介な §7《§rヴァンパイア・ピッグマン§7／Vampire Pigman》§r の耐性能力を無視して攻撃を行うこともできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUw.desc=一人は寂しい？%n%n拠点防衛で不安？%n%n地獄の底から押し寄せてくるピッグマンのせいで寝不足に悩まされている？%n%n四つの鉄ブロックと一つのカボチャからアイアンゴーレムを召喚し、拠点内に押し寄せるモンスターを倒してもらいましょう！%n%nアイアンゴーレムはかなりの攻撃力を持ち、通常のゾンビピッグマン程度なら簡単に撃退してくれます。更に、厄介な §7《§rヴァンパイアピッグマン§7／Vampire Pigman》§r の耐性能力を無視して攻撃を行うこともできます。
 
 # Quest: The Cool Guy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVA.name=§c§nクールなやつ
@@ -846,7 +846,7 @@ betterquesting.quest.fRHWhPgpRyyvSRZpL1Pkbw.desc=2つ目の金床が必要にな
 
 # Quest: Underground Geodes
 betterquesting.quest.w00gbWZ4QG60V0neazNERw.name=地下のジオード
-betterquesting.quest.w00gbWZ4QG60V0neazNERw.desc=地下には、§7《§rアメジストブロック§7／Amethyst Block》§rや§7《§r方解石§7／Calcite》§rを含むアメジストジオードが生成されます。%n%n方解石を§7《§r鍛造機§7／Forge Hammer》§rで処理すると、レンガ高炉のクラフト素材となる方解石の粉が入手できます。そのため、蒸気時代においては、方解石が非常に有用なブロックになります。%nアメジストジオードは通常、Y座標5-46の範囲で生成されます。%n%nまた、アメジストはの供給源としても有用です。アメジストブロックを粉砕するとアメジストの粉が9個出力されます。ジオードに生成されるブロックの数を考えると、二酸化ケイ素の入手元として優れた選択肢だといえます。%n%n[note]§7《§rダウンジングロッド§7／Ore Finder Wand》§rに方解石の粉を入れると、アメジストジオードの場所を簡単に特定できます。[/note]
+betterquesting.quest.w00gbWZ4QG60V0neazNERw.desc=地下には、§7《§rアメジストブロック§7／Amethyst Block》§rや§7《§r方解石§7／Calcite》§rを含むアメジストジオードが生成されます。%n%n方解石を§7《§r鍛造機§7／Forge Hammer》§rで処理すると、レンガ高炉のクラフト素材となる方解石の粉が入手できます。そのため、蒸気時代においては、方解石が非常に有用なブロックになります。%nアメジストジオードは通常、Y座標5-46の範囲で生成されます。%n%nまた、アメジストはの供給源としても有用です。アメジストブロックを粉砕するとアメジストの粉が9個出力されます。ジオードに生成されるブロックの数を考えると、二酸化ケイ素の入手元として優れた選択肢だといえます。%n%n[note]§7《§rダウジングロッド§7／Ore Finder Wand》§rに方解石の粉を入れると、アメジストジオードの場所を簡単に特定できます。[/note]
 
 
 ## Quest Line: Tier 1 - LV
@@ -1311,7 +1311,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHAA.desc=§7《§r印刷機§7／Printer
 
 # Quest: Better Gallium and Arsenic Sources
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.name=§2§nガリウムとヒ素の効率的な入手方法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=ここでは §7《§rガリウム§7／Gallium》§r と §7《§rヒ素§7／Arsenic》§r の効率的な入手方法の簡潔な説明を列挙します。%n%n§nガリウムの入手方法§r%n%n1) オーバーワールドで §7《§r亜鉛砂利鉱石§7／Zinc Gravel Ore》§r を収集し、鉱石処理によりガリウムを抽出します。%n%n2) §7《§r亜鉛種§7／Zinc》§r の蜂を育て、 §7《§rガリウムの巣板§7／Gallium Comb》§r と §7《§r塩酸§7／Hydrochloric Acid》§r とを反応させます。%n%n3) CropsNHを進め、 §7《§rガルバニアの葉§7／Galvania Leaf》§r を栽培し、亜鉛と §7《§r閃亜鉛鉱§7／Sphalerite》§r を4倍の量に精製します。詳細については §7《§r緑の革命§7／The Green Revolution》§r 項目を参照してください。%n%n5) §7《§r月§7／Moon》§r で豊富に採取できる §7《§rボーキサイト§7／Bauxite》§r を処理します。%n%n6) §7《§r黄昏の森§7／Twilight Forest》§r で §7《§rレッドキャップ§7／Redcap》§r か §7《§rレッドキャップサッパー§7／Redcap Sapper》§r を討伐します。%n%n7) Thaumcraftの錬金術を用いてナゲットを複製します。 この方法は§4§l禁忌§rに属する研究を要するため、実行するかどうかはよく考えてください。%n%n%n§nヒ素の入手方法§r%n%n黄昏の森で採取できる §7《§r輝コバルト鉱§7／Cobaltite》§r は序盤における最も優れた供給源です。詳細については §7《§r輝コバルト鉱からコバルトとヒ素を§7／Cobalt and Arsenic from Cobaltite》§r を参照してください。%n%n輝コバルト鉱はCropsNHの進行によって栽培できる、 §7《§rニッケルバックの葉§7／Nickelback Leaf》§r を使用することで、4倍の量へと精製が可能です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHBA.desc=ここでは §7《§rガリウム§7／Gallium》§r と §7《§rヒ素§7／Arsenic》§r の効率的な入手方法の簡潔な説明を列挙します。%n%n§nガリウムの入手方法§r%n%n1) オーバーワールドで §7《§r亜鉛砂利鉱石§7／Zinc Gravel Ore》§r を収集し、鉱石処理によりガリウムを抽出します。%n%n2) §7《§r亜鉛種§7／Zinc》§r の蜂を育て、 §7《§rガリウムの巣板§7／Gallium Comb》§r と §7《§r塩酸§7／Hydrochloric Acid》§r とを反応させます。%n%n3) CropsNHを進め、 §7《§rガルバニーアの葉§7／Galvania Leaf》§r を栽培し、亜鉛と §7《§r閃亜鉛鉱§7／Sphalerite》§r を4倍の量に精製します。詳細については §7《§r緑の革命§7／The Green Revolution》§r 項目を参照してください。%n%n5) §7《§r月§7／Moon》§r で豊富に採取できる §7《§rボーキサイト§7／Bauxite》§r を処理します。%n%n6) §7《§r黄昏の森§7／Twilight Forest》§r で §7《§rレッドキャップ§7／Redcap》§r か §7《§rレッドキャップサッパー§7／Redcap Sapper》§r を討伐します。%n%n7) Thaumcraftの錬金術を用いてナゲットを複製します。 この方法は§4§l禁忌§rに属する研究を要するため、実行するかどうかはよく考えてください。%n%n%n§nヒ素の入手方法§r%n%n黄昏の森で採取できる §7《§r輝コバルト鉱§7／Cobaltite》§r は序盤における最も優れた供給源です。詳細については §7《§r輝コバルト鉱からコバルトとヒ素を§7／Cobalt and Arsenic from Cobaltite》§r を参照してください。%n%n輝コバルト鉱はCropsNHの進行によって栽培できる、 §7《§rニッケルバックの葉§7／Nickelback Leaf》§r を使用することで、4倍の量へと精製が可能です。
 
 # Quest: Filling the World With Fluids...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHNg.name=§2§n世界を流体で満たす...
@@ -1399,7 +1399,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=§7《§r二重アルミニウ�
 
 # Quest: Mica Ore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§n雲母鉱脈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=§7《§r雲母§7／Mica》§r は非常に希少であり、そしてそれと同じくらいに重要な鉱物です。%n%nこのケイ酸塩鉱物は優れた絶縁性を持つため、 §7《§r電気高炉§7／Electric Blast Furnace》§r の §7《§rコイルブロック§7／Coil Block》§r の作成に必要となる絶縁体として利用できます。%n%n§7《§rキュプロニッケルコイルブロック§7／Cupronickel Coil Block》§r のみ、 §7《§rアルミノケイ酸塩ウール§7／Alumino Silicate Wool》§r を用いるアナザーレシピでも作成することができるため、雲母の入手をスキップできます。どうしても見つからない場合、使用を検討しましょう。%n%n雲母鉱脈は §7《§r錫鉱脈§7／Tin Vein》§r から採掘できる §7《§r錫石§7／Cassiterite》§r を §7《§rダウンジングロッド§7／Ore Finder Wand》§r に配置することで、探知が可能です。%n%n[note]雲母鉱脈はY20-40の間に、20の確率で生成されます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=§7《§r雲母§7／Mica》§r は非常に希少であり、そしてそれと同じくらいに重要な鉱物です。%n%nこのケイ酸塩鉱物は優れた絶縁性を持つため、 §7《§r電気高炉§7／Electric Blast Furnace》§r の §7《§rコイルブロック§7／Coil Block》§r の作成に必要となる絶縁体として利用できます。%n%n§7《§rキュプロニッケルコイルブロック§7／Cupronickel Coil Block》§r のみ、 §7《§rアルミノケイ酸塩ウール§7／Alumino Silicate Wool》§r を用いるアナザーレシピでも作成することができるため、雲母の入手をスキップできます。どうしても見つからない場合、使用を検討しましょう。%n%n雲母鉱脈は §7《§r錫鉱脈§7／Tin Vein》§r から採掘できる §7《§r錫石§7／Cassiterite》§r を §7《§rダウジングロッド§7／Ore Finder Wand》§r に配置することで、探知が可能です。%n%n[note]雲母鉱脈はY20-40の間に、20の確率で生成されます。[/note]
 
 # Quest: Steam Regulator
 betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.name=§2§lスチームレギュレーター
@@ -2069,7 +2069,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACLQ.desc=100万EU/セルと、以前と�
 
 # Quest: Integrated Processor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-A.name=§5§n統合プロセッサー
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-A.desc=これは最初の4回路の回路ラインの起点となるクエストです。後続の回路ラインとは異なり、命名規則に一貫性はありませんが、基本的な仕組みは同じです。唯一の違いは、ここで初めてEV回路とIV回路を入手できることであり、それ以外の回路はすべて1段階分の新しい回路しか追加されません。このため、クエストを完了するには新たに2種類のCA(回路アセンブリ)を作成する必要があります。%n%n最初の回路は「統合プロセッサー」で、これはMV回路の最終形態です。この回路を作成するのに他の回路をクラフトする必要がないため、最も低コストで済みます。これは各回路段階を順番に繰り返して構成されています。%n%n[note]この回路およびそれ以降のすべての回路では、クリーンルーム環境が必要です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-A.desc=これは最初の4回路の回路ラインの起点となるクエストです。後続の回路ラインとは異なり、命名規則に一貫性はありませんが、基本的な仕組みは同じです。唯一の違いは、ここで初めてEV回路とIV回路を入手できることであり、それ以外の回路はすべて1段階分の新しい回路しか追加されません。このため、クエストを完了するには新たに2種類のCA(回路アセンブリー)を作成する必要があります。%n%n最初の回路は「統合プロセッサー」で、これはMV回路の最終形態です。この回路を作成するのに他の回路をクラフトする必要がないため、最も低コストで済みます。これは各回路段階を順番に繰り返して構成されています。%n%n[note]この回路およびそれ以降のすべての回路では、クリーンルーム環境が必要です。[/note]
 
 # Quest: Processor Assembly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-Q.name=§5§nプロセッサーアセンブリー
@@ -2081,7 +2081,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-g.desc=統合プロセッサーには�
 
 # Quest: Small Coil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-w.name=§5§n小型コイル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-w.desc=プロセッサーアセンブリ回路には小型コイルが必要です。これを作成するにはいくつかの方法があります。%n%n[note]すでにSMDインダクタを作成済みの場合、64個のインダクタを所持していればこのクエストをスキップできます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD-w.desc=プロセッサーアセンブリー回路には小型コイルが必要です。これを作成するにはいくつかの方法があります。%n%n[note]すでにSMDインダクタを作成済みの場合、64個のインダクタを所持していればこのクエストをスキップできます。[/note]
 
 # Quest: Upgraded RF Batteries
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD2w.name=§5§n改良型RF蓄電機
@@ -2313,7 +2313,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHEw.desc=4000バケットでは容量が
 
 # Quest: Teflon Don
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFA.name=§5§nテフロン・ドン
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFA.desc=ポリテトラフルオロエチレンの製造に必要な工程はわずかです。%n%n最初に必要なのはフッ化水素酸です。まだ月面に到達していない場合、フッ素の最良の供給源は氷晶石です。他の選択肢としては、化学プラントで砂または砂岩を処理してフッ化鉱物を得る方法や、石の粉や黒花崗岩の粉を遠心分離して黒雲母を得る方法があります。塩脈に含まれるレピドライトや雲母からも少量入手可能です。これに水素を混合することでフッ化水素酸が得られます。%n%nすでに月面に到達している場合、バスナサイト鉱石を処理する方法もあります。%n%n§6PTFEの製造がすでに自動化されている場合、このクエストラインをスキップするには128枚のシートを保持してください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFA.desc=ポリテトラフルオロエチレンの製造に必要な工程はわずかです。%n%n最初に必要なのはフッ化水素酸です。まだ月面に到達していない場合、フッ素の最良の供給源は氷晶石です。他の選択肢としては、化学プラントで砂または砂岩を処理してフッ化鉱物を得る方法や、石の粉や黒花崗岩の粉を遠心分離して黒雲母を得る方法があります。塩脈に含まれるレピドライトや雲母からも少量入手可能です。これに水素を混合することでフッ化水素酸が得られます。%n%nすでに月面に到達している場合、バストネサイト鉱石を処理する方法もあります。%n%n§6PTFEの製造がすでに自動化されている場合、このクエストラインをスキップするには128枚のシートを保持してください。
 
 # Quest: Chloroform
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHFQ.name=§5§nクロロホルム
@@ -2574,7 +2574,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7Q.desc=ナノメインフレームは�
 
 # Quest: Blue Steel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.name=§8§nブルースチール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.desc=サンナリウムバッテリーはブルースチールで作られます。ブルースチールは鋼、ブラックスチール、真鍮、ローズゴールドの混合物です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.desc=サナリウムバッテリーはブルースチールで作られます。ブルースチールは鋼、ブラックスチール、真鍮、ローズゴールドの混合物です。
 
 # Quest: EV Circuit Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAExw.name=§8§n回路組立機 EV
@@ -2658,7 +2658,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjA.desc=繊維強化エポキシドシ�
 
 # Quest: Empty Fiber Reinforced Glass Board
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjQ.name=§8§l空の繊維強化ガラス基板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjQ.desc=繊維強化回路基板の空の基板を作るには、繊維強化エポキシ樹脂シート、アルミニウム箔、硫酸が必要です。エナジェティックアロイ箔と塩化鉄(III)または過硫酸ナトリウムを加えると、より高度な回路基板を作れます。%n%n[note]この新しい基板でラポトロニック・エネルギーオーブを作れます。LSCのアップグレードに使えるでしょう。この基板はIVで次の回路系統にも使われます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGjQ.desc=繊維強化回路基板の空の基板を作るには、繊維強化エポキシ樹脂シート、アルミニウム箔、硫酸が必要です。エナジェティックアロイ箔と塩化鉄(III)または過硫酸ナトリウムを加えると、より高度な回路基板を作れます。%n%n[note]この新しい基板でラポトロニックエネルギーオーブを作れます。LSCのアップグレードに使えるでしょう。この基板はIVで次の回路系統にも使われます。[/note]
 
 # Quest: Cutting Up Stuff at EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH4g.name=§8§lEVで切り刻む
@@ -2730,15 +2730,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVw.desc=ドラムを手に入れたの�
 
 # Quest: Dichlorobenzene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.name=§8§nジクロロベンゼン
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.desc=上位のケーブルを作るには、ポリフェニレンスルフィドで被覆する必要があります。まずはジクロロベンゼンから始めましょう。%n%n§6ポリフェニレンスルフィドをすでに自動化済みですか？シートを128枚持てば、このクエストラインをスキップできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.desc=上位のケーブルを作るには、ポリフェニレンサルファイドで被覆する必要があります。まずはジクロロベンゼンから始めましょう。%n%n§6ポリフェニレンサルファイドをすでに自動化済みですか？シートを128枚持てば、このクエストラインをスキップできます。
 
 # Quest: Polyphenylene Sulfide
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.name=§8§nポリフェニレンサルファイド
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.desc=ジクロロベンゼンを硫化ナトリウムと酸素と組み合わせて、ポリフェニレンスルフィドを作りましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.desc=ジクロロベンゼンを硫化ナトリウムと酸素と組み合わせて、ポリフェニレンサルファイドを作りましょう。
 
 # Quest: Higher Tier Cables
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.name=§8§l上位のケーブル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.desc=ポリフェニレンスルフィド箔と、シリコーンゴムまたはスチレンブタジエンゴムを使って、上位のケーブルを被覆できるようになりました。%nIV Tierではタングステンと白金の両方が必要になります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.desc=ポリフェニレンサルファイド箔と、シリコーンゴムまたはスチレンブタジエンゴムを使って、上位のケーブルを被覆できるようになりました。%nIV Tierではタングステンと白金の両方が必要になります。
 
 # Quest: Advanced Ilmenite Processing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAg.name=§8§l高度なイルメナイト処理
@@ -2803,7 +2803,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=小惑星帯には良いもの�
 
 # Quest: Callisto Trip
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_Q.name=§9§nカリスト旅行
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_Q.desc=カリスト氷はTier 4ロケットに必要な素材です。Y 40-60を探してください。ここでは白金系や放射性の鉱石も見つかります。%n%n[note]ここではミトリルとレドックスも小鉱石として見つかります。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_Q.desc=カリスト氷はTier 4ロケットに必要な素材です。Y 40-60を探してください。ここでは白金系や放射性の鉱石も見つかります。%n%n[note]ここではマイトリルとレドックスも小鉱石として見つかります。[/note]
 
 # Quest: Europa Trip
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_g.name=§9§nエウロパ旅行
@@ -2967,7 +2967,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGtg.desc=イットリウムバリウム�
 
 # Quest: IV Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHYg.name=§9§n組立機 IV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHYg.desc=新しいコイルや、HVソーラーパネル用の濃縮サンナリウムを作るには、IV組立機が必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHYg.desc=新しいコイルや、HVソーラーパネル用の濃縮サナリウムを作るには、IV組立機が必要です。
 
 # Quest: Palladium Processing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_w.name=§9§nパラジウム処理
@@ -3087,7 +3087,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaw.desc=しばらくの間、非常に�
 
 # Quest: Io Trip
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKig.name=§9§nイオ旅行
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKig.desc=このTierで水星にない鉱脈は、すべてこの惑星にあります。パイロルース鉱の鉱脈からはニオブを抽出でき、サマリウムはミトリルとルブラシウムから入手できます。注入された金（Infused Gold）もここで見つかります。%n%n[note]金星と同様、ここでも小鉱石からファイアストーンを集められます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKig.desc=このTierで水星にない鉱脈は、すべてこの惑星にあります。パイロルース鉱の鉱脈からはニオブを抽出でき、サマリウムはマイトリルとルブラシウムから入手できます。注入された金（Infused Gold）もここで見つかります。%n%n[note]金星と同様、ここでも小鉱石からファイアストーンを集められます。[/note]
 
 # Quest: Leach The Concentrate
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL-A.name=§9§l濃縮物を浸出する
@@ -3227,7 +3227,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL_A.desc=シュウ酸は実質的にセ�
 
 # Quest: Glowing Matter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBA.name=§9§l光る物質
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBA.desc=サンナリウムを得るもう1つの方法です！光るサンゴを何スタックかと、ほんの少しのUU物質をオートクレーブに放り込んで、うまくいくよう祈りましょう。%n%n作物を使うか、何らかのグロウストーン農場をGT++の藻類農場と組み合わせるとよいでしょう。%n%n光るサンゴやグロウストーンの農場は、金、レッドストーン、水銀などの他の資源の大量生産にも役立つはずです。%n%n[note]高速化には工業用オートクレーブ（Industrial Autoclave）を検討するとよいですが、作るにはLuVに到達している必要があります。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBA.desc=サナリウムを得るもう1つの方法です！光るサンゴを何スタックかと、ほんの少しのUU物質をオートクレーブに放り込んで、うまくいくよう祈りましょう。%n%n作物を使うか、何らかのグロウストーン農場をGT++の藻類農場と組み合わせるとよいでしょう。%n%n光るサンゴやグロウストーンの農場は、金、レッドストーン、水銀などの他の資源の大量生産にも役立つはずです。%n%n[note]高速化には工業用オートクレーブ（Industrial Autoclave）を検討するとよいですが、作るにはLuVに到達している必要があります。[/note]
 
 # Quest: You Can't Be Cerious!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBw.name=§9§lセリウスに考えて（本気で言ってる？）！
@@ -3239,11 +3239,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCA.desc=そう、見間違いではあ�
 
 # Quest: Not Quite Ferromagnetic...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCQ.name=§9§l強磁性とまではいかないが...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCQ.desc=...磁気分離機で分離するには十分です。%n%nこれで酸化ユウロピウム(III)と、より希少な希土類の一部の両方を得られます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCQ.desc=...磁気分離機で分離するには十分です。%n%nこれで酸化ユーロピウム(III)と、より希少な希土類の一部の両方を得られます。
 
 # Quest: EuO
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCg.name=§9§nEuO
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCg.desc=モナズ石ユウロピウム？%n%n残念ながら、実際にユウロピウムを手に入れるまでは処理できないので、今は取っておきましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCg.desc=モナズ石ユーロピウム？%n%n残念ながら、実際にユーロピウムを手に入れるまでは処理できないので、今は取っておきましょう。
 
 # Quest: Samarium, The Other Way
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMCw.name=§9§nサマリウムの他の入手方法
@@ -3344,11 +3344,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyg.desc=エンダークアリーだけ�
 
 # Quest: Starting Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvA.name=§d§l核融合の始まり
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvA.desc=核融合は進行における次の大きなステップで、それを達成するには核融合炉 Mark I が必要です。今後のいくつかのTierでは核融合によって新しい素材が解放されるため、これは必須のマルチブロックです。ZPMに到達するためにまず必要になるのはユウロピウムです。%n%n同時に、核融合は発電にも使え、この最初のTierでは主にヘリウムプラズマを使います。炉の速度によってかなりのEU/tを出せますが、この初期段階ではプラズマを十分な速度で消費するのが難しいです。大型プラズマタービンがあり、4Aダイナモハッチを使えます。ただ、UCFEや真空原子炉など、使っているかもしれない他の発電設備と比べると、大量に並べる必要があるかもしれません。後にXLタービンと、それ用の核融合ラインが解放されます。%n%n最初の炉には、コントローラー、液体入力ハッチ1～16個、液体出力ハッチ1～16個、LuV以上のエネルギーハッチ16個が必要です。各エネルギーハッチのエネルギー容量は10M EUで、最大2048 EU/tを引き込みます。%n%nつまり、開始コストが160M EU以下で、32768 EU/t以下の核融合レシピであれば何でも実行できます。液体ハッチを多く使うほど、必要な核融合ケーシングが減ります。mk1炉ではそれほど重要ではありませんが、この原則は上位の炉で非常に役立ちます。%n%n[note]通常サイズの代わりにコンパクト核融合炉 MKI を作る選択肢があることに気づくでしょう。これはすべてのTierの核融合炉で選択できます。必須ではありませんが、追加の資源を費やす気があるなら明らかに高速です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvA.desc=核融合は進行における次の大きなステップで、それを達成するには核融合炉 Mark I が必要です。今後のいくつかのTierでは核融合によって新しい素材が解放されるため、これは必須のマルチブロックです。ZPMに到達するためにまず必要になるのはユーロピウムです。%n%n同時に、核融合は発電にも使え、この最初のTierでは主にヘリウムプラズマを使います。炉の速度によってかなりのEU/tを出せますが、この初期段階ではプラズマを十分な速度で消費するのが難しいです。大型プラズマタービンがあり、4Aダイナモハッチを使えます。ただ、UCFEや真空原子炉など、使っているかもしれない他の発電設備と比べると、大量に並べる必要があるかもしれません。後にXLタービンと、それ用の核融合ラインが解放されます。%n%n最初の炉には、コントローラー、液体入力ハッチ1～16個、液体出力ハッチ1～16個、LuV以上のエネルギーハッチ16個が必要です。各エネルギーハッチのエネルギー容量は10M EUで、最大2048 EU/tを引き込みます。%n%nつまり、開始コストが160M EU以下で、32768 EU/t以下の核融合レシピであれば何でも実行できます。液体ハッチを多く使うほど、必要な核融合ケーシングが減ります。mk1炉ではそれほど重要ではありませんが、この原則は上位の炉で非常に役立ちます。%n%n[note]通常サイズの代わりにコンパクト核融合炉 MKI を作る選択肢があることに気づくでしょう。これはすべてのTierの核融合炉で選択できます。必須ではありませんが、追加の資源を費やす気があるなら明らかに高速です。[/note]
 
 # Quest: Getting Europium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvQ.name=§d§nユーロピウムを入手する
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvQ.desc=mk2炉、エンダークアリー、T5ロケットを作ったり、ZPMを解放したりするには、ユウロピウムが必要です。T5ロケットを作れば、非常に希少な鉱石の一部としてこれを見つけられるようになります。それまでは炉で生産する必要があります。とはいえ、どのみち鉱石を探す価値はおそらくありません。%n%n[note]ユウロピウムを生産できたので、モナズ石ラインを作っていれば、そこで得た酸化ユウロピウム(III)を処理できます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEvQ.desc=mk2炉、エンダークアリー、T5ロケットを作ったり、ZPMを解放したりするには、ユーロピウムが必要です。T5ロケットを作れば、非常に希少な鉱石の一部としてこれを見つけられるようになります。それまでは炉で生産する必要があります。とはいえ、どのみち鉱石を探す価値はおそらくありません。%n%n[note]ユーロピウムを生産できたので、モナズ石ラインを作っていれば、そこで得た酸化ユーロピウム(III)を処理できます。[/note]
 
 # Quest: Now You're Really Gonna Hate This 1-4 in LuV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0Q.name=§d§nLuVでも本当にこれを嫌いになる パート1~4
@@ -3392,7 +3392,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlg.desc=LuVをここまで進めたの�
 
 # Quest: Crystal Chips
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlw.name=§d§nクリスタルチップ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlw.desc=これらのチップを作るにはユウロピウムが必要で、さらに「低重力」を実現するために、小惑星帯ディメンション（または宇宙ステーション）にHVオートクレーブを置く必要があります。%n%n[note]代わりに工業用オートクレーブを使うこともできます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGlw.desc=これらのチップを作るにはユーロピウムが必要で、さらに「低重力」を実現するために、小惑星帯ディメンション（または宇宙ステーション）にHVオートクレーブを置く必要があります。%n%n[note]代わりに工業用オートクレーブを使うこともできます。[/note]
 
 # Quest: Elite Circuit Board
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGmA.name=§d§n精鋭型回路基板
@@ -3400,11 +3400,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGmA.desc=新しい回路系統には新�
 
 # Quest: LuV Laser Engraver
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGmQ.name=§d§n精密レーザー刻印機 LuV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGmQ.desc=LuVレーザー彫刻機は、終盤の回路生産の重要な部分です。クリスタルプロセッサー系統の回路、そして後のウェットウェア系統の両方のために、クリスタルCPUを作る必要があります。%n%n[note]超高強度レーザー彫刻機（Hyper-Intensity Laser Engraver）を作っているなら、代わりにそれをアップグレードすれば済みます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGmQ.desc=LuVレーザー彫刻機は、終盤の回路生産の重要な部分です。クリスタルプロセッサー系統の回路、そして後のウエットウエア系統の両方のために、クリスタルCPUを作る必要があります。%n%n[note]超高強度レーザー彫刻機（Hyper-Intensity Laser Engraver）を作っているなら、代わりにそれをアップグレードすれば済みます。[/note]
 
 # Quest: Crystal Assembly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrA.name=§d§nクリスタルアセンブリー
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrA.desc=クリスタルアセンブリはLuV回路です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrA.desc=クリスタルアセンブリーはLuV回路です。
 
 # Quest: Crystal Supercomputer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrQ.name=§d§nクリスタルスーパーコンピューター
@@ -3436,7 +3436,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKJw.desc=マルチブロックをアッ�
 
 # Quest: Fetch Quests
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKA.name=§d§lおつかいクエスト
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKA.desc=回路組立ラインのインプリントを作るには、新しい素材がたくさん必要になります。%n%nまずは原料となるプラシオライト、キュービックジルコニア、テルルを集めましょう。%n%n他の素材も必要ですが、それは説明しなくても大丈夫ですよね？%n%n[note]素材集めが面倒すぎる場合は、1つ手に入れれば一部は複製できます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKA.desc=回路組立ラインのインプリントを作るには、新しい素材がたくさん必要になります。%n%nまずは原料となるプラジオライト、キュービックジルコニア、テルルを集めましょう。%n%n他の素材も必要ですが、それは説明しなくても大丈夫ですよね？%n%n[note]素材集めが面倒すぎる場合は、1つ手に入れれば一部は複製できます。[/note]
 
 # Quest: Imprints, They're Important
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKKg.name=§d§lインプリント、それは重要
@@ -3451,12 +3451,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.name=§d§lキュービックジル�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLA.desc=キュービックジルコニアは、同じくEBFでジルコニウムと酸化イットリウムを組み合わせる必要があります。幸い、必要なのは粉だけです。%n%nジルコニウムの入手先:%n1) Ross128bの赤色ジルコン鉱石 <- これがおすすめ%n2) 錫石、錫、イルメナイトのふるい分け <- Rossが嫌いならこちら%n%n酸素の入手は難しくありませんが、イットリウムがその分大変です。いくつかの選択肢があります:%n1) 希土類から希土類(I)を作る（MVのクエストを参照）%n2) より強い酸を使って希土類から希土類(II)を作り、イットリア石から得る%n3) T6ロケットを手に入れたら、トリトンでイットリウム鉱石を拾えます。どれほど楽か泣けてくるでしょう%n4) ZPMでは、トキシック・エバーグレーズに行って変わったGT++鉱石を集められます。その一部にはイットリウムが含まれています（ランダム鉱石生成バンザイ！）%n5) 鉄礬柘榴石（アルマンディン）の鉱石（黄昏の森で見つかります）をイサミル粉砕機と浮選セルで処理して泡を得て、真空炉にかける%n%n希土類はレッドストーンやスカイストーンから§o得ることもできます§rが、モナズ石から直接、または他の鉱石の副産物としても得られます。溜めておきましたよね？
 
 # Quest: Fetching Prasiolite
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.name=§d§lプラシオライトを集める
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.desc=プラシオライトは、クォーツァイトとアメジストをEBFに入れると欠けたプラシオライトが得られます。品質を完璧まで上げるには、爆縮圧縮機か精密レーザー彫刻機を使う必要があります。粉の状態のものも必要なので、すべてを変換しないでください。%n%nアメジストはオーバーワールドの洞窟で見つかりますが、必要な量を考えると金星に立ち寄った方がいいかもしれません。%n%nT5ロケットがあれば、Ross128baで直接鉱石を入手して、ふるいにかけられます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.name=§d§lプラジオライトを集める
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLQ.desc=プラジオライトは、クォーツァイトとアメジストをEBFに入れると欠けたプラジオライトが得られます。品質を完璧まで上げるには、爆縮圧縮機か精密レーザー彫刻機を使う必要があります。粉の状態のものも必要なので、すべてを変換しないでください。%n%nアメジストはオーバーワールドの洞窟で見つかりますが、必要な量を考えると金星に立ち寄った方がいいかもしれません。%n%nT5ロケットがあれば、Ross128baで直接鉱石を入手して、ふるいにかけられます。
 
 # Quest: Imprint Supporting Boards
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLg.name=§d§lインプリント支持基板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLg.desc=素材をすべて集めたら、ミキサーでマグネトレゾナティックの粉と回路コンパウンドMk3を作る必要があります。%n%nこれらを成形プレスで組み合わせて、未加工のインプリント支持基板を作ります。%n%n次に、クリーンルーム内でレーザー彫刻機とはんだ合金を使って、インプリント支持基板に加工します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLg.desc=素材をすべて集めたら、ミキサーでマグネト・レゾナティックの粉と回路コンパウンドMk3を作る必要があります。%n%nこれらを成形プレスで組み合わせて、未加工のインプリント支持基板を作ります。%n%n次に、クリーンルーム内でレーザー彫刻機とはんだ合金を使って、インプリント支持基板に加工します。
 
 # Quest: Naquadah Alloy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKLw.name=§d§nナクアダ合金
@@ -3480,7 +3480,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdQ.desc=自動メンテナンスハッ�
 
 # Quest: Mutating Things is Cool
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeA.name=§d§l突然変異はクール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeA.desc=未加工のクリスタルチップを作る際、ユウロピウムを常に使うのが高すぎるなら、他に2つの選択肢があります。細菌スラッジとミュータゲンです。%n%nミュータゲンの方がスラッジより明らかに優れていますが、どうやって入手するのでしょうか？教えてあげましょう。%n%nまず、火星で手に入れた細菌スラッジをU-238と一緒に醸造機に通して、濃縮細菌スラッジを得ます。それを発酵させて発酵細菌スラッジにし、最後に蒸留するとミュータゲンが得られます。%n%nでも1バケツで足りますか？とんでもない！しかし少しでも手に入れば、培養槽（Vat）でさらに作れます。手に入れたミュータゲンと謎めいた結晶の粉を使って培養物を作ります。残念ながら確率はかなり低いので、ほぼ間違いなく何度か試すことになります。%n%n培養物ができたら、それを再び粉と一緒に培養槽で使ってさらに作れます。LuV Tierのガラスとプルトニウム燃料棒が必要です。%n%n細菌スラッジをもっと簡単に入手したいなら、培養槽でそれも作れます！こちらの培養物の方がずっと簡単に作れます。%n%n[note]ミュータゲンはGendustryにも使われるので、そちらもやるなら大量に作っておきましょう。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeA.desc=未加工のクリスタルチップを作る際、ユーロピウムを常に使うのが高すぎるなら、他に2つの選択肢があります。細菌スラッジとミュータゲンです。%n%nミュータゲンの方がスラッジより明らかに優れていますが、どうやって入手するのでしょうか？教えてあげましょう。%n%nまず、火星で手に入れた細菌スラッジをU-238と一緒に醸造機に通して、濃縮細菌スラッジを得ます。それを発酵させて発酵細菌スラッジにし、最後に蒸留するとミュータゲンが得られます。%n%nでも1バケツで足りますか？とんでもない！しかし少しでも手に入れば、培養槽（Vat）でさらに作れます。手に入れたミュータゲンと謎めいた結晶の粉を使って培養物を作ります。残念ながら確率はかなり低いので、ほぼ間違いなく何度か試すことになります。%n%n培養物ができたら、それを再び粉と一緒に培養槽で使ってさらに作れます。LuV Tierのガラスとプルトニウム燃料棒が必要です。%n%n細菌スラッジをもっと簡単に入手したいなら、培養槽でそれも作れます！こちらの培養物の方がずっと簡単に作れます。%n%n[note]ミュータゲンはGendustryにも使われるので、そちらもやるなら大量に作っておきましょう。[/note]
 
 # Quest: Ether Strike!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALaQ.name=§d§lエーテル・ストライク！
@@ -3564,11 +3564,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.desc=ナクアダイン（Naquadahin
 
 # Quest: Molecular Transformer, finally!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.name=§d§lついに、分子変換器！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.desc=LuVより前にこれを読んでいて、サンナリウムの作り方を知りたいなら、EVかIVのクエストを確認してください。%n%n[note]はい、このマルチブロックは少しバグっぽいです。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.desc=LuVより前にこれを読んでいて、サナリウムの作り方を知りたいなら、EVかIVのクエストを確認してください。%n%n[note]はい、このマルチブロックは少しバグっぽいです。[/note]
 
 # Quest: Sun Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMEw.name=§d§l太陽融合
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMEw.desc=サンナリウムを大量生産するもう1つの方法です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMEw.desc=サナリウムを大量生産するもう1つの方法です。
 
 # Quest: Behold: The Netherite Line
 betterquesting.quest.AlYEP7f4T-KHgH8vicSXdg.name=§d§l刮目せよ: ネザライトライン
@@ -3689,7 +3689,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAByg.desc=あなたの理論的知識の�
 
 # Quest: Fusion Reactor MKII - Bigger, Better, Fusor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAErQ.name=§b§l核融合炉MKII - より大きく、より良く、フューザー
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAErQ.desc=ユウロピウムが手に入ったので、MK II炉を作って活用しましょう。%n%nこれはブロックの配置は同じですが、LuVケーシングを核融合機械ケーシングに、超伝導コイルブロックを核融合コイルブロックに置き換えます。エネルギーハッチも少なくともZPMである必要があります。%n%n各エネルギーハッチのエネルギー容量は20M EUで、最大8192 EU/tを引き込みます。つまり、最大320M EUの開始コストと、最大131072 EU/tの消費電力に対応できます。さらに、MK II炉でMK Iのレシピを実行すると2/2 OCが適用され、速度と消費電力が2倍になります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAErQ.desc=ユーロピウムが手に入ったので、MK II炉を作って活用しましょう。%n%nこれはブロックの配置は同じですが、LuVケーシングを核融合機械ケーシングに、超伝導コイルブロックを核融合コイルブロックに置き換えます。エネルギーハッチも少なくともZPMである必要があります。%n%n各エネルギーハッチのエネルギー容量は20M EUで、最大8192 EU/tを引き込みます。つまり、最大320M EUの開始コストと、最大131072 EU/tの消費電力に対応できます。さらに、MK II炉でMK Iのレシピを実行すると2/2 OCが適用され、速度と消費電力が2倍になります。
 
 # Quest: Making Americium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAErw.name=§b§nアメリシウムを作る
@@ -3713,7 +3713,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKMw.desc=何をすべきか分かって�
 
 # Quest: You Can't Get Enough of This Pt 2 in ZPM
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKNA.name=§b§nZPMでも十分な量を得られない パート2
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKNA.desc=とにかく作れ™。%n%n[note]追伸: 望むなら今ZPM CAを作ってウェットウェアラインを始めることもできますが、最後の回路はUVまで作れないので、クエストはUVにあります。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKNA.desc=とにかく作れ™。%n%n[note]追伸: 望むなら今ZPM CAを作ってウエットウエアラインを始めることもできますが、最後の回路はUVまで作れないので、クエストはUVにあります。[/note]
 
 # Quest: ZPM Superconductors (131,072 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOw.name=§b§nZPM超伝導(131,072EU/t)
@@ -3761,7 +3761,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYg.desc=トリタニウムを作るに�
 
 # Quest: Wasn't This Only Found in the Center of Neutron Stars?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.name=§b§lこれって中性子星の中心でしか見つからないんじゃなかった？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UVとT7ロケットにはニュートロニウムが必要なので、作りましょう。%n%nニュートロニウムを得るには、小鉱石がある惑星のどれかに行きます。それをヘリウムプラズマと混ぜて未加工のニュートロニウムの粉を作ります。これは溶鉱炉で9000K、491,520 EU/tで精錬できます。このレシピは時間も電力も大量にかかります。EBFかヴォルカヌスをもう1台作るとよいでしょう。または数台。または発熱炉床（Exothermic Hearth）にアップグレードしましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UVとT7ロケットにはニュートロニウムが必要なので、作りましょう。%n%nニュートロニウムを得るには、小鉱石がある惑星のどれかに行きます。それをヘリウムプラズマと混ぜて未加工のニュートロニウムの粉を作ります。これは溶鉱炉で9000K、491,520 EU/tで精錬できます。このレシピは時間も電力も大量にかかります。EBFかヴォルカナスをもう1台作るとよいでしょう。または数台。または発熱炉床（Exothermic Hearth）にアップグレードしましょう。
 
 # Quest: Data Bank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.name=§b§nデータバンク
@@ -3954,7 +3954,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKSQ.desc=UEV -> UIV変圧器とUHVハッ
 
 # Quest: Circuits, Assemble!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKSw.name=§2§l§n回路よ、集え！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKSw.desc=ウェットウェア回路（UHV Tierの回路）を作るには、ZPM回路組立機を作るか、回路組立機用のUVエネルギーハッチを作る必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKSw.desc=ウエットウエア回路（UHV Tierの回路）を作るには、ZPM回路組立機を作るか、回路組立機用のUVエネルギーハッチを作る必要があります。
 
 # Quest: Cheaper IV Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTg.name=§2§l§nより安いIV回路
@@ -3966,35 +3966,35 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKVw.desc=T7ロケットを作ったの�
 
 # Quest: STERILIZE!, STERILIZE!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWQ.name=§2§l§n滅菌せよ！滅菌せよ！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWQ.desc=IV液体加熱器で未加工の培養液を滅菌培養液にすれば、ウェットウェア生命維持回路基板やニューロ処理ユニットに使えます。ただし、幹細胞を作るのにも使う必要があるので、まずはそちらからやりましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWQ.desc=IV液体加熱器で未加工の培養液を滅菌培養液にすれば、ウエットウエア生命維持回路基板やニューロ処理ユニットに使えます。ただし、幹細胞を作るのにも使う必要があるので、まずはそちらからやりましょう。
 
 # Quest: The Board that Keeps Life
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWg.name=§2§l§n生命を保つ基板
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWg.desc=ウェットウェア回路を作るには、ウェットウェア生命維持回路基板を作る必要があります。この基板の作り方は、これまでに作ってきた他のすべての回路基板とはかなり異なります。なにしろ実際に素材が必要なのですから！%n%n回路に実際に使うには、エッチングする必要があります。もう回路基板のエッチング方法は知っているでしょうから、教えません。NEIを使ってください :P
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWg.desc=ウエットウエア回路を作るには、ウエットウエア生命維持回路基板を作る必要があります。この基板の作り方は、これまでに作ってきた他のすべての回路基板とはかなり異なります。なにしろ実際に素材が必要なのですから！%n%n回路に実際に使うには、エッチングする必要があります。もう回路基板のエッチング方法は知っているでしょうから、教えません。NEIを使ってください :P
 
 # Quest: This is Not How You Make Cheese
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWw.name=§2§l§nチーズの作り方じゃないよ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWw.desc=ウェットウェア回路を作るには、滅菌成長触媒培養液と幹細胞が必要です。%n%nまず、バクテリアが必要です。これは細菌培養槽（Bacterial Vat）か醸造機で得られます。培養槽のレシピの方が効率的ですが、培養物が必要なので、最初は醸造のレシピから始める必要があります。細菌培養槽でバクテリアを作るには、適切なシーベルトのためにラジオハッチに少なくともビスマス棒、そして少なくともEV Tierのガラスが必要です。レシピは3種類あるので、後で上位のものを使っても構いません。%n%nひき肉と寒天も必要です。魚の養殖場、通常の動物牧場、ミートローズ／金魚の農場など、肉の安定供給を確保しておきましょう。%n%n寒天はより複雑な処理チェーンがありますが、白金に比べれば大したことはありません。それにもさらに肉が必要です。%n%nバクテリアの一部を使ってオヴァ・エヴォルティオニスの培養物を作り（15%%の確率）、それを細菌培養槽のコントローラーに入れます。細菌培養槽で未加工の成長触媒培養液を作るには、適切なシーベルトのためにラジオハッチに少なくともウラン棒、そして少なくともIV Tierのガラスが必要です。これにも上位のレシピがあります。%n%n[note]培養物は細菌培養槽で消費されません。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWw.desc=ウエットウエア回路を作るには、滅菌成長触媒培養液と幹細胞が必要です。%n%nまず、バクテリアが必要です。これは細菌培養槽（Bacterial Vat）か醸造機で得られます。培養槽のレシピの方が効率的ですが、培養物が必要なので、最初は醸造のレシピから始める必要があります。細菌培養槽でバクテリアを作るには、適切なシーベルトのためにラジオハッチに少なくともビスマス棒、そして少なくともEV Tierのガラスが必要です。レシピは3種類あるので、後で上位のものを使っても構いません。%n%nひき肉と寒天も必要です。魚の養殖場、通常の動物牧場、ミートローズ／金魚の農場など、肉の安定供給を確保しておきましょう。%n%n寒天はより複雑な処理チェーンがありますが、白金に比べれば大したことはありません。それにもさらに肉が必要です。%n%nバクテリアの一部を使ってオヴァ・エヴォルティオニスの培養物を作り（15%%の確率）、それを細菌培養槽のコントローラーに入れます。細菌培養槽で未加工の成長触媒培養液を作るには、適切なシーベルトのためにラジオハッチに少なくともウラン棒、そして少なくともIV Tierのガラスが必要です。これにも上位のレシピがあります。%n%n[note]培養物は細菌培養槽で消費されません。[/note]
 
 # Quest: Intelligent Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXA.name=§2§l§n知性ある回路
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXA.desc=ウェットウェア回路のもう1つの部品はニューロCPUです。作るには組立ラインを使う必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXA.desc=ウエットウエア回路のもう1つの部品はニューロCPUです。作るには組立ラインを使う必要があります。
 
 # Quest: Your First Wetware Circuit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXQ.name=§2§l§n最初のウェットウェア回路
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXQ.desc=最初のウェットウェアLuV回路です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXQ.name=§2§l§n最初のウエットウエア回路
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXQ.desc=最初のウエットウエアLuV回路です。
 
 # Quest: Wetware Assembly
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXg.name=§2§nウエットウエアアセンブリー
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXg.desc=ウェットウェアアセンブリはZPM回路です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXg.desc=ウエットウエアアセンブリーはZPM回路です。
 
 # Quest: Supercomputers and Water
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXw.name=§2§l§nスーパーコンピューターと水
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXw.desc=ウェットウェアスーパーコンピューターはUV回路です。%n%nウェットウェアメインフレーム回路を作るにはTecTechの総合型研究装置と量子コンピューターが必要なので、先に進む前にそれらを作りましょう。%n%n[note]クエストが見えない場合は、ZPMに戻って飛ばしたTTのクエストをこなしてください。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKXw.desc=ウエットウエアスーパーコンピューターはUV回路です。%n%nウエットウエアメインフレーム回路を作るにはTecTechの総合型研究装置と量子コンピューターが必要なので、先に進む前にそれらを作りましょう。%n%n[note]クエストが見えない場合は、ZPMに戻って飛ばしたTTのクエストをこなしてください。[/note]
 
 # Quest: Wetware Mainframe
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYA.name=§2§nウエットウエアメインフレーム
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYA.desc=ウェットウェアメインフレームは最後のウェットウェア回路であり、最初に入手できるUHV回路です。%n%n組立ラインで作るので、インプリントはありません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYA.desc=ウエットウエアメインフレームは最後のウエットウエア回路であり、最初に入手できるUHV回路です。%n%n組立ラインで作るので、インプリントはありません。
 
 # Quest: Which Doctor? THE Doctor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbg.name=§2§l§nどのドクター？ザ・ドクターだ
@@ -4006,7 +4006,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcQ.desc=次は、終盤の多くのも�
 
 # Quest: Quantum Mechanics is Hot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.name=§2§l§n量子力学はアツい
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.desc=QCには機械の長さに応じて2～24個のコンピューターラックがあります。各ラックには、回路（熱と演算量を生成）または排熱口（熱を放散）を入れるスロットが計4つあります。概念的には原子炉に似ていますが、内部の部品の配置はまったく関係ありません。また、各ラックは他のラックから完全に独立しているので、1つのラックをすべて回路に、別のラックをすべて排熱口にすることはできません。%n%nラックの演算量は、すべての部品の個別の演算量の合計です。例えば、APU（Tier 3）2つと冷却コア2つなら、240 + 240 + 0 + 0 = 毎秒480の基本演算量です。ただし、演算量はオーバークロックとオーバーボルトの値によって大きく変わります:%n%n[note]演算量 = 基本値 * (1+overclock^2) / (1+(overclock-overvolt)^2)[/note]%n%nラックの熱は0～10,000の値で、QCのインターフェースか、ラックに携帯スキャナーを使うことで確認できます。各部品には熱の上限があり、それを超えるとその部品は消失します。熱い状態（2000超）のラックを壊したりレンチで外したりしても、同様に中の部品が消失します。熱が10,000を超えるとQCは爆発しますが、それを超える熱の上限を持つ部品はないので、拠点を台無しにする心配はそれほどしなくて大丈夫です。%n%n[note]熱 ∝ 熱定数 * overclock * overvolt^2[/note]%n%nラックの消費電力は、中の部品に関係なく1A ZPMです。これはQC本体の1A ZPMに加算されます。ただし、これらのEU/tの値はオーバークロックとオーバーボルトに正比例し、より良い回路を解放するにつれて上がっていくはずです。QCは総合型研究装置より先に、必要なときだけオンにしましょう。%n%n[note]EU/t = 131,072 * overclock * overvolt * (ラック数 + 1)[/note]%n%n手始めに、APU（Tier 3）を4つと冷却コアを4つ作りましょう。2つのラックにそれぞれの部品を2つずつ入れれば、QCはわずか393,215 EU/t（0.75A UV）で毎秒1,920の演算量を安全に生成します。これはウェットウェアメインフレームの研究には十分すぎる量です。電力と引き換えにさらに演算量を増やしたいなら、オーバークロックとオーバーボルトの値をそれぞれ1.44と1.03に調整しましょう。583,217 EU/t（1.11A UV）で毎秒2,526の演算量を生成します。%n%nAPUを作るのが面倒なら、代わりにクリスタルメインフレームを試してみてください。ただし、最大限活用するには別のオーバークロックとオーバーボルトの値が必要です。これは回路と排熱口のあらゆる組み合わせに当てはまります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiw.desc=QCには機械の長さに応じて2～24個のコンピューターラックがあります。各ラックには、回路（熱と演算量を生成）または排熱口（熱を放散）を入れるスロットが計4つあります。概念的には原子炉に似ていますが、内部の部品の配置はまったく関係ありません。また、各ラックは他のラックから完全に独立しているので、1つのラックをすべて回路に、別のラックをすべて排熱口にすることはできません。%n%nラックの演算量は、すべての部品の個別の演算量の合計です。例えば、APU（Tier 3）2つと冷却コア2つなら、240 + 240 + 0 + 0 = 毎秒480の基本演算量です。ただし、演算量はオーバークロックとオーバーボルトの値によって大きく変わります:%n%n[note]演算量 = 基本値 * (1+overclock^2) / (1+(overclock-overvolt)^2)[/note]%n%nラックの熱は0～10,000の値で、QCのインターフェースか、ラックに携帯スキャナーを使うことで確認できます。各部品には熱の上限があり、それを超えるとその部品は消失します。熱い状態（2000超）のラックを壊したりレンチで外したりしても、同様に中の部品が消失します。熱が10,000を超えるとQCは爆発しますが、それを超える熱の上限を持つ部品はないので、拠点を台無しにする心配はそれほどしなくて大丈夫です。%n%n[note]熱 ∝ 熱定数 * overclock * overvolt^2[/note]%n%nラックの消費電力は、中の部品に関係なく1A ZPMです。これはQC本体の1A ZPMに加算されます。ただし、これらのEU/tの値はオーバークロックとオーバーボルトに正比例し、より良い回路を解放するにつれて上がっていくはずです。QCは総合型研究装置より先に、必要なときだけオンにしましょう。%n%n[note]EU/t = 131,072 * overclock * overvolt * (ラック数 + 1)[/note]%n%n手始めに、APU（Tier 3）を4つと冷却コアを4つ作りましょう。2つのラックにそれぞれの部品を2つずつ入れれば、QCはわずか393,215 EU/t（0.75A UV）で毎秒1,920の演算量を安全に生成します。これはウエットウエアメインフレームの研究には十分すぎる量です。電力と引き換えにさらに演算量を増やしたいなら、オーバークロックとオーバーボルトの値をそれぞれ1.44と1.03に調整しましょう。583,217 EU/t（1.11A UV）で毎秒2,526の演算量を生成します。%n%nAPUを作るのが面倒なら、代わりにクリスタルメインフレームを試してみてください。ただし、最大限活用するには別のオーバークロックとオーバーボルトの値が必要です。これは回路と排熱口のあらゆる組み合わせに当てはまります。
 
 # Quest: Fluids for Copying Cultures
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKlw.name=§2§l§n培養物複製のための液体
@@ -4103,7 +4103,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOg.desc=1時間に1回は休憩を取�
 
 # Quest: UHV Superconductors (2,097,152 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.name=§4§nUHV超伝導(2,097,152EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.desc=この上には、UEV、UIV、UMVの超伝導体もあります。電力を送るには、UHV超伝導体を使うか、超安価な素材を使ってある程度のロスを受け入れるかです。AEトンネルで送ったり、現地で再び発電したりといった他の選択肢もあります。%n%nえ、UHV超伝導体？もう作ったんじゃないですか？%n%n忘れているなら、EBFを使うとエネルギーTierに応じて温度補正が得られます。なので、フラックスコイルとUVのエネルギーで、UHV基礎インゴットを精錬できます。そのとき10501Kになるからです。そして、いいえ、ヴォルカヌスは使えません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.desc=この上には、UEV、UIV、UMVの超伝導体もあります。電力を送るには、UHV超伝導体を使うか、超安価な素材を使ってある程度のロスを受け入れるかです。AEトンネルで送ったり、現地で再び発電したりといった他の選択肢もあります。%n%nえ、UHV超伝導体？もう作ったんじゃないですか？%n%n忘れているなら、EBFを使うとエネルギーTierに応じて温度補正が得られます。なので、フラックスコイルとUVのエネルギーで、UHV基礎インゴットを精錬できます。そのとき10501Kになるからです。そして、いいえ、ヴォルカナスは使えません。
 
 # Quest: UHV Field Generator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKQA.name=§4§nUHV 空間発生器
@@ -4115,7 +4115,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKRQ.desc=T8ロケットやmkIV炉を作�
 
 # Quest: Assembling Living Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTA.name=§4§l§n生きた回路を組み立てる
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTA.desc=バイオウェアの基板と回路を作るには、UV回路組立機を作るか、回路組立機用のUHVエネルギーハッチを入手する必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKTA.desc=バイオウエアの基板と回路を作るには、UV回路組立機を作るか、回路組立機用のUHVエネルギーハッチを入手する必要があります。
 
 # Quest: The Final Frontier?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKWA.name=§4§l§n最後のフロンティア？
@@ -4131,7 +4131,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYw.desc=次はバイオセルを作り�
 
 # Quest: Mutations Are...Good, Right?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZA.name=§4§l§n突然変異って...良いことだよね？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZA.desc=バイオ基板の作り方はウェットウェア基板とほぼ同じ工程ですが...ああ、なんて高いんだ。%n%nウルトラバイオ変異回路基板を作るには、ニュートロニウムでエッチングするだけです。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZA.desc=バイオ基板の作り方はウエットウエア基板とほぼ同じ工程ですが...ああ、なんて高いんだ。%n%nウルトラバイオ変異回路基板を作るには、ニュートロニウムでエッチングするだけです。
 
 # Quest: Self-Aware Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZQ.name=§4§l§n自我を持つ回路
@@ -4139,19 +4139,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZQ.desc=バイオ処理ユニットを�
 
 # Quest: Please... Don't Let These Circuits Take Over
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZg.name=§4§l§nお願い...この回路に支配させないで
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZg.desc=バイオウェアプロセッサーは最初に作れるバイオ回路です。ZPM Tierの回路です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZg.desc=バイオウエアプロセッサーは最初に作れるバイオ回路です。ZPM Tierの回路です。
 
 # Quest: Bio Circuit 2: Biological Boogaloo
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZw.name=§4§l§nバイオ回路2: バイオロジカル・ブーガルー
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZw.desc=バイオウェアアセンブリは2番目のバイオ回路です。UV Tierの回路です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKZw.desc=バイオウエアアセンブリーは2番目のバイオ回路です。UV Tierの回路です。
 
 # Quest: Supercomputers... With Cells?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaA.name=§4§l§nスーパーコンピューター...細胞で？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaA.desc=バイオウェアスーパーコンピューターは3番目のバイオ回路です。UHV Tierの回路です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaA.desc=バイオウエアスーパーコンピューターは3番目のバイオ回路です。UHV Tierの回路です。
 
 # Quest: Master of Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaQ.name=§4§l§n回路の達人
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaQ.desc=バイオウェアメインフレームはゲーム内で最初のUEV Tierの回路です。%n%nこれは本当に偉業です。よくやりました！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKaQ.desc=バイオウエアメインフレームはゲーム内で最初のUEV Tierの回路です。%n%nこれは本当に偉業です。よくやりました！
 
 # Quest: Compressing the Core of a Star
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKcg.name=§4§l§n星の核を圧縮する
@@ -4167,7 +4167,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdA.desc=インフィニティを手に�
 
 # Quest: Soldering's Not Working Anymore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdw.name=§4§l§nはんだ付けがもう効かない
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdw.desc=これだけの進歩を遂げた後でも、どうやらうまくいかないこともあるようです。組立ラインが作った機械はすべて動作しますが、これまでで最も高度なものは...少し粗削りなようです。詳しく調べたところ、インダロイでは力不足だと判明しました。インフィニティの終わりなき振動がはんだ付けされた接合部を不安定にしているようで、あなたの生きた回路はこの粗雑なはんだ合金に抵抗を示してきたのです。どういう仕組みかはともかく...%n%n新しい素材は、インダロイで部品をはんだ付けする能力を完全に壊してしまう可能性が高いです。そのため、この技術に新たな発展が必要な時が来ました。そして、生きた回路による以前の拒絶反応が素晴らしいアイデアを与えてくれました。新しい素材はどれも、組み立てを台無しにする新しい性質を持っているかもしれません。でも、はんだそのものがこれらの問題について学び、それに適応する方法を学び、変異していけるとしたら？%n%nその通り: §a変異型生体はんだ（Mutated Living Solder）§rです。%n%nこの種の化学は、最も高度なケーシングであるボトミウムを備えた本格的な化学プラントでしか実現できません。さらに、使用する触媒はあまりに激しく消耗するため、変異するナクアドリアに加えてインフィニティまで使わざるを得なくなりました。化学プラントに[note]タングステン鋼パイプケーシング[/note]と[warn]覚醒ドラコニウムコイル[/warn]を入れない限り、インフィニティはクラフトで失われます。これらを入れると触媒の耐久値が減らなくなります。それより良いコイルでも同じ効果があります。%n%n新しいはんだそのものは別の話です。ウェットウェア技術ではこれには原始的すぎ、バイオセルは、はんだ付けのキャリアとなるどの液体とも結合することを拒みました。熱い錫とビスマスの混合物を試したところ、ついにうまくいきましたが、はんだ付けは実際には機能しませんでした。バイオセルが新しい仕事の果たし方をまだ学んでいないようでした。これはインフィニティ触媒のような、よりシンプルな試験体となる見本の素材を加えることで解決できそうでしたが...細胞を粉と結合させるのは不可能に思えました。もっとエネルギーが必要です...大量のEUだけではなく、何か凝縮された、熱く、エネルギーでパチパチと弾けるものが！%n%nそう、熱い液体の代わりにプラズマを加えることにした瞬間、生きているものはすべて即座に死にました。驚くことではありません。しかし、バイオセルは熱い液体の中では生き延びていたので、ここで必要なのは温度管理と、細胞とプラズマの間の何らかの隔離だけです...そう、グラビスターがこれに使えます。それでもプラズマを冷やす必要があります。強化された細胞が液体の形でプラズマと混ざれるようにするためで、EUだけでは高すぎます。ジェリッド・クライオチウムが驚くほど効率的だと判明しました。おそらくその起源が、生物であるブリズの構成要素だからでしょう。%n%nできました！変異型生体はんだが完成しました。高度な知性を持つバイオセルはプラズマの凝縮された熱でエネルギーを得ながら、グラビスターの影響でプラズマとの距離を保ち、インフィニティ触媒の粉を分析して素材の不安定性について学びます。これは非常に遅い工程ですが、同時にプラズマはクライオチウムとEUを使ってゆっくりと冷やされ、学習工程が完了するとバイオセルは錫とビスマスの中に落ちます。今度は以前うまくいった液体の形です。最後に、新たな知識を身に付けた細胞は、ナクアドリアベースでインフィニティ強化された触媒の中を流れ、はんだ付けする素材を研究した後、リアルタイムで変異できるようになります。%n%nこれで、素材を問わず今後のあらゆるはんだ付けに対応できるはずです。少なくとも、そう願いましょう...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKdw.desc=これだけの進歩を遂げた後でも、どうやらうまくいかないこともあるようです。組立ラインが作った機械はすべて動作しますが、これまでで最も高度なものは...少し粗削りなようです。詳しく調べたところ、インダロイでは力不足だと判明しました。インフィニティの終わりなき振動がはんだ付けされた接合部を不安定にしているようで、あなたの生きた回路はこの粗雑なはんだ合金に抵抗を示してきたのです。どういう仕組みかはともかく...%n%n新しい素材は、インダロイで部品をはんだ付けする能力を完全に壊してしまう可能性が高いです。そのため、この技術に新たな発展が必要な時が来ました。そして、生きた回路による以前の拒絶反応が素晴らしいアイデアを与えてくれました。新しい素材はどれも、組み立てを台無しにする新しい性質を持っているかもしれません。でも、はんだそのものがこれらの問題について学び、それに適応する方法を学び、変異していけるとしたら？%n%nその通り: §a変異型生体はんだ（Mutated Living Solder）§rです。%n%nこの種の化学は、最も高度なケーシングであるボットミウムを備えた本格的な化学プラントでしか実現できません。さらに、使用する触媒はあまりに激しく消耗するため、変異するナクアドリアに加えてインフィニティまで使わざるを得なくなりました。化学プラントに[note]タングステン鋼パイプケーシング[/note]と[warn]覚醒ドラコニウムコイル[/warn]を入れない限り、インフィニティはクラフトで失われます。これらを入れると触媒の耐久値が減らなくなります。それより良いコイルでも同じ効果があります。%n%n新しいはんだそのものは別の話です。ウエットウエア技術ではこれには原始的すぎ、バイオセルは、はんだ付けのキャリアとなるどの液体とも結合することを拒みました。熱い錫とビスマスの混合物を試したところ、ついにうまくいきましたが、はんだ付けは実際には機能しませんでした。バイオセルが新しい仕事の果たし方をまだ学んでいないようでした。これはインフィニティ触媒のような、よりシンプルな試験体となる見本の素材を加えることで解決できそうでしたが...細胞を粉と結合させるのは不可能に思えました。もっとエネルギーが必要です...大量のEUだけではなく、何か凝縮された、熱く、エネルギーでパチパチと弾けるものが！%n%nそう、熱い液体の代わりにプラズマを加えることにした瞬間、生きているものはすべて即座に死にました。驚くことではありません。しかし、バイオセルは熱い液体の中では生き延びていたので、ここで必要なのは温度管理と、細胞とプラズマの間の何らかの隔離だけです...そう、グラビスターがこれに使えます。それでもプラズマを冷やす必要があります。強化された細胞が液体の形でプラズマと混ざれるようにするためで、EUだけでは高すぎます。凍て付くクリオジウムが驚くほど効率的だと判明しました。おそらくその起源が、生物であるブリーズの構成要素だからでしょう。%n%nできました！変異型生体はんだが完成しました。高度な知性を持つバイオセルはプラズマの凝縮された熱でエネルギーを得ながら、グラビスターの影響でプラズマとの距離を保ち、インフィニティ触媒の粉を分析して素材の不安定性について学びます。これは非常に遅い工程ですが、同時にプラズマはクリオジウムとEUを使ってゆっくりと冷やされ、学習工程が完了するとバイオセルは錫とビスマスの中に落ちます。今度は以前うまくいった液体の形です。最後に、新たな知識を身に付けた細胞は、ナクアドリアベースでインフィニティ強化された触媒の中を流れ、はんだ付けする素材を研究した後、リアルタイムで変異できるようになります。%n%nこれで、素材を問わず今後のあらゆるはんだ付けに対応できるはずです。少なくとも、そう願いましょう...
 
 # Quest: Industrial Scale Seaweed Production
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeQ.name=§4§l§n工業規模の海藻生産
@@ -4175,7 +4175,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKeQ.desc=バイオ回路を作るのに�
 
 # Quest: Beyond the Limit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiA.name=§4§l§n限界を超えて
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiA.desc=UEV部品やバイオ回路用の生体はんだを作るには、頑丈なボトミウムケーシングを使った化学プラントが必要です。これらは簡単には作れません！%n%n残りはもう自分で分かるはずですが、アドバンスド・ニチノールには戸惑うかもしれません。これはニチノール60のブロックと量子異常（Quantum Anomaly）をレーザー彫刻機で加工して作ります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKiA.desc=UEV部品やバイオ回路用の生体はんだを作るには、頑丈なボットミウムケーシングを使った化学プラントが必要です。これらは簡単には作れません！%n%n残りはもう自分で分かるはずですが、アドバンスド・ニチノールには戸惑うかもしれません。これはニチノール60のブロックと量子異常（Quantum Anomaly）をレーザー彫刻機で加工して作ります。
 
 # Quest: Xenoxene Xenoxsis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKnQ.name=§4§nキセノキセンキセノキシス
@@ -4191,11 +4191,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMsQ.desc=まったく新しいプラス�
 
 # Quest: Cheaper LuV Circuits
 betterquesting.quest.Yxrhi0z7SUuvUT3BrsENww.name=§4§nより安いLuV回路
-betterquesting.quest.Yxrhi0z7SUuvUT3BrsENww.desc=クリスタル生体チップはより効率的で、ウェットウェアプロセッサーを安くしてくれます！
+betterquesting.quest.Yxrhi0z7SUuvUT3BrsENww.desc=クリスタル生体チップはより効率的で、ウエットウエアプロセッサーを安くしてくれます！
 
 # Quest: A Blast to the Past
 betterquesting.quest._vOu6ZYdRiOqLN_5-uBU_A.name=§4§l§n過去への一撃
-betterquesting.quest._vOu6ZYdRiOqLN_5-uBU_A.desc=バイオウェアメインフレームを手に入れたので、スターゲイトのトロフィーの最初の1つが解放されました！%nそう、トロフィーは複数あり、スターゲイトのレシピの主要なバージョンごとに1つずつあります。%nこれらのトロフィーはまさにトロフィーでしかなく、今日のスターゲイトの基準とコストを比べたいなら、クラフトに挑戦してみてもいいでしょう。%nこれらのクエストを完了するには、スターゲイト2基分の素材を提出する必要があります。%n%n§3さて、GT:NHの過去におけるこの時点について、ちょっとした歴史の授業をしましょう。%n%n時は2020年。当時、バイオメインフレームはほぼGTNHの進行の終点で、UHVより上のものはほとんど存在せず、クラフトもできませんでした。スターゲイトもUHVのTierだったので、Modpackのこの時点でスターゲイトに向けて規模を拡大し始めることになりました。厳密にはUEVの部品はクラフト可能でしたが、その用途はPA用のシングルブロック（UEVの機械は最大16台までしか入らない）と、ディープダークポータルだけでした。UEV～UMVのエネルギーハッチはクラフト可能でしたが、そのレシピは筐体＋ワイヤーの単純な作業台レシピでした%n...UHV以上のコンテンツはそれくらいでした。%n最近追加されたボイドマイナーにより、それまで不可能と思われていたことが実際に達成可能に見え始めました。スターゲイト一式です。具体的には、以前の人たちのように見つけるのではなく、§oクラフトする§3ことです。%n%n特に§aGigaplex§3として知られる1つのグループが全力を尽くし、十分な決意があればスターゲイトのクラフトが可能であることを証明するために、実際にそれをやり遂げました。%n%nこうして、§a2021年2月16日§3、最初にクラフトされたスターゲイト一式が誕生したのです。%n%n追伸: 挑戦にできるだけ忠実でありたいなら、当時存在しなかった現代の機能を一切使わずにこのクエストを完了してみてください。%n当時存在しなかった主なもの（順不同、すべてではありません）:%n-PCB工場、宇宙エレベーター、コンポーネント組立ライン、AAL、PrAss、EEC、EIG、コンパクト核融合炉、MCR、MABS%n-ミツバチ関連のGT機械すべて%n-UEV以上のマルチブロックすべて%n-XLタービン、ナクアダ燃料、LEG%n-1tick未満のOC、バッチモード、マルチブロック内蔵のボイド保護%n-レベルメンテナー、AEの液体クラフト、ストッキングバス／ハッチ、クラフティング入力バス、ME出力バス／ハッチ、非再帰的なAE部品レシピ%n-レシピをShift+クリックでAEパターンに入れる機能（苦痛）%n-ゴースト回路、ビジュアル探鉱、ドライバーでの回路の再プログラム、組立ラインのレシピをクラフト前にNEIで見られる機能など、序盤～中盤のQoL%n%n追追伸: このクエストには意図的にケイオティック・キャパシターが含まれていません。ケイオティック・コアのレシピには現在スペースタイムが必要ですが、ケイオティック・キャパシターのレシピは当時からまったく変わっていないからです。全体として、これらのバンクのコストは当時も今も完全に無視できる程度で、SGの魔術的な関門として機能しているだけです。
+betterquesting.quest._vOu6ZYdRiOqLN_5-uBU_A.desc=バイオウエアメインフレームを手に入れたので、スターゲイトのトロフィーの最初の1つが解放されました！%nそう、トロフィーは複数あり、スターゲイトのレシピの主要なバージョンごとに1つずつあります。%nこれらのトロフィーはまさにトロフィーでしかなく、今日のスターゲイトの基準とコストを比べたいなら、クラフトに挑戦してみてもいいでしょう。%nこれらのクエストを完了するには、スターゲイト2基分の素材を提出する必要があります。%n%n§3さて、GT:NHの過去におけるこの時点について、ちょっとした歴史の授業をしましょう。%n%n時は2020年。当時、バイオメインフレームはほぼGTNHの進行の終点で、UHVより上のものはほとんど存在せず、クラフトもできませんでした。スターゲイトもUHVのTierだったので、Modpackのこの時点でスターゲイトに向けて規模を拡大し始めることになりました。厳密にはUEVの部品はクラフト可能でしたが、その用途はPA用のシングルブロック（UEVの機械は最大16台までしか入らない）と、ディープダークポータルだけでした。UEV～UMVのエネルギーハッチはクラフト可能でしたが、そのレシピは筐体＋ワイヤーの単純な作業台レシピでした%n...UHV以上のコンテンツはそれくらいでした。%n最近追加されたボイドマイナーにより、それまで不可能と思われていたことが実際に達成可能に見え始めました。スターゲイト一式です。具体的には、以前の人たちのように見つけるのではなく、§oクラフトする§3ことです。%n%n特に§aGigaplex§3として知られる1つのグループが全力を尽くし、十分な決意があればスターゲイトのクラフトが可能であることを証明するために、実際にそれをやり遂げました。%n%nこうして、§a2021年2月16日§3、最初にクラフトされたスターゲイト一式が誕生したのです。%n%n追伸: 挑戦にできるだけ忠実でありたいなら、当時存在しなかった現代の機能を一切使わずにこのクエストを完了してみてください。%n当時存在しなかった主なもの（順不同、すべてではありません）:%n-PCB工場、宇宙エレベーター、コンポーネント組立ライン、AAL、PrAss、EEC、EIG、コンパクト核融合炉、MCR、MABS%n-ミツバチ関連のGT機械すべて%n-UEV以上のマルチブロックすべて%n-XLタービン、ナクアダ燃料、LEG%n-1tick未満のOC、バッチモード、マルチブロック内蔵のボイド保護%n-レベルメンテナー、AEの液体クラフト、ストッキングバス／ハッチ、クラフティング入力バス、ME出力バス／ハッチ、非再帰的なAE部品レシピ%n-レシピをShift+クリックでAEパターンに入れる機能（苦痛）%n-ゴースト回路、ビジュアル探鉱、ドライバーでの回路の再プログラム、組立ラインのレシピをクラフト前にNEIで見られる機能など、序盤～中盤のQoL%n%n追追伸: このクエストには意図的にケイオティック・キャパシターが含まれていません。ケイオティック・コアのレシピには現在スペースタイムが必要ですが、ケイオティック・キャパシターのレシピは当時からまったく変わっていないからです。全体として、これらのバンクのコストは当時も今も完全に無視できる程度で、SGの魔術的な関門として機能しているだけです。
 
 
 ## Quest Line: Tier 10 - UEV
@@ -4212,11 +4212,11 @@ betterquesting.quest.3yz1WCEzQ_KQxW8p7_29-Q.desc=すでにインフィニティ�
 
 # Quest: My Eyes Hurt! #2
 betterquesting.quest.4MzUrkH5QsWnE_4APuHhNg.name=§5§l§n目が痛い！ #2
-betterquesting.quest.4MzUrkH5QsWnE_4APuHhNg.desc=光学アセンブリは2番目の光学回路です。UHV Tierの回路です。
+betterquesting.quest.4MzUrkH5QsWnE_4APuHhNg.desc=光学アセンブリーは2番目の光学回路です。UHV Tierの回路です。
 
 # Quest: NAC™: Advanced Routing Package
 betterquesting.quest.8PiGBrdnSHOVIA7tHinlOA.name=§5§l§nNAC§r§5§n™§r§5§n§l: アドバンスド・ルーティング・パッケージ
-betterquesting.quest.8PiGBrdnSHOVIA7tHinlOA.desc=基本的な自動化だけでは足りないこともあります。お客様の声にお応えして、部品のより複雑な自動化を可能にする§5§nアドバンスド・ルーティング・パッケージ§rのご提供を開始しました！%n%nナノパーツ・スプリッターを使えば、異なる色のVCIハッチとVCOハッチの間で部品の分割、統合、フィルタリングができます。設定GUIでは、次のようなルールを定義できます:%n- 任意の色を1つの色に統合する%n- 1つの色からの入力を複数の出力色に均等に分割する%n- 特定の部品をある色から別の色へフィルタリングする%nその他多数！%n%nお客様からのフィードバックをもとに、ナノパーツ・スプリッターのルールの機能を拡張し、次のような使いやすさの機能も追加しました:%n- アイテムフィルターを中クリックして、カスタムの名前変更に設定する%n- 入力色が選択されていない場合のワイルドカード入力色%n- 複数の出力色が選択されている場合の出力色への均等分配%n- 部品としてラップされた形ではなく、通常の形でのアイテムのフィルタリング%n%nさらに、プレミアムパッケージをご購入いただくと、ナノチップ・レッドストーン入力ハッチが使えるようになり、ルーティングをレッドストーンで細かく制御できます。各レッドストーンハッチには「チャンネル」設定があり、ルールの中でその特定のハッチのレッドストーン信号を使うよう設定できます。このハッチは、基板モジュール（別売り）など他の一部のモジュールでも使えます。
+betterquesting.quest.8PiGBrdnSHOVIA7tHinlOA.desc=基本的な自動化だけでは足りないこともあります。お客様の声にお応えして、部品のより複雑な自動化を可能にする§5§nアドバンスド・ルーティング・パッケージ§rのご提供を開始しました！%n%nナノパーツスプリッターを使えば、異なる色のVCIハッチとVCOハッチの間で部品の分割、統合、フィルタリングができます。設定GUIでは、次のようなルールを定義できます:%n- 任意の色を1つの色に統合する%n- 1つの色からの入力を複数の出力色に均等に分割する%n- 特定の部品をある色から別の色へフィルタリングする%nその他多数！%n%nお客様からのフィードバックをもとに、ナノパーツスプリッターのルールの機能を拡張し、次のような使いやすさの機能も追加しました:%n- アイテムフィルターを中クリックして、カスタムの名前変更に設定する%n- 入力色が選択されていない場合のワイルドカード入力色%n- 複数の出力色が選択されている場合の出力色への均等分配%n- 部品としてラップされた形ではなく、通常の形でのアイテムのフィルタリング%n%nさらに、プレミアムパッケージをご購入いただくと、ナノチップ・レッドストーン入力ハッチが使えるようになり、ルーティングをレッドストーンで細かく制御できます。各レッドストーンハッチには「チャンネル」設定があり、ルールの中でその特定のハッチのレッドストーン信号を使うよう設定できます。このハッチは、基板モジュール（別売り）など他の一部のモジュールでも使えます。
 
 # Quest: NAC™: Fundamentals Package
 betterquesting.quest.94ivNBMMTAC7qATq_uroGw.name=§5§l§nNAC§r§5§n™§r§5§n§l: ファンダメンタルズ・パッケージ
@@ -4319,8 +4319,8 @@ betterquesting.quest.L88EN1-iS1CQbixJBH_arQ.name=§5§l§n光で計算する
 betterquesting.quest.L88EN1-iS1CQbixJBH_arQ.desc=未加工のコンピューター部品を浄水で慎重に処理すると、光学強化チップを作れます。これは光波を使って、以前は想像もできなかった速度で計算を行います。ただし、作るのはかなり手間のかかる工程です。
 
 # Quest: NAC™: Wetware and Bioware Package
-betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.name=§5§l§nNAC§r§5§n™§r§5§n§l: ウェットウェア＆バイオウェア・パッケージ
-betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.desc=新しく購入したNAC™に§5§nウェットウェア＆バイオウェア・パッケージ§rを選んだのですね。賢明な選択です。これらは作ることになる最も重要な回路の一部です。設置方法は添付の取扱説明書をご覧ください。%n%n§o今のうちにどうぞ！回路ライン2つが1つの価格で！§r%n%n§n§l加速生体コーディネーター 取扱説明書:§r%n%nNAC™は直近100,000個のクラフトされた回路を記録し、特定の種類の回路が一定の割合に達すると、その回路の種類に合わせて調整できます。メインフレームは回路1個分としてカウントされ、その下のTierは1つ上のTierの半分としてカウントされます。ウェットウェア回路が60%%（60,000個）クラフトされると、NAC™はウェットウェア回路に「完全に調整」されます。バイオウェア回路も同様です。%n%nどの調整を達成したかに応じて、生体コーディネーターは2つのボーナスのいずれかを与えます:%n- §nウェットウェア§rに完全に調整されている場合、触媒培養液の使用量が50%%に減少%n- §nバイオウェア§rに完全に調整されている場合、触媒培養液の使用量がゼロに減少
+betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.name=§5§l§nNAC§r§5§n™§r§5§n§l: ウエットウエア＆バイオウエア・パッケージ
+betterquesting.quest.NAUxWAKzTHifGrUSGPcb5w.desc=新しく購入したNAC™に§5§nウエットウエア＆バイオウエア・パッケージ§rを選んだのですね。賢明な選択です。これらは作ることになる最も重要な回路の一部です。設置方法は添付の取扱説明書をご覧ください。%n%n§o今のうちにどうぞ！回路ライン2つが1つの価格で！§r%n%n§n§l加速生体コーディネーター 取扱説明書:§r%n%nNAC™は直近100,000個のクラフトされた回路を記録し、特定の種類の回路が一定の割合に達すると、その回路の種類に合わせて調整できます。メインフレームは回路1個分としてカウントされ、その下のTierは1つ上のTierの半分としてカウントされます。ウエットウエア回路が60%%（60,000個）クラフトされると、NAC™はウエットウエア回路に「完全に調整」されます。バイオウエア回路も同様です。%n%nどの調整を達成したかに応じて、生体コーディネーターは2つのボーナスのいずれかを与えます:%n- §nウエットウエア§rに完全に調整されている場合、触媒培養液の使用量が50%%に減少%n- §nバイオウエア§rに完全に調整されている場合、触媒培養液の使用量がゼロに減少
 
 # Quest: My Eyes Hurt! #1
 betterquesting.quest.U4zxsdwqTUKsbTATYEJirg.name=§5§l§n目が痛い！ #1
@@ -4336,7 +4336,7 @@ betterquesting.quest.WIx0jq8hS8ifWxZWTmC5yA.desc=光学スーパーコンピュ�
 
 # Quest: The Final Frontier!
 betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.name=§5§l§n最後のフロンティア！
-betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=§1§lマザーシップ§r（作り方は「宇宙開発競争」タブを参照）を使えば、本当に最後の星系であるアメン・ラー星系を訪れられます。訪れられる惑星と衛星が6つあり、それぞれに少なくとも1つ固有の鉱脈があります。%n%n§l§nアヌビス§r%nインフィニティ触媒の鉱脈（ニュートロニウム、アダマンチウム、インフィニティ触媒、ベッドロッキウム）%n%n§l§nホルス§r%nコズミックニュートロニウムの鉱脈（ニュートロニウム、コズミックニュートロニウム、ブラックプルトニウム、ベッドロッキウム）%n%n§l§nマヘス§r%nナクアドリアの鉱脈（ナクアダ、濃縮ナクアダ、ナクアドリア、トリニウム）%n%n§l§nメヘン・ベルト§r%n覚醒ドラコニウムの鉱脈（ドラコニウム、ドラコニウム、覚醒ドラコニウム、ネザースター）%n%n§l§nネペル§r%nダイリチウム（ダイリチウム、ダイリチウム、謎めいた結晶、ヴィンテウム）%n%n§l§nセト§r%n未加工テンガム（未加工テンガム、未加工テンガム、エレクトロタイン、サマリウム）%n%n最も欲しくなるのは未加工テンガムの鉱脈でしょう。未加工テンガムは調律テンガムに加工でき、これはUEV以上での磁性サマリウムの代替品です。ホルスとネペルにはケルタスクォーツの鉱脈（ケルタスクォーツ、ケルタスクォーツ、チャージド・ケルタスクォーツ、石英砂）も生成されます。§mまあ、今さらそれが必要な理由は想像できませんが§r。
+betterquesting.quest.X1tb5rwVSVi5SR5rY7vQIw.desc=§1§lマザーシップ§r（作り方は「宇宙開発競争」タブを参照）を使えば、本当に最後の星系であるアメン・ラー星系を訪れられます。訪れられる惑星と衛星が6つあり、それぞれに少なくとも1つ固有の鉱脈があります。%n%n§l§nアヌビス§r%nインフィニティ触媒の鉱脈（ニュートロニウム、アダマンチウム、インフィニティ触媒、ベッドロッキウム）%n%n§l§nホルス§r%nコズミックニュートロニウムの鉱脈（ニュートロニウム、コズミックニュートロニウム、ブラックプルトニウム、ベッドロッキウム）%n%n§l§nマヘス§r%nナクアドリアの鉱脈（ナクアダ、濃縮ナクアダ、ナクアドリア、トリニウム）%n%n§l§nメヘン・ベルト§r%n覚醒ドラコニウムの鉱脈（ドラコニウム、ドラコニウム、覚醒ドラコニウム、ネザースター）%n%n§l§nネペル§r%nダイリチウム（ダイリチウム、ダイリチウム、謎めいた結晶、ヴィンテウム）%n%n§l§nセト§r%n未加工テンガム（未加工テンガム、未加工テンガム、エレクトロタイン、サマリウム）%n%n最も欲しくなるのは未加工テンガムの鉱脈でしょう。未加工テンガムは調律テンガムに加工でき、これはUEV以上での磁性サマリウムの代替品です。ホルスとネペルにはケルタスクォーツの鉱脈（ケルタスクォーツ、ケルタスクォーツ、チャージドケルタスクォーツ、石英砂）も生成されます。§mまあ、今さらそれが必要な理由は想像できませんが§r。
 
 # Quest: Dimensional Breach Imminent
 betterquesting.quest._TtL1y6-SfCCNKRrWSvrNQ.name=§5§l§n次元の裂け目が迫る
@@ -4392,7 +4392,7 @@ betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=マヘスを周回する衛星�
 
 # Quest: NAC™: Optical Package
 betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§nNAC§r§5§n™§r§5§n§l: オプティカル・パッケージ
-betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=CALや組立ラインでいつものように光学回路を作ると、他のどの回路系統よりもはるかに高価なことに気づいたかもしれません。NAC™にはまさにそのための解決策があります！%n%n新しい§5§nオプティカル・パッケージ§rのご提供を開始しました。光学回路をずっと効率的に生産できます！設置方法は添付の取扱説明書をご覧ください。%n%n§o外部レビューが実施され、当社は光学回路の他の生産方法への変更について§n責任を負わない§r§oことが判明しました。光学回路におけるNAC™の利点は単なる偶然です。§r§r%n%n§l§n光学最適化オーガナイザー 取扱説明書§r%n%n光学最適化オーガナイザーの動作には2種類の異なるグレードの浄水が必要です。しかし、これは単なる追加の運用コストではありません！グレード3以上の水はそれぞれ、モジュールの稼働性能にボーナスを与えます:%n- グレード3（1000L/s）: 水のコスト0.8倍（両方に適用）%n- グレード4（800L/s）: 水のコスト0.6倍（両方に適用）%n- グレード5（800L/s）: レシピ時間補正0.9倍%n- グレード6（600L/s）: レシピ時間補正0.7倍%n- グレード7（600L/s）: レシピのEUコスト0.9倍%n- グレード8（400L/s）: レシピのEUコスト0.7倍%n%n水はモジュールの稼働中にのみ消費されます。似た種類の水のボーナス（グレード5＋グレード6など）は同時に適用できます。%n%nNAC™は直近100,000個のクラフトされた回路を記録し、特定の種類の回路が一定の割合に達すると、その回路の種類に合わせて調整できます。メインフレームは回路1個分としてカウントされ、その下のTierは1つ上のTierの半分としてカウントされます。光学回路が60%%（60,000個）クラフトされると、NAC™は光学回路に「完全に調整」されます。%n%nこれを満たすと、選んだ各種類の水のボーナスが2回適用されます。%n%nアセンブリマトリックスで作られた光学回路は§550%%§rの確率で未整理の状態で出力され、光学オーガナイザーに再びルーティングする必要があります。
+betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.desc=CALや組立ラインでいつものように光学回路を作ると、他のどの回路系統よりもはるかに高価なことに気づいたかもしれません。NAC™にはまさにそのための解決策があります！%n%n新しい§5§nオプティカル・パッケージ§rのご提供を開始しました。光学回路をずっと効率的に生産できます！設置方法は添付の取扱説明書をご覧ください。%n%n§o外部レビューが実施され、当社は光学回路の他の生産方法への変更について§n責任を負わない§r§oことが判明しました。光学回路におけるNAC™の利点は単なる偶然です。§r§r%n%n§l§n光学最適化オーガナイザー 取扱説明書§r%n%n光学最適化オーガナイザーの動作には2種類の異なるグレードの浄水が必要です。しかし、これは単なる追加の運用コストではありません！グレード3以上の水はそれぞれ、モジュールの稼働性能にボーナスを与えます:%n- グレード3（1000L/s）: 水のコスト0.8倍（両方に適用）%n- グレード4（800L/s）: 水のコスト0.6倍（両方に適用）%n- グレード5（800L/s）: レシピ時間補正0.9倍%n- グレード6（600L/s）: レシピ時間補正0.7倍%n- グレード7（600L/s）: レシピのEUコスト0.9倍%n- グレード8（400L/s）: レシピのEUコスト0.7倍%n%n水はモジュールの稼働中にのみ消費されます。似た種類の水のボーナス（グレード5＋グレード6など）は同時に適用できます。%n%nNAC™は直近100,000個のクラフトされた回路を記録し、特定の種類の回路が一定の割合に達すると、その回路の種類に合わせて調整できます。メインフレームは回路1個分としてカウントされ、その下のTierは1つ上のTierの半分としてカウントされます。光学回路が60%%（60,000個）クラフトされると、NAC™は光学回路に「完全に調整」されます。%n%nこれを満たすと、選んだ各種類の水のボーナスが2回適用されます。%n%nアセンブリマトリクスで作られた光学回路は§550%%§rの確率で未整理の状態で出力され、光学オーガナイザーに再びルーティングする必要があります。
 
 # Quest: Wireless Data for Your Assembly Lines!
 betterquesting.quest.pLB6Sb0FSZ65cjWJ_Q4IIg.name=§5§l§n組立ラインにワイヤレスデータを！
@@ -4400,7 +4400,7 @@ betterquesting.quest.pLB6Sb0FSZ65cjWJ_Q4IIg.desc=ワイヤレス・データバ�
 
 # Quest: NAC™: Assembling Package
 betterquesting.quest.qirJLnNZT6Wmb7oQJ1IOLg.name=§5§l§nNAC§r§5§n™§r§5§n§l: アセンブリング・パッケージ
-betterquesting.quest.qirJLnNZT6Wmb7oQJ1IOLg.desc=「さて、これを買ったけど、次はどうするの？」と思っているかもしれません。まさにそのための解決策があります！%n%n§5§nアセンブリング・パッケージ§rはNAC™プラットフォームにとって最も重要なアップグレードで、処理した部品を使って回路を作れるようになります。これはただの組立機ではありません。あなたがこれまでに所有する中で最も重要な機械です。%n%nナノチップ・アセンブリマトリックスに、必要な部品が入った真空コンベア入力（別売り）を供給すれば、これまで欲しかったすべての回路があなたのものに！%n%n§o電力コストが高くなる場合があります。NAC™は既存の電力網について一切保証しません。
+betterquesting.quest.qirJLnNZT6Wmb7oQJ1IOLg.desc=「さて、これを買ったけど、次はどうするの？」と思っているかもしれません。まさにそのための解決策があります！%n%n§5§nアセンブリング・パッケージ§rはNAC™プラットフォームにとって最も重要なアップグレードで、処理した部品を使って回路を作れるようになります。これはただの組立機ではありません。あなたがこれまでに所有する中で最も重要な機械です。%n%nナノチップ・アセンブリマトリクスに、必要な部品が入った真空コンベア入力（別売り）を供給すれば、これまで欲しかったすべての回路があなたのものに！%n%n§o電力コストが高くなる場合があります。NAC™は既存の電力網について一切保証しません。
 
 # Quest: UEV Superconductors
 betterquesting.quest.s6BLu9oMS86AXyR1FQ1imA.name=§5§l§nUEV超伝導体
@@ -4569,7 +4569,7 @@ betterquesting.quest.jSgzKTJOTiSm6ArYis30dg.desc=時空を超え、現実を超�
 
 # Quest: UIV Superconductors
 betterquesting.quest.kvqtI5rrRrOhi5jhPR-s4A.name=§9§l§nUIV超伝導体
-betterquesting.quest.kvqtI5rrRrOhi5jhPR-s4A.desc=ルグノールが来るとは思っていなかったでしょう？%n%nいつも通り、エキゾチックな粉を混ぜて、溶鉱炉にかけ、ワイヤーに成形して、超伝導させましょう。
+betterquesting.quest.kvqtI5rrRrOhi5jhPR-s4A.desc=ルグナーが来るとは思っていなかったでしょう？%n%nいつも通り、エキゾチックな粉を混ぜて、溶鉱炉にかけ、ワイヤーに成形して、超伝導させましょう。
 
 # Quest: Heliothermal Plasma Fabricator
 betterquesting.quest.mr9r3y_kQbWxO2Gm_RvEIg.name=§9§l§nヘリオサーマル・プラズマファブリケーター
@@ -4618,7 +4618,7 @@ betterquesting.quest.-fvTafFJRo67bYWh46USSw.desc=§3アドバンスド§r時空�
 
 # Quest: Finally, Universium!
 betterquesting.quest.21tDEYptRuOgSJym30Watg.name=§c§l§nついに、ユニバーシウム！
-betterquesting.quest.21tDEYptRuOgSJym30Watg.desc=ついに解き明かしました。死んだ星を十分長く放置すると、人工の太陽系が内破してビッグバンにつながるなんて、誰が知っていたでしょう？%n%n再び膨張し始める直前のその莫大な質量を利用できれば、文字通り宇宙全体を手のひらに収められるでしょう。%n%nこれはEOHから得られる3つ目にして最後の素材です。%n%n[note]主にUXVのクラフトに使われますが、最初のいくつかはエタニティのループに回しましょう。そのクエストは「エンドゲームの目標」タブにあります。%n%nおめでとうございます！これで磁気流体力学的拘束星物質（MHDCSM）を作れるようになりました。[/note]
+betterquesting.quest.21tDEYptRuOgSJym30Watg.desc=ついに解き明かしました。死んだ星を十分長く放置すると、人工の太陽系が内破してビッグバンにつながるなんて、誰が知っていたでしょう？%n%n再び膨張し始める直前のその莫大な質量を利用できれば、文字通り宇宙全体を手のひらに収められるでしょう。%n%nこれはEOHから得られる3つ目にして最後の素材です。%n%n[note]主にUXVのクラフトに使われますが、最初のいくつかはエタニティーのループに回しましょう。そのクエストは「エンドゲームの目標」タブにあります。%n%nおめでとうございます！これで磁気流体力学的拘束星物質（MHDCSM）を作れるようになりました。[/note]
 
 # Quest: Wireless Multi-Amp Hatches
 betterquesting.quest.2TXAUm6oQ0OhtMK79tC5cw.name=§c§l§nワイヤレス・マルチアンペアハッチ
@@ -4626,7 +4626,7 @@ betterquesting.quest.2TXAUm6oQ0OhtMK79tC5cw.desc=シラボンを手に入れた�
 
 # Quest: Magnetohydrodynamically Constrained Star Matter
 betterquesting.quest.52Yelo6KSLGumzXo-_F5DQ.name=§c§l§n磁気流体力学的拘束星物質
-betterquesting.quest.52Yelo6KSLGumzXo-_F5DQ.desc=略してMHDCSM。%n%nこれはUXV部品の主要な素材です。すべてのエンドゲーム素材がそうであるように、作るのが難しく、非常に高価です。%n%n直接固めるのではなく、エタニティの部品にコーティングする必要があります。%n%n楽しんでください！
+betterquesting.quest.52Yelo6KSLGumzXo-_F5DQ.desc=略してMHDCSM。%n%nこれはUXV部品の主要な素材です。すべてのエンドゲーム素材がそうであるように、作るのが難しく、非常に高価です。%n%n直接固めるのではなく、エタニティーの部品にコーティングする必要があります。%n%n楽しんでください！
 
 # Quest: Guzzling Massive Amounts of Gas
 betterquesting.quest.5vAyoCzxQkSRpjzlDNwtrw.name=§c§l§n大量のガスをがぶ飲み
@@ -4698,7 +4698,7 @@ betterquesting.quest.VYn4yi1TSiqJRhtK8YOjjQ.desc=EoHには光輝部品以上の�
 
 # Quest: Convergence
 betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.name=§c§l§n収束
-betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=次元超越プラズマ炉を長時間[note]（8時間）[/note]稼働させると、多次元空間が完璧に整列します。%n%n新たに手に入れた技術によって、これらの空間に完璧に同期してアクセスできるようになり、プラズマ炉を驚異的な速度で稼働させられます。%n%n次元間整列マトリックスを使うと、DTPFをパーフェクトオーバークロックで稼働させられます。これを実現するには完全な割引が必要で、追加の電力コストは同じ触媒をより多く使うことで相殺されます。%n%n全体として、より効率的で十分にやる価値があります。%n%nこの工程は非常に触媒を食います。維持できるだけの量を生産しているか確認しましょう。%n%n触媒を使わないレシピでは、「収束」ボタンを右クリックしてGUIで触媒を指定する必要があります。指定しないとデフォルトでCrude（粗製）になります。[/note]%n%n[note]興味のある人のための計算:%n%n裏で何が起きているかを明確にするために、例を使って追加の触媒の値がどう計算されるかを説明します:%n%n例として選んだレシピは、Prosaic（平凡）触媒を使った溶融ニュートロニウムのレシピで、64A UMV（8,589,934,592 EU/t）で稼働させます。%nこのレシピは、OCや触媒の割引なしで、1回あたり14,753LのProsaic触媒と36,484,545,600 EUを使います。割引があると触媒量は半分になり、7,376.5Lの触媒、四捨五入して7,376Lになります。また、機械に供給される64A UMVによってレシピは3回オーバークロックされるので、各レシピは実際には 36,484,545,600 * 2^3 = 291,876,364,800 EU を使います。%n%nOCの回数とレシピの基本電圧が分かれば、パーフェクトOCがある場合とない場合のレシピあたりの必要EUの差を計算できます。それは 291,876,364,800 - 36,484,545,600 = 255,391,819,200 EU で、これが非パーフェクトOCによる追加のEUです。%n必要な追加の触媒の値を得るには、この追加EUの値を該当する触媒（この場合はProsaic）のエネルギー密度で割る必要があります。%n%n割り算すると 255,391,819,200 EU / 66,768,460 EU/L = 3,825.037 L で、四捨五入してレシピあたり3,825Lの追加のProsaic触媒になります。最後のステップとして、この値は割引の影響を受けるので0.5を掛ける必要があります。つまり、レシピに追加される触媒の合計は 3,825L * 0.5 = 1,912.5 L、四捨五入して1,912Lです。%n%nすべてを式にまとめると:%nレシピあたりの追加触媒量 = (B * ((2^x) - 1))/2L%nここで:%nBはレシピの基本総EU%nxはオーバークロックの回数%nLは該当する触媒のEU/L [/note]
+betterquesting.quest.XoEzTtuPQjyeHTyqp9eY8Q.desc=次元超越プラズマ炉を長時間[note]（8時間）[/note]稼働させると、多次元空間が完璧に整列します。%n%n新たに手に入れた技術によって、これらの空間に完璧に同期してアクセスできるようになり、プラズマ炉を驚異的な速度で稼働させられます。%n%n次元間整列マトリクスを使うと、DTPFをパーフェクトオーバークロックで稼働させられます。これを実現するには完全な割引が必要で、追加の電力コストは同じ触媒をより多く使うことで相殺されます。%n%n全体として、より効率的で十分にやる価値があります。%n%nこの工程は非常に触媒を食います。維持できるだけの量を生産しているか確認しましょう。%n%n触媒を使わないレシピでは、「収束」ボタンを右クリックしてGUIで触媒を指定する必要があります。指定しないとデフォルトでCrude（粗製）になります。[/note]%n%n[note]興味のある人のための計算:%n%n裏で何が起きているかを明確にするために、例を使って追加の触媒の値がどう計算されるかを説明します:%n%n例として選んだレシピは、Prosaic（平凡）触媒を使った溶融ニュートロニウムのレシピで、64A UMV（8,589,934,592 EU/t）で稼働させます。%nこのレシピは、OCや触媒の割引なしで、1回あたり14,753LのProsaic触媒と36,484,545,600 EUを使います。割引があると触媒量は半分になり、7,376.5Lの触媒、四捨五入して7,376Lになります。また、機械に供給される64A UMVによってレシピは3回オーバークロックされるので、各レシピは実際には 36,484,545,600 * 2^3 = 291,876,364,800 EU を使います。%n%nOCの回数とレシピの基本電圧が分かれば、パーフェクトOCがある場合とない場合のレシピあたりの必要EUの差を計算できます。それは 291,876,364,800 - 36,484,545,600 = 255,391,819,200 EU で、これが非パーフェクトOCによる追加のEUです。%n必要な追加の触媒の値を得るには、この追加EUの値を該当する触媒（この場合はProsaic）のエネルギー密度で割る必要があります。%n%n割り算すると 255,391,819,200 EU / 66,768,460 EU/L = 3,825.037 L で、四捨五入してレシピあたり3,825Lの追加のProsaic触媒になります。最後のステップとして、この値は割引の影響を受けるので0.5を掛ける必要があります。つまり、レシピに追加される触媒の合計は 3,825L * 0.5 = 1,912.5 L、四捨五入して1,912Lです。%n%nすべてを式にまとめると:%nレシピあたりの追加触媒量 = (B * ((2^x) - 1))/2L%nここで:%nBはレシピの基本総EU%nxはオーバークロックの回数%nLは該当する触媒のEU/L [/note]
 
 # Quest: T7: Perfect
 betterquesting.quest.bKW2YJfES6yvbes8JQRb0g.name=§c§l§nT7: パーフェクト
@@ -4738,7 +4738,7 @@ betterquesting.quest.jlXvqqgIQ_Crha2tW0gEQg.desc=New Horizonsの現時点での�
 
 # Quest: The SUCC
 betterquesting.quest.k0ryGOkkSBOgYUcVY-J4rw.name=§c§l§nザ・吸引機（SUCC）
-betterquesting.quest.k0ryGOkkSBOgYUcVY-J4rw.desc=前身と同様に4種類のレシピを同時に実行できますが、今回は各レシピの並列数が64です。%n%n水素とヘリウムの問題に対する良い解決策です。%n%n[note]これを作るにはエタニティも必要です。[/note]
+betterquesting.quest.k0ryGOkkSBOgYUcVY-J4rw.desc=前身と同様に4種類のレシピを同時に実行できますが、今回は各レシピの並列数が64です。%n%n水素とヘリウムの問題に対する良い解決策です。%n%n[note]これを作るにはエタニティーも必要です。[/note]
 
 # Quest: An Eye at the End of Time
 betterquesting.quest.kazCPEWoSmiZhR4bkHlEBQ.name=§c§l§n時の果ての瞳
@@ -4786,7 +4786,7 @@ betterquesting.quest.va9yzhTSSUWxgareXVIaXQ.desc=§aスパーブ§r時空圧縮�
 
 # Quest: Eternity
 betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.name=§c§nエタニティー
-betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=改良された磁気流体力学的拘束星物質のレシピのために、ぜひこれを検討してください。MHDCSMの部品を作るのにも必要になります。%n%nループの立ち上げは高価で、運に左右されます。最初の5回の試行には20,736 Lのユニバーシウムと触媒が必要です。%n%nQFTのレシピは、1回の試行につき25%%の確率でエタニティを生み出します。QFTをプラズマで強化して、エタニティの生産に集中するとよいでしょう。%n%n[note]QFTに液体モードがあることを知っていましたか？溶融シラボンの抽出に役立つかもしれません。コントローラーを§aドライバー§rで右クリックするだけです。[/note]%n%n[note]エタニティブロックでフルビーコンを作るのは、ちょっと贅沢すぎると思いませんか？[/note]
+betterquesting.quest.wGq5FvuuROyyMPbT_SkMYg.desc=改良された磁気流体力学的拘束星物質のレシピのために、ぜひこれを検討してください。MHDCSMの部品を作るのにも必要になります。%n%nループの立ち上げは高価で、運に左右されます。最初の5回の試行には20,736 Lのユニバーシウムと触媒が必要です。%n%nQFTのレシピは、1回の試行につき25%%の確率でエタニティーを生み出します。QFTをプラズマで強化して、エタニティーの生産に集中するとよいでしょう。%n%n[note]QFTに液体モードがあることを知っていましたか？溶融シラボンの抽出に役立つかもしれません。コントローラーを§aドライバー§rで右クリックするだけです。[/note]%n%n[note]エタニティーブロックでフルビーコンを作るのは、ちょっと贅沢すぎると思いませんか？[/note]
 
 
 ## Quest Line: Endgame Goals
@@ -4891,7 +4891,7 @@ betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=本物とほぼ同じくらい�
 
 # Quest: T3 Exo-Foundry
 betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.name=§4§l§nT3エクソファウンドリー
-betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.desc=エタニティを手に入れたので、§nエクソファウンドリー§rを最終Tierにアップグレードできます！%n%n§6§lセレスティアル磁気シャーシ§rを使えば、ファウンドリーに最大4つのモジュールを取り付けられ、最も強力な組み合わせが解放されます。%n%n[note]どのモジュールを選ぶか迷ったら、Wikiを確認してください [url]https://wiki.gtnewhorizons.com/wiki/Exo-Foundry[/url][/note]
+betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.desc=エタニティーを手に入れたので、§nエクソファウンドリー§rを最終Tierにアップグレードできます！%n%n§6§lセレスティアル磁気シャーシ§rを使えば、ファウンドリーに最大4つのモジュールを取り付けられ、最も強力な組み合わせが解放されます。%n%n[note]どのモジュールを選ぶか迷ったら、Wikiを確認してください [url]https://wiki.gtnewhorizons.com/wiki/Exo-Foundry[/url][/note]
 
 # Quest: A Minor Roadblock
 betterquesting.quest.itcSYyc3Tdq9Q1qrP5RoEg.name=§4§l§nちょっとした障害
@@ -5804,7 +5804,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACig.desc=ヘリコプターバックパ�
 
 # Quest: Electric Jetpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.name=電動ジェットパック
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.desc=§7《§r電動ジェットパック§7／Electric Jetpack》§r は恐らく初めて作ることになるであろう、電力で動くジェットパックです。充電はLV機械の電池スロットで可能です。%n%nModeSwitchキーで通常モードとホバーモードの切り替えを行います。%n§3キーバインドから設定してください。§r%n%nホバーモード中は常に電力を消費し続けることに注意してください。%n降下する際はホバーモードをオフにすることで、無駄な電力消費を抑えられます。%n%n唯一の制限として、Y-185の高度までしか飛行を行うことができません。%nこれはY-245までの飛行を行える §7《§r内燃式ジェットパック§7／Jetpack》§r に劣っていますが、運用の容易さという点で、電動ジェットパックの方が遥かに優れていると言えます。%n%n%n拠点外や出先で充電を行いたい場合、IC2の蓄電池を使用して §7《§rエネルギークリスタル充電池§7／Charging Energy Crystal》§r を作成できます。%nジェットパックをホットバースロットへ配置し、Shift+右クリックでエネルギークリスタル充電池を起動します。%n%n%n後の時代で開放されるGT++の §7《§r充電用パック§7／Charge Pack》§r は、防具スロットを含む、インベントリ内全てのアイテムを充電できる優れた携帯型充電池です。%n%n予め充電しておき、Baublesのベルトスロットに装備して使用します。%n%nレシピについてはNEIを参照してください。%n%n%n最後に、GT++の §7《§r無線充電器§7／Wireless Charger》§r は範囲内にいるプレイヤーのインベントリ内全てのアイテムを充電できる、優れた機械です。%n%nクエストは §7《§rナノスーツ§7／NanoSuit》§r の作成が前提となっていることに注意してください。%n%n非常に広範囲を対象とするため、慣れきって忘れた頃に、別ディメンションやネザーで充電を忘れてしまわないように注意してください！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACiw.desc=§7《§r電動ジェットパック§7／Electric Jetpack》§r は恐らく初めて作ることになるであろう、電力で動くジェットパックです。充電はLV機械の電池スロットで可能です。%n%nModeSwitchキーで通常モードとホバーモードの切り替えを行います。%n§3キーバインドから設定してください。§r%n%nホバーモード中は常に電力を消費し続けることに注意してください。%n降下する際はホバーモードをオフにすることで、無駄な電力消費を抑えられます。%n%n唯一の制限として、Y-185の高度までしか飛行を行うことができません。%nこれはY-245までの飛行を行える §7《§r内燃式ジェットパック§7／Jetpack》§r に劣っていますが、運用の容易さという点で、電動ジェットパックの方が遥かに優れていると言えます。%n%n%n拠点外や出先で充電を行いたい場合、IC2の蓄電池を使用して §7《§rエナジークリスタル充電池§7／Charging Energy Crystal》§r を作成できます。%nジェットパックをホットバースロットへ配置し、Shift+右クリックでエナジークリスタル充電池を起動します。%n%n%n後の時代で開放されるGT++の §7《§r充電用パック§7／Charge Pack》§r は、防具スロットを含む、インベントリ内全てのアイテムを充電できる優れた携帯型充電池です。%n%n予め充電しておき、Baublesのベルトスロットに装備して使用します。%n%nレシピについてはNEIを参照してください。%n%n%n最後に、GT++の §7《§r無線充電器§7／Wireless Charger》§r は範囲内にいるプレイヤーのインベントリ内全てのアイテムを充電できる、優れた機械です。%n%nクエストは §7《§rナノスーツ§7／NanoSuit》§r の作成が前提となっていることに注意してください。%n%n非常に広範囲を対象とするため、慣れきって忘れた頃に、別ディメンションやネザーで充電を忘れてしまわないように注意してください！
 
 # Quest: Fueled Jetpack
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACjA.name=内燃式ジェットパック
@@ -5956,11 +5956,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI1g.desc=旅人のクアンタムブー�
 
 # Quest: Flying Like....Mary Poppins?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDA.name=まるで...メリー・ポピンズのように飛ぶ？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDA.desc=タウモスタティック・ハーネスは、瓶のポテンティアを消費して飛行を可能にします。ただ速度はあまり出ないので、さらなる研究で何か成果が得られるかもしれません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDA.desc=タウモスタティック・ハーネスは、瓶のポテンシアを消費して飛行を可能にします。ただ速度はあまり出ないので、さらなる研究で何か成果が得られるかもしれません。
 
 # Quest: Flying With the Greatest of Ease
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDQ.name=いともたやすく飛ぶ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDQ.desc=ああ、こっちの方がいい。このガードルがあれば、本物の魔法使いのように飛び回れます。ただし使用には少し余分にポテンティアがかかるので、飛行時間に気を付けましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDQ.desc=ああ、こっちの方がいい。このガードルがあれば、本物の魔法使いのように飛び回れます。ただし使用には少し余分にポテンシアがかかるので、飛行時間に気を付けましょう。
 
 # Quest: Working While Flying?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIDg.name=飛びながら作業？
@@ -5976,7 +5976,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIEg.desc=このマントはグライダ�
 
 # Quest: 'Easy' Teleportation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnQ.name=「簡単な」テレポート
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnQ.desc=作るのは面倒かもしれませんが、テレポーザーはテレポートに非常に便利です。テレポジション・フォーカスを使って1つ目のテレポーザーの位置を設定し、2つ目に入れます。レッドストーン信号を与えると、LPを消費してあなたをテレポートさせます。アイテムやエンティティを移動させることもでき、より良いフォーカスほど範囲が広がります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnQ.desc=作るのは面倒かもしれませんが、テレポーザーはテレポートに非常に便利です。テレポジションフォーカスを使って1つ目のテレポーザーの位置を設定し、2つ目に入れます。レッドストーン信号を与えると、LPを消費してあなたをテレポートさせます。アイテムやエンティティを移動させることもでき、より良いフォーカスほど範囲が広がります。
 
 # Quest: Flippers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALUw.name=足ひれ
@@ -6004,7 +6004,7 @@ betterquesting.quest.U6wfKJSxTiyYvcz-f-76EA.desc=Thaumic Horizonsの次元の門
 
 # Quest: Chaos Locator
 betterquesting.quest._D1VyrEFSICL70afdVd1YQ.name=ケイオス・ロケーター
-betterquesting.quest._D1VyrEFSICL70afdVd1YQ.desc=この装置は、カオスの欠片の探索を大幅に加速させるために作られました。あなたを欠片のところへ直接テレポートさせてくれるのです！%n%n座標欄に-1000から1000までの任意の数字を入力してボタンをクリックするだけで、ディメンションをまたいでもカオスの島へ直接テレポートできます。%nなんて便利なんでしょう！%n%n[note]ただし、カオスガーディアンとは戦う必要があります。これは宇宙規模の超兵器ではありません。[/note]
+betterquesting.quest._D1VyrEFSICL70afdVd1YQ.desc=この装置は、カオスの欠片の探索を大幅に加速させるために作られました。あなたを欠片のところへ直接テレポートさせてくれるのです！%n%n座標欄に-1000から1000までの任意の数字を入力してボタンをクリックするだけで、ディメンションをまたいでもカオスの島へ直接テレポートできます。%nなんて便利なんでしょう！%n%n[note]ただし、カオス・ガーディアンとは戦う必要があります。これは宇宙規模の超兵器ではありません。[/note]
 
 # Quest: Speed up with the Sash
 betterquesting.quest.aXAQD7T1SnGCAu0L4iV64w.name=サッシュでスピードアップ
@@ -7256,7 +7256,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFQ.desc=§7《§r真空冷却機§7／V
 
 # Quest: Playing With the Big Boys, Chemically
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.name=§6§l化学的に大物と遊ぶ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=この施設は、ロケット燃料など、後で必要になる特定の化学レシピを処理します。レシピは必要な化学プラントのTierを満たした後でしか作れないことを覚えておいてください。%n%nトロッコ1台分の資源が必要になるので、採掘を始めましょう！%n%n一部のレシピには触媒が必要で、触媒ハウジングに入れます。触媒は耐久値を使います。そう見えないものも含めてです。%n%n[note]炭化ケイ素はミキサーで作れます。ABSは不要です。[/note]%n%n有効な固体ケーシング:（レシピ用の化学プラントのTierを決定）%n1 頑丈な青銅の機械ケーシング%n2 堅牢な鋼の機械ケーシング%n3 丈夫なアルミニウムの機械ケーシング%n4 清浄なステンレス鋼の機械ケーシング%n5 安定したチタンの機械ケーシング%n6 頑健なタングステン鋼のケーシング%n7 活力あるローレニウムの機械ケーシング%n8 頑丈なボトミウムの機械ケーシング%n%n有効な機械ケーシング:（ハッチ／バスの最大Tierを決定）%nLV～UHVの機械ケーシング。UHVであらゆるハッチ／バスが使えます。%n%n有効なパイプケーシング:（パイプケーシングごとに並列+2、触媒の耐久値を消費する確率-20%%。並列2、最初のもので確率100%%から始まります。）%n青銅%n鋼%nチタン%nタングステン鋼%n%n白銅からエターナルまでのすべてのコイルが有効です。それぞれ速度を+50%%上げ、白銅の速度50%%から始まります。%n%n[note]さらに: 少なくとも覚醒ドラコニウムコイルとタングステン鋼パイプケーシングがあれば、触媒は一切消費されません！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=この施設は、ロケット燃料など、後で必要になる特定の化学レシピを処理します。レシピは必要な化学プラントのTierを満たした後でしか作れないことを覚えておいてください。%n%nトロッコ1台分の資源が必要になるので、採掘を始めましょう！%n%n一部のレシピには触媒が必要で、触媒ハウジングに入れます。触媒は耐久値を使います。そう見えないものも含めてです。%n%n[note]炭化ケイ素はミキサーで作れます。ABSは不要です。[/note]%n%n有効な固体ケーシング:（レシピ用の化学プラントのTierを決定）%n1 頑丈な青銅の機械ケーシング%n2 堅牢な鋼の機械ケーシング%n3 丈夫なアルミニウムの機械ケーシング%n4 清浄なステンレス鋼の機械ケーシング%n5 安定したチタンの機械ケーシング%n6 頑健なタングステン鋼のケーシング%n7 活力あるラウレニウムの機械ケーシング%n8 頑丈なボットミウムの機械ケーシング%n%n有効な機械ケーシング:（ハッチ／バスの最大Tierを決定）%nLV～UHVの機械ケーシング。UHVであらゆるハッチ／バスが使えます。%n%n有効なパイプケーシング:（パイプケーシングごとに並列+2、触媒の耐久値を消費する確率-20%%。並列2、最初のもので確率100%%から始まります。）%n青銅%n鋼%nチタン%nタングステン鋼%n%n白銅からエターナルまでのすべてのコイルが有効です。それぞれ速度を+50%%上げ、白銅の速度50%%から始まります。%n%n[note]さらに: 少なくとも覚醒ドラコニウムコイルとタングステン鋼パイプケーシングがあれば、触媒は一切消費されません！[/note]
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§lより良いガラスへのアップグレード、EVガラス
@@ -7392,7 +7392,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.desc=時空を超え、現実を超�
 
 # Quest: Algae Pond
 betterquesting.quest.Ds_ok-hRS2ODJNs3LUP9kw.name=§6§n藻類養殖場
-betterquesting.quest.Ds_ok-hRS2ODJNs3LUP9kw.desc=持続可能性。それはこのゲームの名前ではありません...でも、そうなり得ます！%n%n1つの供給源から多くの化学物質を生み出したいと思ったことがあるなら、おそらく石油やベンゼンを検討したでしょう。しかし、藻類農場もあります。%n%nULV（1バッチ50秒）からIV（1バッチ25秒）まで、Tierごとに藻類の生産時間が約5秒短くなり、それ以降はTierごとに時間が半分になります。生産時間はランダムに2倍や3倍になることもありますが、比較的まれです。%n%nTierが上がるごとに、1サイクルで得られる藻類の量と、生産される藻類の種類も増えます。各サイクルでは決まった量が出力され、10%%の確率でボーナス量も出ます。藻類農場は、藻類自体から作れる堆肥も受け入れ、マルチブロックのTierを1つ上げられます。最初は高くつくかもしれませんが、ほとんどの場合強く推奨します。通常の藻類と緑藻はULVから得られます。褐藻はHVから、黄金色藻はEVから、紅藻はIVから出始めますが、上位の藻類は最初はごく少量しか出ません。%n%n正確な出力量とタイミングについて詳しくは、wikiを参照してください: [url]https://wiki.gtnewhorizons.com/wiki/Algae_Farm[/url]%n%n藻類はメタン、アンモニア、硫酸、炭酸ナトリウム、エチレン、塩化リチウム、さらには発電用の液体など、さまざまな化学物質に使えます。通常それには化学プラントが必要です。IV Tierでは、緑藻をグロウストーンと組み合わせて光るサンゴを得て、そこからサンナリウムを作ることもできます。すべての処理チェーンが気になるなら、NEIで調べてください。それらを扱うクエストは近日追加予定で、化学プラントを必要としないレシピがさらに追加されるかもしれません。
+betterquesting.quest.Ds_ok-hRS2ODJNs3LUP9kw.desc=持続可能性。それはこのゲームの名前ではありません...でも、そうなり得ます！%n%n1つの供給源から多くの化学物質を生み出したいと思ったことがあるなら、おそらく石油やベンゼンを検討したでしょう。しかし、藻類農場もあります。%n%nULV（1バッチ50秒）からIV（1バッチ25秒）まで、Tierごとに藻類の生産時間が約5秒短くなり、それ以降はTierごとに時間が半分になります。生産時間はランダムに2倍や3倍になることもありますが、比較的まれです。%n%nTierが上がるごとに、1サイクルで得られる藻類の量と、生産される藻類の種類も増えます。各サイクルでは決まった量が出力され、10%%の確率でボーナス量も出ます。藻類農場は、藻類自体から作れる堆肥も受け入れ、マルチブロックのTierを1つ上げられます。最初は高くつくかもしれませんが、ほとんどの場合強く推奨します。通常の藻類と緑藻はULVから得られます。褐藻はHVから、黄金色藻はEVから、紅藻はIVから出始めますが、上位の藻類は最初はごく少量しか出ません。%n%n正確な出力量とタイミングについて詳しくは、wikiを参照してください: [url]https://wiki.gtnewhorizons.com/wiki/Algae_Farm[/url]%n%n藻類はメタン、アンモニア、硫酸、炭酸ナトリウム、エチレン、塩化リチウム、さらには発電用の液体など、さまざまな化学物質に使えます。通常それには化学プラントが必要です。IV Tierでは、緑藻をグロウストーンと組み合わせて光るサンゴを得て、そこからサナリウムを作ることもできます。すべての処理チェーンが気になるなら、NEIで調べてください。それらを扱うクエストは近日追加予定で、化学プラントを必要としないレシピがさらに追加されるかもしれません。
 
 # Quest: Tier 2 Manipulating
 betterquesting.quest.Mf1D7e-LTaW3rbBRYmxBAQ.name=§6§lTier 2 マニピュレーション
@@ -7404,7 +7404,7 @@ betterquesting.quest.NGG2rHQ4T4SInwXT8XTGSg.desc=ソースチャンバーをす�
 
 # Quest: Producing Solar Panels in BULK!!
 betterquesting.quest.NVgXYF-TQvqYnLn1NLM6pw.name=§6§lソーラーパネルを大量生産！！
-betterquesting.quest.NVgXYF-TQvqYnLn1NLM6pw.desc=[quest]ソーラー工場！[/quest]%n%n構造にはTierがあり、それぞれ前のTierより多くの生産が可能です。%n%nNEIのレシピには、必要な最低ウェハーTierが表示されます。%nウェハーのTier:%n%n§6単結晶%nリン%nナクアダ%nユウロピウム%nアメリシウム%n光子処理済み%n光子強化§r%n%n機械の並列数は精密ケーシングのTierに基づきます:%n%n§6MK-I: §c8x§r%n§6MK-II: §c16x§r%n§6MK-III: §c32x§r%n§6MK-IV: §c64x§r%n%n§lTier §b2:§r%n%n§aマルチアンペアのエネルギーハッチに対応§r%n必要最低限§oより上の§rウェハーTierごとに出力が§c25%%§r増えます。%n出力へのボーナスは並列の後に適用されますが、§c100%%§rを§9超えることはできません§r%nLV～LuVのソーラーパネルは前のパネルなしで作れますが、コストが高くなります。%n%n§lTier §b3:§r%n%n§aレーザーエネルギーハッチに対応§r%nウェハーTierが上がるごとのボーナスが§c50%%§rに増えます%nZPM～UVのソーラーパネルは前のパネルなしで作れますが、コストが高くなります。
+betterquesting.quest.NVgXYF-TQvqYnLn1NLM6pw.desc=[quest]ソーラー工場！[/quest]%n%n構造にはTierがあり、それぞれ前のTierより多くの生産が可能です。%n%nNEIのレシピには、必要な最低ウェハーTierが表示されます。%nウェハーのTier:%n%n§6単結晶%nリン%nナクアダ%nユーロピウム%nアメリシウム%n光子処理済み%n光子強化§r%n%n機械の並列数は精密ケーシングのTierに基づきます:%n%n§6MK-I: §c8x§r%n§6MK-II: §c16x§r%n§6MK-III: §c32x§r%n§6MK-IV: §c64x§r%n%n§lTier §b2:§r%n%n§aマルチアンペアのエネルギーハッチに対応§r%n必要最低限§oより上の§rウェハーTierごとに出力が§c25%%§r増えます。%n出力へのボーナスは並列の後に適用されますが、§c100%%§rを§9超えることはできません§r%nLV～LuVのソーラーパネルは前のパネルなしで作れますが、コストが高くなります。%n%n§lTier §b3:§r%n%n§aレーザーエネルギーハッチに対応§r%nウェハーTierが上がるごとのボーナスが§c50%%§rに増えます%nZPM～UVのソーラーパネルは前のパネルなしで作れますが、コストが高くなります。
 
 # Quest: Synchrotron (No Relation to the Catalyst)
 betterquesting.quest.QfQHCy0PRn-rABmKuvwQfw.name=§6§lシンクロトロン（触媒とは無関係）
@@ -7496,7 +7496,7 @@ betterquesting.quest.tQecVBhjRRyfR3sqeNBrtA.desc=標準のスーパータンク�
 
 # Quest: Tier 4 Manipulating
 betterquesting.quest.tXVcSBqQQnS4tF8VoMqr6Q.name=§6§lTier 4 マニピュレーション
-betterquesting.quest.tXVcSBqQQnS4tF8VoMqr6Q.desc=§lついにやり遂げました§r！§3インフィニティ注入マニピュレーター§rのケーシングを§3時空連続体リッパー§rのケーシングに置き換えて、QFTを究極のTierにアップグレードできるようになりました。この最後のアップグレードで、§6バイオセルのスキップ、ケブラーのスキップ、Radox＋キセノキセンのスキップ§rを含むすべてのスキップが解放されます。%n%nこれまでのすべてのアップグレードをもってしても、最後の飛躍は手の届かないところにありました。バイオウェア回路など、QFTの初期段階で使われる基礎部品の化学スキップは依然として不可能でした。§o今までは§r。QFTの理論上の限界に到達するには、これまで見たことのないほどの素材が必要で、それはナクアダラインの後半の奥深くに隠されていました。%n%n必要な素材は、あなたの最高傑作となる§3黒体ナクアドリア超固体§rです。この驚異的な物質は完璧な黒体として振る舞い、反射することなくすべての放射を吸収します。そして超固体として、粘性ゼロの液体のように流れます。これらの特性を1つの素材に併せ持つことで、MAX Tierでさえ、どの電圧レベルでも安定して楽に量子エネルギーを流せます！%n%nこの躍進によってQFTは完全に解放され、UHV Tierまでの部品を作れるようになります。
+betterquesting.quest.tXVcSBqQQnS4tF8VoMqr6Q.desc=§lついにやり遂げました§r！§3インフィニティ注入マニピュレーター§rのケーシングを§3時空連続体リッパー§rのケーシングに置き換えて、QFTを究極のTierにアップグレードできるようになりました。この最後のアップグレードで、§6バイオセルのスキップ、ケブラーのスキップ、Radox＋キセノキセンのスキップ§rを含むすべてのスキップが解放されます。%n%nこれまでのすべてのアップグレードをもってしても、最後の飛躍は手の届かないところにありました。バイオウエア回路など、QFTの初期段階で使われる基礎部品の化学スキップは依然として不可能でした。§o今までは§r。QFTの理論上の限界に到達するには、これまで見たことのないほどの素材が必要で、それはナクアダラインの後半の奥深くに隠されていました。%n%n必要な素材は、あなたの最高傑作となる§3黒体ナクアドリア超固体§rです。この驚異的な物質は完璧な黒体として振る舞い、反射することなくすべての放射を吸収します。そして超固体として、粘性ゼロの液体のように流れます。これらの特性を1つの素材に併せ持つことで、MAX Tierでさえ、どの電圧レベルでも安定して楽に量子エネルギーを流せます！%n%nこの躍進によってQFTは完全に解放され、UHV Tierまでの部品を作れるようになります。
 
 # Quest: Tier 3 Manipulating
 betterquesting.quest.vK1Ed8HPTTms4QxfaA_P8Q.name=§6§lTier 3 マニピュレーション
@@ -7593,11 +7593,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8g.desc=大量の酸素や水素が必�
 
 # Quest: Frozen Stiff
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.name=§9§lカチコチに凍る
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.desc=極低温冷凍機は§5§l真空冷凍機§rの直接の上位版です。§6§l16§rの並列数を持ち、§2§l3倍§rの速度で動作し、§3§l10%%§rのEU割引を与えます。%n%nヴォルカヌスと同様に、稼働コストがあります。稼働中は毎秒§c§l10L§rのクライオチウムを消費します。クライオチウム冷却ハッチを通じてクライオチウムを供給する必要があります
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.desc=極低温冷凍機は§5§l真空冷凍機§rの直接の上位版です。§6§l16§rの並列数を持ち、§2§l3倍§rの速度で動作し、§3§l10%%§rのEU割引を与えます。%n%nヴォルカナスと同様に、稼働コストがあります。稼働中は毎秒§c§l10L§rのクリオジウムを消費します。クリオジウム冷却ハッチを通じてクリオジウムを供給する必要があります
 
 # Quest: Hephaestus' EBF
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.name=§9§lヘパイストスのEBF
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.desc=ヴォルカヌス高度EBFは、信じられないほど速くアイテムを処理します。使うにはパイロチウムの継続的な供給が必要です。それとコイルも。%n%n[note]このマルチブロックはIVですが、ZPM回路を2つ使います。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.desc=ヴォルカナス高度EBFは、信じられないほど速くアイテムを処理します。使うにはパイロジウムの継続的な供給が必要です。それとコイルも。%n%n[note]このマルチブロックはIVですが、ZPM回路を2つ使います。[/note]
 
 # Quest: Spools and Spools
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9Q.name=§9§l糸巻き、糸巻き
@@ -7613,11 +7613,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9w.desc=§5§lアマゾン倉庫デポ�
 
 # Quest: Mega is Betta
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_A.name=§b§lメガはベター
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_A.desc=本当に§lとんでもない§r量のものを溶鉱炉にかける必要がある人には、§5§l発熱炉床（Exothermic Hearth）§rがうってつけです。このモンスター機械は一度に最大§6§l256§rの並列レシピを処理できます。%n%n完全に加熱させれば、機械は§6§l2倍§rの並列数で稼働します（ただし約30分かかります）。任意で毎秒§c§l250L§rのパイロチウムを供給すると、この工程を§2§l6倍§r速められます。%n%nガラスのTierによって使えるエネルギーハッチのTierが制限されます。TecTechのマルチアンペアハッチも使えます！ただし、レーザーハッチを使いたい場合は、少なくとも§2§nUV§rのガラスが必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_A.desc=本当に§lとんでもない§r量のものを溶鉱炉にかける必要がある人には、§5§l発熱炉床（Exothermic Hearth）§rがうってつけです。このモンスター機械は一度に最大§6§l256§rの並列レシピを処理できます。%n%n完全に加熱させれば、機械は§6§l2倍§rの並列数で稼働します（ただし約30分かかります）。任意で毎秒§c§l250L§rのパイロジウムを供給すると、この工程を§2§l6倍§r速められます。%n%nガラスのTierによって使えるエネルギーハッチのTierが制限されます。TecTechのマルチアンペアハッチも使えます！ただし、レーザーハッチを使いたい場合は、少なくとも§2§nUV§rのガラスが必要です。
 
 # Quest: Frostbite!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_Q.name=§b§l凍傷！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_Q.desc=§5§l吸熱冷蔵庫（Endothermic Fridge）§rは最大§6§l256§rの並列を処理できます！任意で毎秒§9§l250L§rのクライオチウムを機械に供給すると、§2§l5倍§rの速度上昇が得られます。%n%n[note]いずれ、これをT2版にアップグレードできるようになります。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH_Q.desc=§5§l吸熱冷蔵庫（Endothermic Fridge）§rは最大§6§l256§rの並列を処理できます！任意で毎秒§9§l250L§rのクリオジウムを機械に供給すると、§2§l5倍§rの速度上昇が得られます。%n%n[note]いずれ、これをT2版にアップグレードできるようになります。[/note]
 
 # Quest: Empty The Oceans
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIBQ.name=§9§l海を空っぽにする
@@ -7814,7 +7814,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.desc=本当に非常識なマッド�
 
 # Quest: Power of the Sun at MV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6w.name=§a§lMVレベルの太陽の力
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6w.desc=次に作れるソーラーパネルはMVのものです。128 EU/tを生み出します。ただし、まずサンナリウムを作る必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD6w.desc=次に作れるソーラーパネルはMVのものです。128 EU/tを生み出します。ただし、まずサナリウムを作る必要があります。
 
 # Quest: Power of the Sun 1x1 MV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7A.name=§a§l太陽の力 1x1 MV
@@ -7822,7 +7822,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7A.desc=128 EUのパネルをブロッ�
 
 # Quest: Power of the Sun at HV Level
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7g.name=§9§lHVレベルの太陽の力
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7g.desc=次に作れるソーラーパネルはHVのものです。512 EU/tを発電します。まず、照射済みウランとサンナリウムを混ぜて濃縮サンナリウムを作る必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7g.desc=次に作れるソーラーパネルはHVのものです。512 EU/tを発電します。まず、照射済みウランとサナリウムを混ぜて濃縮サナリウムを作る必要があります。
 
 # Quest: Power of the Sun 1x1 HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD7w.name=§9§l太陽の力 1x1 HV
@@ -8186,7 +8186,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALDQ.desc=§7《§r原子炉§7／Nuclear
 
 # Quest: Large Naquadah Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALhA.name=§b§n大型ナクアダリアクター
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALhA.desc=ナクアダ反応炉のマルチブロック版は、シングルブロック版とはまったく異なる動作をします。%n%n液体ナクアダか励起核液体を燃料として使い、使用済み燃料を出力します。液体燃料の情報はNEIで確認できます。%n%n稼働中は毎秒2400 Lの液体空気を消費します。液体空気がないと、電力を出力せずに燃料を消費し続けます。%n%n冷却剤を加えると効率が上がります。%nIC2冷却剤: 1.05倍%nスーパー冷却剤: 1.5倍%nクライオチウム: 2.75倍%nタキオン豊富時間流体: 5.00倍%n%nブースターを投入して出力を上げることもできます。%n溶融セシウム: 2倍%n溶融ウラン235: 3倍%n溶融ナクアダ: 4倍%n溶融原子分離触媒: 16倍%n空間拡大液: 64倍%n注意: 出力を直接上げる冷却剤とは違い、ブースターは出力に見合うだけより多くの燃料を消費します。ブースターは反応炉の「並列」のように機能します。%n%n§9Tec§1Tech§rのマルチアンペアダイナモハッチとレーザーハッチにも対応しています。%n%n[note]追伸: この発電機は、利用可能な最良の冷却剤、ブースター、燃料を使えば最大6640億EU/tを生み出せます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALhA.desc=ナクアダ反応炉のマルチブロック版は、シングルブロック版とはまったく異なる動作をします。%n%n液体ナクアダか励起核液体を燃料として使い、使用済み燃料を出力します。液体燃料の情報はNEIで確認できます。%n%n稼働中は毎秒2400 Lの液体空気を消費します。液体空気がないと、電力を出力せずに燃料を消費し続けます。%n%n冷却剤を加えると効率が上がります。%nIC2冷却剤: 1.05倍%nスーパー冷却剤: 1.5倍%nクリオジウム: 2.75倍%nタキオン豊富時間流体: 5.00倍%n%nブースターを投入して出力を上げることもできます。%n溶融セシウム: 2倍%n溶融ウラン235: 3倍%n溶融ナクアダ: 4倍%n溶融原子分離触媒: 16倍%n空間拡大液: 64倍%n注意: 出力を直接上げる冷却剤とは違い、ブースターは出力に見合うだけより多くの燃料を消費します。ブースターは反応炉の「並列」のように機能します。%n%n§9Tec§1Tech§rのマルチアンペアダイナモハッチとレーザーハッチにも対応しています。%n%n[note]追伸: この発電機は、利用可能な最良の冷却剤、ブースター、燃料を使えば最大6640億EU/tを生み出せます。[/note]
 
 # Quest: Nuclear Based Fuel (Th)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALjA.name=核燃料（Th）
@@ -8278,7 +8278,7 @@ betterquesting.quest.OEBBeZOSSRGu80s3RPeiVA.desc=反物質のセル！物質で�
 
 # Quest: AMERICA!!!!!!!!!
 betterquesting.quest.Qrjs7uh5TcSveEbaFnXFog.name=アメリカ！！！！！！！！！
-betterquesting.quest.Qrjs7uh5TcSveEbaFnXFog.desc=§oアメリシウム§rという名前は§oユウロピウム§rと似ていて、どちらも発見された大陸にちなんで名付けられています。アメリカは粒子を衝突させて、この壮大な発電チェーンを続けられるようにする本格的な制御核融合反応を始めました。これがアメリシウムプラズマです、覚えておきましょう！%n%n実は、1レシピの発電設備としては、XLプラズマタービンにとっておそらく最良の選択となるプラズマです。ただし、ヘリウムと錫のプラズマの以前の状態と比べると、192倍／128倍の並列がないため、mk3コンパクト炉での速度で大きく劣ります。言うまでもなく、そのレシピ時間は同じ量のプラズマで錫の8倍もあります。%n%nまた、UEV／UIVの拠点を維持するには膨大な量のPu-241が必要になりますが、この核融合チェーンなら、両方の入力に実際にPu-241が必要だとしても、必要量を大幅に減らせます。%n%nこのステップは最終ステップの半分以上の時間がかかるので、主要なボトルネックの1つです。最終ステップをコンパクト炉にアップグレードする場合、ここで速度を合わせるには37基のmk3炉が必要になります。
+betterquesting.quest.Qrjs7uh5TcSveEbaFnXFog.desc=§oアメリシウム§rという名前は§oユーロピウム§rと似ていて、どちらも発見された大陸にちなんで名付けられています。アメリカは粒子を衝突させて、この壮大な発電チェーンを続けられるようにする本格的な制御核融合反応を始めました。これがアメリシウムプラズマです、覚えておきましょう！%n%n実は、1レシピの発電設備としては、XLプラズマタービンにとっておそらく最良の選択となるプラズマです。ただし、ヘリウムと錫のプラズマの以前の状態と比べると、192倍／128倍の並列がないため、mk3コンパクト炉での速度で大きく劣ります。言うまでもなく、そのレシピ時間は同じ量のプラズマで錫の8倍もあります。%n%nまた、UEV／UIVの拠点を維持するには膨大な量のPu-241が必要になりますが、この核融合チェーンなら、両方の入力に実際にPu-241が必要だとしても、必要量を大幅に減らせます。%n%nこのステップは最終ステップの半分以上の時間がかかるので、主要なボトルネックの1つです。最終ステップをコンパクト炉にアップグレードする場合、ここで速度を合わせるには37基のmk3炉が必要になります。
 
 # Quest: Boronic Fusion
 betterquesting.quest.Tfb8JzstRNuiSV6CKgTNRQ.name=ホウ素核融合
@@ -8290,7 +8290,7 @@ betterquesting.quest.X_rOgp6GRKiyGzwRV_p7GA.desc=ニオブチタンを覚えて�
 
 # Quest: Harnessing Chaos
 betterquesting.quest._O6stWM3RR-qJdcvs0i-Mw.name=§9§l§n混沌を制御する
-betterquesting.quest._O6stWM3RR-qJdcvs0i-Mw.desc=反物質の生産を極めましたが、生の反物質だけでは機械は動きません。その潜在能力を比類なき電力に変えるために、混沌そのものを[warn]制御する[/warn]時です！%n%n[quest]遮蔽ラグランジュ対消滅マトリックスのご紹介です！[/quest]%n%nSLAMは、制御された環境で半安定反物質を通常の物質と反応させて、生のエネルギーを生み出します。%n%n毎サイクル、発電機はハッチ内のすべての反物質と物質を瞬時に反応させ、すべてを直接エネルギーに変換します。EUの出力は、対消滅した反物質と物質の等しい量に基づきます。そのため、量の不均衡は貴重なエネルギーを無駄にします。%n%n対消滅に使う物質によって、反物質の量に指数が適用され、反物質1Lから生み出されるエネルギー量が直接増えます。つまり、一度に多く対消滅させるほど効率が良くなります！%n%n1サイクルの最大EUは、構造上のすべてのレーザーソースハッチ（最大64）の容量によって制限されます。ワイヤレスモードでも同様です。%n%n[note]1サイクルで9.22e18 EUを超えて出力することはできません。これは16MのUXVレーザーソース43個弱に相当します（そこまでやる狂気があれば）[/note]%n%n式と、使える各物質の指数は次の通りです:%n%n生成EU = (§3反物質§r^§6指数§r) * 1,000,000,000,000%n%n溶融銅 - §61.00§r%n溶融超伝導体素地 UIV - §61.02§r%n溶融超伝導体素地 UMV - §61.03§r
+betterquesting.quest._O6stWM3RR-qJdcvs0i-Mw.desc=反物質の生産を極めましたが、生の反物質だけでは機械は動きません。その潜在能力を比類なき電力に変えるために、混沌そのものを[warn]制御する[/warn]時です！%n%n[quest]遮蔽ラグランジュ対消滅マトリクスのご紹介です！[/quest]%n%nSLAMは、制御された環境で半安定反物質を通常の物質と反応させて、生のエネルギーを生み出します。%n%n毎サイクル、発電機はハッチ内のすべての反物質と物質を瞬時に反応させ、すべてを直接エネルギーに変換します。EUの出力は、対消滅した反物質と物質の等しい量に基づきます。そのため、量の不均衡は貴重なエネルギーを無駄にします。%n%n対消滅に使う物質によって、反物質の量に指数が適用され、反物質1Lから生み出されるエネルギー量が直接増えます。つまり、一度に多く対消滅させるほど効率が良くなります！%n%n1サイクルの最大EUは、構造上のすべてのレーザーソースハッチ（最大64）の容量によって制限されます。ワイヤレスモードでも同様です。%n%n[note]1サイクルで9.22e18 EUを超えて出力することはできません。これは16MのUXVレーザーソース43個弱に相当します（そこまでやる狂気があれば）[/note]%n%n式と、使える各物質の指数は次の通りです:%n%n生成EU = (§3反物質§r^§6指数§r) * 1,000,000,000,000%n%n溶融銅 - §61.00§r%n溶融超伝導体素地 UIV - §61.02§r%n溶融超伝導体素地 UMV - §61.03§r
 
 # Quest: Welcome to the Plasma Chain
 betterquesting.quest.bNiieqPgSFqwFpC2DZkj-g.name=プラズマチェーンへようこそ
@@ -8310,7 +8310,7 @@ betterquesting.quest.pLCgOVmqTUCudSXZusnceg.desc=約束していた特別なチ�
 
 # Quest: Force Plasma - The Mk1 Ending
 betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.name=フォースプラズマ - Mk1の結末
-betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.desc=前の2つのプラズマが手に入ったら、それらを融合して新しいプラズマ、ネオンプラズマにします。これを直接使えば、ネオンが得られます！この工程ではこの後、より役立つ素材も得られるので、注目しておきましょう。%n%nただし、これはmk1のレシピの最終プラズマではありません。それを得るには、3つのチェーンすべてに存在する最後の活性化ステップを行う必要があります。これは、適切なGT Tierのプラズマ以外の素材を加えて、発電用のプラズマを得るものです。ここで必要な素材はアルカナイトで、おそらく以前使ったことがあるでしょう。このステップはABSで自動化するのが望ましく、トリウム232の安定した供給が必要です。%n%n最後のレシピを見ると、ネオンプラズマ144Lの入力に対してフォースプラズマ1000Lの出力です。この倍増のために、このステップ、そしてすべての最終ステップが最も遅くなります。フォースプラズマの炉1基ごとにネオンプラズマの炉0.144基が必要で、つまりネオンの炉1基でフォースの炉約7基（より正確には6.9444...基）に供給できます。%n%nフォースプラズマが手に入れば、mk1核融合チェーンは終わりです。フォースプラズマは燃料値150Mのプラズマで、XLプラズマ発電機ではインフィニティ触媒で53.5%%のペナルティがあります。86.1%%のペナルティがあるヘリウムプラズマよりはましですが、発電にはまだあまり良くありません。ZPMではおそらく不要ですが、今後の進行の足がかりになるでしょう。
+betterquesting.quest.tSCw6KSbR8a4TCNWlrmkYQ.desc=前の2つのプラズマが手に入ったら、それらを融合して新しいプラズマ、ネオンプラズマにします。これを直接使えば、ネオンが得られます！この工程ではこの後、より役立つ素材も得られるので、注目しておきましょう。%n%nただし、これはmk1のレシピの最終プラズマではありません。それを得るには、3つのチェーンすべてに存在する最後の活性化ステップを行う必要があります。これは、適切なGT Tierのプラズマ以外の素材を加えて、発電用のプラズマを得るものです。ここで必要な素材はアルケナイトで、おそらく以前使ったことがあるでしょう。このステップはABSで自動化するのが望ましく、トリウム232の安定した供給が必要です。%n%n最後のレシピを見ると、ネオンプラズマ144Lの入力に対してフォースプラズマ1000Lの出力です。この倍増のために、このステップ、そしてすべての最終ステップが最も遅くなります。フォースプラズマの炉1基ごとにネオンプラズマの炉0.144基が必要で、つまりネオンの炉1基でフォースの炉約7基（より正確には6.9444...基）に供給できます。%n%nフォースプラズマが手に入れば、mk1核融合チェーンは終わりです。フォースプラズマは燃料値150Mのプラズマで、XLプラズマ発電機ではインフィニティ触媒で53.5%%のペナルティがあります。86.1%%のペナルティがあるヘリウムプラズマよりはましですが、発電にはまだあまり良くありません。ZPMではおそらく不要ですが、今後の進行の足がかりになるでしょう。
 
 # Quest: Well, It Doesn't Produce Any Pollution...
 betterquesting.quest.xCs-hKv-SV23LlvnYVroZA.name=§8§lまあ、汚染は一切出さないけど...
@@ -8370,8 +8370,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACmA.name=16スロットの'電力バッ�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmA.desc=1個前のクエストを読み込み、 §7《§r蓄電器§7／Battery Buffer》§r の仕様について理解したあなたは、16スロットの蓄電器を利用するメリットもまた理解しているはずです！%n%n1台につき16個の蓄電池を保持できる蓄電器を用意し、拠点にメイン電源を設置しましょう！%n%n[note]何も蓄電器の設置数は1個のみ、というようなルールが存在しているわけではありません！%n%n§7《§r電気高炉§7／Electric Blast Furnace》§r や §7《§r熱遠心分離機§7／Thermal Centrifuge》§r のような、電力消費の大きい機械に対して、局所的な蓄電を行うように、スロット数の少ない蓄電器を設置するという手法も、依然として有効です。[/note]
 
 # Quest: Energy Crystals
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADFQ.name=エネルギークリスタル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADFQ.desc=まずMVの §7《§rミキサー§7／Mixer》§r でレッドストーンと §7《§rルビー§7／Ruby》§r の粉を混合し、 §7《§rエネルジウムの粉§7／Energium Dust》§r をクラフトします。%n%nこれを §7《§rオートクレーブ§7／Autoclave》§r を使って結晶化させることで §7《§rエネルギークリスタル§7／Energy Crystal》§r が完成します。%n%nエネルギークリスタルは100万EUの蓄電容量を持つHV電圧の蓄電池として機能します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADFQ.name=エナジークリスタル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADFQ.desc=まずMVの §7《§rミキサー§7／Mixer》§r でレッドストーンと §7《§rルビー§7／Ruby》§r の粉を混合し、 §7《§rエネルジウムの粉§7／Energium Dust》§r をクラフトします。%n%nこれを §7《§rオートクレーブ§7／Autoclave》§r を使って結晶化させることで §7《§rエナジークリスタル§7／Energy Crystal》§r が完成します。%n%nエナジークリスタルは100万EUの蓄電容量を持つHV電圧の蓄電池として機能します。
 
 # Quest: Lapotron Crystal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADJg.name=ラポトロンクリスタル
@@ -8487,7 +8487,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZA.desc=IV Tierのバッテリーには
 
 # Quest: Lapotronic Energy Orb
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.name=ラポトロニックエネルギーオーブ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.desc=ラポトロニック・エネルギーオーブはIV Tierのバッテリーアイテムです。100M EUを蓄えられます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZQ.desc=ラポトロニックエネルギーオーブはIV Tierのバッテリーアイテムです。100M EUを蓄えられます。
 
 # Quest: One BILLION EU
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIZg.name=10億EU
@@ -8503,7 +8503,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjA.desc=これは貯蔵に関するLSC�
 
 # Quest: Take charge!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrA.name=充電せよ！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrA.desc=ラポトロニック・スーパーキャパシターは、大規模な電力貯蔵に最適な選択肢です。%n%nメンテナンスの問題が発生することがあり、1つごとに電力ロスが20%%ずつ増えるので、放置しないようにしましょう。それでも最大で2.2%%にすぎませんが%n%n最初の最小のものには、以下に加えてエネルギーハッチとダイナモが必要です。キャパシターをアンパッケージャーに通せばラポが戻ってくることを覚えておいてください。ついにアンパッケージャーを作る理由ができました！%n%n非常に高いアンペアを出力できるレーザーハッチを使えます。使うには少なくともUVのガラスが必要です。%n%nEVのキャパシターだけで、LSCは300 MEUから25.38 GEUまで蓄えられます。有効な構造にするには、ブロックの半数以上が空でないキャパシターである必要があることを覚えておいてください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrA.desc=ラポトロンスーパーキャパシターは、大規模な電力貯蔵に最適な選択肢です。%n%nメンテナンスの問題が発生することがあり、1つごとに電力ロスが20%%ずつ増えるので、放置しないようにしましょう。それでも最大で2.2%%にすぎませんが%n%n最初の最小のものには、以下に加えてエネルギーハッチとダイナモが必要です。キャパシターをアンパッケージャーに通せばラポが戻ってくることを覚えておいてください。ついにアンパッケージャーを作る理由ができました！%n%n非常に高いアンペアを出力できるレーザーハッチを使えます。使うには少なくともUVのガラスが必要です。%n%nEVのキャパシターだけで、LSCは300 MEUから25.38 GEUまで蓄えられます。有効な構造にするには、ブロックの半数以上が空でないキャパシターである必要があることを覚えておいてください。
 
 # Quest: Lapotronic Capacitor (LuV)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKrQ.name=ラポトロニックキャパシター (LuV)
@@ -8942,7 +8942,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQA.desc=ここまで来たなら、こ�
 
 # Quest: More Steam For Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQg.name=燃料のためにさらに蒸気を
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQg.desc=大型ボイラーの最後はIV Tierで、タングステン鋼版です。数値では、EU/tと燃料効率の両方で他のすべてのボイラーを上回るので、スーパー燃料に取り組んできたなら、これを1台以上作るのは良い考えです。各ボイラーは燃料効率100%%で16000 EU/t、150%%で24000 EU/tのEU出力に相当する過熱蒸気を出力します。%n%nこれと並行して、まだならマジック・スーパー燃料の自動化にも取り組むべきです。より多くの入力が必要ですが、コストに対する効果はさらに大きく、それこそがこの燃料ラインの目的です！マジック燃料バインダーのレシピのThaumcraft版を自動化できない限り、できればブレイズとエンダーマンの自動化が必要です。燃料自体については、アルメンタムは大釜かタウマトリウムで木炭の粉を使うだけで作れます。%n%n濃い青の塔は、特に四重ボイラーの設備を作る場合、すべての蒸気を処理するのに大量の大型タービンを要求するかもしれません。ボイラー1台につき出力として約11000 L/tが見込めるので、作れるタービンをいくつか見て、何台必要か確認しましょう。この後のクエストでは、タービンの大量配置に対処するためのいくつかの提案をしています。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQg.desc=大型ボイラーの最後はIV Tierで、タングステン鋼版です。数値では、EU/tと燃料効率の両方で他のすべてのボイラーを上回るので、スーパー燃料に取り組んできたなら、これを1台以上作るのは良い考えです。各ボイラーは燃料効率100%%で16000 EU/t、150%%で24000 EU/tのEU出力に相当する過熱蒸気を出力します。%n%nこれと並行して、まだならマジック・スーパー燃料の自動化にも取り組むべきです。より多くの入力が必要ですが、コストに対する効果はさらに大きく、それこそがこの燃料ラインの目的です！マジック燃料バインダーのレシピのThaumcraft版を自動化できない限り、できればブレイズとエンダーマンの自動化が必要です。燃料自体については、アルメンタムは大釜かソーマトリウムで木炭の粉を使うだけで作れます。%n%n濃い青の塔は、特に四重ボイラーの設備を作る場合、すべての蒸気を処理するのに大量の大型タービンを要求するかもしれません。ボイラー1台につき出力として約11000 L/tが見込めるので、作れるタービンをいくつか見て、何台必要か確認しましょう。この後のクエストでは、タービンの大量配置に対処するためのいくつかの提案をしています。
 
 # Quest: Huge Turbines And Loose Mode
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMQw.name=巨大タービンとLooseモード
@@ -8987,7 +8987,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMTw.desc=核エネルギーからの電�
 
 # Quest: The Path of Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.name=核融合の道
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.desc=Modpackで使える最も高度な原子力技術は核融合です。これは2つの原子が衝突して別の原子に融合し、同時に処理されたプラズマからエネルギーを生み出す現象です。温度の要件が高すぎて、まずまずの効率で原子炉を固体のまま維持できないため、現実では原子炉で行うことは不可能です。しかしGTNHには、より良い素材があります。%n%n最初の核融合炉はLuV後半で建設でき、各Tierで後のTierに進むのに重要な素材が解放されます。その段階では、ユウロピウム、アメリシウム、ニュートロニウム、オガネソンなどの素材のために核融合によるクラフトが重要になるので、後で特定のものに炉を割り当てたくなるでしょう。さらに重要なのは、これらの素材がプラズマとして出てくることで、インゴットやプレートにするには冷却する必要があります。しかしその上、この冷却工程で大量の電力を得られるのです！%n%nここでの通常の発電の工程は、核融合炉にEUを送り込むことです。反応を始めるのに十分なエネルギーが必要で、その後反応は素早く進み、かなりの量のプラズマを出力します。このプラズマはプラズマタービンに送られ、電力と冷却された素材を出力し、さらなるクラフトに使えます。初心者の設備でも、オーバークロック前の炉1基から640,000 EU/tを出力でき、これは時間とともに急速に増えます。ただし、XLタービンを手に入れるまでは、プラズマを素早く消費する選択肢は限られています。既存の発電の方がこれを上回る可能性も十分にあります。%n%n要約すると、核融合は生み出す素材のために進行に必須です。同時に、使うプラズマによっては発電もしてくれます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.desc=Modpackで使える最も高度な原子力技術は核融合です。これは2つの原子が衝突して別の原子に融合し、同時に処理されたプラズマからエネルギーを生み出す現象です。温度の要件が高すぎて、まずまずの効率で原子炉を固体のまま維持できないため、現実では原子炉で行うことは不可能です。しかしGTNHには、より良い素材があります。%n%n最初の核融合炉はLuV後半で建設でき、各Tierで後のTierに進むのに重要な素材が解放されます。その段階では、ユーロピウム、アメリシウム、ニュートロニウム、オガネソンなどの素材のために核融合によるクラフトが重要になるので、後で特定のものに炉を割り当てたくなるでしょう。さらに重要なのは、これらの素材がプラズマとして出てくることで、インゴットやプレートにするには冷却する必要があります。しかしその上、この冷却工程で大量の電力を得られるのです！%n%nここでの通常の発電の工程は、核融合炉にEUを送り込むことです。反応を始めるのに十分なエネルギーが必要で、その後反応は素早く進み、かなりの量のプラズマを出力します。このプラズマはプラズマタービンに送られ、電力と冷却された素材を出力し、さらなるクラフトに使えます。初心者の設備でも、オーバークロック前の炉1基から640,000 EU/tを出力でき、これは時間とともに急速に増えます。ただし、XLタービンを手に入れるまでは、プラズマを素早く消費する選択肢は限られています。既存の発電の方がこれを上回る可能性も十分にあります。%n%n要約すると、核融合は生み出す素材のために進行に必須です。同時に、使うプラズマによっては発電もしてくれます。
 
 # Quest: Building the Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUQ.name=炉の建設
@@ -9026,8 +9026,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWQ.name=ガス注入塔
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWQ.desc=これはLFTRチェーンの最後の構造物で、組立ラインの後にしか作れない唯一のものです。最良のLFTR燃料である燃料3はこの後に解放され、多くの役立つ副産物もここでしか得られないので、稼働中のLFTRがあるならこれを作ることが重要です。%n%n構造自体は蒸留塔と非常に似ていますが、ブロックが異なります。コントローラーが最も高価な部分ですが、最大の障害は組立ラインを持っていることで、その後はそれほど難しくないはずです。複数の塔を持つことを推奨しますが、まずは1つだけ作ることに集中しましょう。%n%n注意: この塔の高さは調整できません。少なくとも45個のスパージタワーケーシングを持つ3x8x3のマルチブロックであることが前提です。
 
 # Quest: Fusion Europium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWg.name=核融合ユウロピウム
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWg.desc=上位の機械の建築素材として非常に重要な化学元素があります。残念ながら、それらの元素の一部は自然に見つけるのが非常に難しいか、まったく見つからず、手作業で作る必要があります。合金でも素材の混合物でもありませんが、原子の混合物にはなり得ます...%n%nユウロピウムは、核融合で、そして核融合でのみ解決できる最初の壁です。鉱石で見つけることもできますが、それを得るための最も複雑な魔術の儀式でさえ、始めるのにユウロピウムが少し必要なので、工程全体を自動化する最も確実な選択肢は核融合によるクラフトです。遅いクラフトですが、炉がすでに建設されていれば高価ではありません。安価な素材、水素とネオジムを入力として使うからです。どちらも進行で広く使われてきたので、この反応を始めるためにそれぞれ数百個を用意するのは問題ないはずです。%n%n大量の入力を集めておくことが重要です。核融合炉はレシピを変えるたびに、クラフトを始めるのに大量のエネルギーが必要な起動期間があります。ユウロピウムの場合、クラフトを始めるのに1億5000万EU、そしてユウロピウムのインゴット1個をクラフトするごとに7,077,888 EUが必要です。これはプラズマとして出てこないので、そこからエネルギーを取り戻すことはできません！さらに、各インゴットのクラフトには14.4秒かかるので、比較的早くユウロピウムを数スタック得られます。この間は発電用のプラズマを生産できないので、この素材をクラフトしている間は、十分な量のEUを蓄えておくか、他の発電設備を裏で稼働させておくのが良い考えです。%n%nユウロピウムがあれば、新しい種類のブール、ウェハー、その他多くのものを作れます！何が解放されたかNEIで確認してください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWg.name=核融合ユーロピウム
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWg.desc=上位の機械の建築素材として非常に重要な化学元素があります。残念ながら、それらの元素の一部は自然に見つけるのが非常に難しいか、まったく見つからず、手作業で作る必要があります。合金でも素材の混合物でもありませんが、原子の混合物にはなり得ます...%n%nユーロピウムは、核融合で、そして核融合でのみ解決できる最初の壁です。鉱石で見つけることもできますが、それを得るための最も複雑な魔術の儀式でさえ、始めるのにユーロピウムが少し必要なので、工程全体を自動化する最も確実な選択肢は核融合によるクラフトです。遅いクラフトですが、炉がすでに建設されていれば高価ではありません。安価な素材、水素とネオジムを入力として使うからです。どちらも進行で広く使われてきたので、この反応を始めるためにそれぞれ数百個を用意するのは問題ないはずです。%n%n大量の入力を集めておくことが重要です。核融合炉はレシピを変えるたびに、クラフトを始めるのに大量のエネルギーが必要な起動期間があります。ユーロピウムの場合、クラフトを始めるのに1億5000万EU、そしてユーロピウムのインゴット1個をクラフトするごとに7,077,888 EUが必要です。これはプラズマとして出てこないので、そこからエネルギーを取り戻すことはできません！さらに、各インゴットのクラフトには14.4秒かかるので、比較的早くユーロピウムを数スタック得られます。この間は発電用のプラズマを生産できないので、この素材をクラフトしている間は、十分な量のEUを蓄えておくか、他の発電設備を裏で稼働させておくのが良い考えです。%n%nユーロピウムがあれば、新しい種類のブール、ウェハー、その他多くのものを作れます！何が解放されたかNEIで確認してください。
 
 # Quest: How Much Power From One Reactor?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.name=炉1基からどれだけの電力が？
@@ -9035,7 +9035,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMWw.desc=完成した核融合炉は、�
 
 # Quest: Optional Tier 1 Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXA.name=任意のTier 1核融合
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXA.desc=オスミウム - ヘリウムとタングステンから。白金ラインからのオスミウムはかなり電力を食い、このレシピでもそれは解決しませんが、少なくともオスミウムのひどい出力速度を乗り越える助けにはなります。タングステンと電力を供給し続けられる限り、ここからより速く得られます。%n%nサンナリウム - ヘリウム＋グロウストーンから。分子変換器のナーフ以降、大量のサンナリウムを得るのに苦労してきたなら、ソーラーパネルなどのためにこれを試してみてください。ただし、UUMを使った光るサンゴの処理を推奨します。%n%nホウ素 - リチウムとヘリウムから。例えばホウケイ酸ガラスのためにまだこれを自動化していないなら、これが1つの方法です。発熱炉床、メガ合金溶鉱炉、その他の大型マルチブロックには大量のガラスが必要になるので、無駄なレシピではありません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXA.desc=オスミウム - ヘリウムとタングステンから。白金ラインからのオスミウムはかなり電力を食い、このレシピでもそれは解決しませんが、少なくともオスミウムのひどい出力速度を乗り越える助けにはなります。タングステンと電力を供給し続けられる限り、ここからより速く得られます。%n%nサナリウム - ヘリウム＋グロウストーンから。分子変換器のナーフ以降、大量のサナリウムを得るのに苦労してきたなら、ソーラーパネルなどのためにこれを試してみてください。ただし、UUMを使った光るサンゴの処理を推奨します。%n%nホウ素 - リチウムとヘリウムから。例えばホウケイ酸ガラスのためにまだこれを自動化していないなら、これが1つの方法です。発熱炉床、メガ合金溶鉱炉、その他の大型マルチブロックには大量のガラスが必要になるので、無駄なレシピではありません。
 
 # Quest: Powering-up Fluid Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXg.name=より強力な加圧水型原子炉
@@ -9139,7 +9139,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMew.desc=NEIから計算したにせよ�
 
 # Quest: Naquadah Reactor For Nuclear Fuels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfA.name=核燃料のためのナクアダ反応炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfA.desc=最も強力な核分裂の発電機は何でしょう？その答えは、大部分において核分裂の発電機ですらありません。答えは大型ナクアダ発電機です。LFTRと同じ原理に従い、新しい処理チェーンを使ってトリウム、ウラン、プルトニウムを非常にエネルギー密度の高い液体燃料に変え、それを非常に長い期間ゆっくり燃やして大量の電力を生み出します。例えばこの炉は、添加剤なしで稼働すると、燃料を1 mBずつ数秒かけて燃やし、デフォルトでは非常にゆっくり燃えるものです。%n%nNEIのレシピを見てみましょう。励起トリウムは2,200 EU/t、励起ウランは12,960 EU/t、励起プルトニウムは32,400 EU/tを出力します。明らかに小さな数値なので、これが最も強力な核分裂の炉であるはずがありません。しかし、このマルチブロックはそれより複雑です！合計で、供給できる入力は4つあります。1つは必須の燃料、もう1つはその燃料からEUを生み出すのに同じく必須の液体空気ですが、残りの2つは任意の添加剤で、燃料の効率と消費速度の両方を高めます。コントローラーのツールチップに、可能なすべての添加剤とそのボーナスが記載されています。%n%nここでの燃料効率とは、燃料は同じ速度で燃やされますが、エネルギー出力がその割合だけ増えることを意味します。2つの最良の選択肢、クライオチウムと原子分離触媒を考えてみましょう。これらは互いに掛け合わされるので、エネルギー出力はNEIに表示されるEU/tの2.75 x 16 = 44倍になります！3つの燃料で最もエネルギーの高い励起プルトニウムは、1,425,600 EU/t、ほぼ3 UVアンペアを与えてくれます。%n%n[note]ただし、このマルチブロックのより一般的な用途はナクアダ燃料です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfA.desc=最も強力な核分裂の発電機は何でしょう？その答えは、大部分において核分裂の発電機ですらありません。答えは大型ナクアダ発電機です。LFTRと同じ原理に従い、新しい処理チェーンを使ってトリウム、ウラン、プルトニウムを非常にエネルギー密度の高い液体燃料に変え、それを非常に長い期間ゆっくり燃やして大量の電力を生み出します。例えばこの炉は、添加剤なしで稼働すると、燃料を1 mBずつ数秒かけて燃やし、デフォルトでは非常にゆっくり燃えるものです。%n%nNEIのレシピを見てみましょう。励起トリウムは2,200 EU/t、励起ウランは12,960 EU/t、励起プルトニウムは32,400 EU/tを出力します。明らかに小さな数値なので、これが最も強力な核分裂の炉であるはずがありません。しかし、このマルチブロックはそれより複雑です！合計で、供給できる入力は4つあります。1つは必須の燃料、もう1つはその燃料からEUを生み出すのに同じく必須の液体空気ですが、残りの2つは任意の添加剤で、燃料の効率と消費速度の両方を高めます。コントローラーのツールチップに、可能なすべての添加剤とそのボーナスが記載されています。%n%nここでの燃料効率とは、燃料は同じ速度で燃やされますが、エネルギー出力がその割合だけ増えることを意味します。2つの最良の選択肢、クリオジウムと原子分離触媒を考えてみましょう。これらは互いに掛け合わされるので、エネルギー出力はNEIに表示されるEU/tの2.75 x 16 = 44倍になります！3つの燃料で最もエネルギーの高い励起プルトニウムは、1,425,600 EU/t、ほぼ3 UVアンペアを与えてくれます。%n%n[note]ただし、このマルチブロックのより一般的な用途はナクアダ燃料です。[/note]
 
 # Quest: Maxed-out LFTR
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfQ.name=最大強化のLFTR
@@ -9147,7 +9147,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfQ.desc=燃料3で稼働するLuVのLFT
 
 # Quest: Radioactivity's Additives
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfg.name=放射能の添加剤
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfg.desc=ナクアダ反応炉はエンドゲームの発電機になる可能性を秘めていますが、それは適切な添加剤を使った場合だけです。これらの添加剤はマルチブロックのEU/t出力を異なる方法で高め、できるだけ早くアップグレードすることが重要です。ただし、ダイナモハッチの最大出力を超えるのは良い考えではありません！%n%n添加剤には2種類あります。冷却剤と燃料ブースターです。冷却剤は燃料効率を高め、つまり燃料消費は同じです。一方ブースターはマルチブロックが燃料を燃やす速度を上げ、同時に出力も増やします。どちらにもエンドゲームの代替品がありますが、ここでは無視します。%n%n冷却剤は3種類ありますが、クライオチウムを使うことによる275%%の効率上昇は無視すべきではありません。自動化するには、ブレイズロッドと雪玉（雪は水から作れます）の自動化された供給源が必要です。そこにレッドストーンと硝石を加えれば完成です。%n%nブースターは選ぶのがより難しいです。セシウムは無視すべきで、ウラン235は魔術を使ってウラン238からほぼ1:1の比率で自動化できますが、これに使える状態でおそらく持っているのはナクアダで、この炉の速度を4倍にします。ただし、それでも遅すぎるなら、代わりに原子分離触媒を自動化して16倍の速度上昇を得られます！これには多くのレシピがあるので、お気に入りを選んでください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfg.desc=ナクアダ反応炉はエンドゲームの発電機になる可能性を秘めていますが、それは適切な添加剤を使った場合だけです。これらの添加剤はマルチブロックのEU/t出力を異なる方法で高め、できるだけ早くアップグレードすることが重要です。ただし、ダイナモハッチの最大出力を超えるのは良い考えではありません！%n%n添加剤には2種類あります。冷却剤と燃料ブースターです。冷却剤は燃料効率を高め、つまり燃料消費は同じです。一方ブースターはマルチブロックが燃料を燃やす速度を上げ、同時に出力も増やします。どちらにもエンドゲームの代替品がありますが、ここでは無視します。%n%n冷却剤は3種類ありますが、クリオジウムを使うことによる275%%の効率上昇は無視すべきではありません。自動化するには、ブレイズロッドと雪玉（雪は水から作れます）の自動化された供給源が必要です。そこにレッドストーンと硝石を加えれば完成です。%n%nブースターは選ぶのがより難しいです。セシウムは無視すべきで、ウラン235は魔術を使ってウラン238からほぼ1:1の比率で自動化できますが、これに使える状態でおそらく持っているのはナクアダで、この炉の速度を4倍にします。ただし、それでも遅すぎるなら、代わりに原子分離触媒を自動化して16倍の速度上昇を得られます！これには多くのレシピがあるので、お気に入りを選んでください。
 
 # Quest: Automation for Fluid Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMfw.name=加圧水型原子炉の自動化
@@ -9167,11 +9167,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgg.desc=§7《§r真空冷却型原子�
 
 # Quest: Duranium and the Beam Crafter
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgw.name=デュラニウムとビームクラフター
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgw.desc=前のクエストでは、デュラニウムをトリタニウムを作るのに使う素材として紹介しました。その理由で必須になりますが、それだけではありません。それを使う別のレシピにビームクラフターのレシピがあり、確率で量子異常を生み出します。%n%nまず、ビームクラフターとは何でしょう？核融合に少し似た動作をするマルチブロックですが、新しい素材を作る目的専用です。単一の粒子同士、または液体に対して衝突させて、電力を消費しながら新しいアイテムを生み出します。詳しい情報は「マルチブロックの目標」にある「Crafting, but with Beams!」のクエストで確認できます。この機械でデュラニウムを使うと量子異常を作れます。これは確率のクラフトですが、異常には特別な性質があります。ブロックを別のブロックに変換するのに使っても消費されないのです。そのため、その目的には1つ手に入れるだけで済みます。%n%nこれは必須でしょうか？ええ、そうです。ゲームのある段階に到達すると、変異型生体はんだと呼ばれる新しい種類のはんだ合金が必要になるかもしれません。これを作るには、アドバンスド・ニチノールを必要とする合金であるボトミウムで作った化学プラントが必要です。そしてそれが、変換に量子異常が必要なブロックの1つです。異常を作る液体の選択肢はデュラニウムだけなので、これにも必須になりますが、ZPMから数Tier先の話です。%n%nさらに、元素複製機などの他のレシピもあります。これは非常に強力な複製機で、その速度と実行できる複製レシピにより自動化を大きく後押ししてくれますが、このレシピで使う量子異常は消費されるので注意してください。1つしか持っていないなら、これには使わないでください。ただし後には、異常を消費する他のレシピ、つまり量子力場変換器のケーシングに出会うので、それまでに生産を自動化しておくことが重要になります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMgw.desc=前のクエストでは、デュラニウムをトリタニウムを作るのに使う素材として紹介しました。その理由で必須になりますが、それだけではありません。それを使う別のレシピにビームクラフターのレシピがあり、確率で量子異常を生み出します。%n%nまず、ビームクラフターとは何でしょう？核融合に少し似た動作をするマルチブロックですが、新しい素材を作る目的専用です。単一の粒子同士、または液体に対して衝突させて、電力を消費しながら新しいアイテムを生み出します。詳しい情報は「マルチブロックの目標」にある「Crafting, but with Beams!」のクエストで確認できます。この機械でデュラニウムを使うと量子異常を作れます。これは確率のクラフトですが、異常には特別な性質があります。ブロックを別のブロックに変換するのに使っても消費されないのです。そのため、その目的には1つ手に入れるだけで済みます。%n%nこれは必須でしょうか？ええ、そうです。ゲームのある段階に到達すると、変異型生体はんだと呼ばれる新しい種類のはんだ合金が必要になるかもしれません。これを作るには、アドバンスド・ニチノールを必要とする合金であるボットミウムで作った化学プラントが必要です。そしてそれが、変換に量子異常が必要なブロックの1つです。異常を作る液体の選択肢はデュラニウムだけなので、これにも必須になりますが、ZPMから数Tier先の話です。%n%nさらに、元素複製機などの他のレシピもあります。これは非常に強力な複製機で、その速度と実行できる複製レシピにより自動化を大きく後押ししてくれますが、このレシピで使う量子異常は消費されるので注意してください。1つしか持っていないなら、これには使わないでください。ただし後には、異常を消費する他のレシピ、つまり量子力場変換器のケーシングに出会うので、それまでに生産を自動化しておくことが重要になります。
 
 # Quest: Reactors are Expensive!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhQ.name=炉は高い！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhQ.desc=最初のT1核融合炉は、このModpackの進行全体を通して乗り越えるべき最大の壁の1つです。その直後にもう1基作る余裕がある可能性は非常に低いので、その1基でいくつかの反応をやりくりする必要があります。%n%n新しい核融合の条件は、クラフトするレシピを切り替えるたびに、EUと時間のコストを払う必要があることです。核融合発電を使っているなら、ユウロピウムやその他の素材の生産は、いつもの発電の合間にまとめて行うべきです。電力を過剰に生産していますか？その場合は、その休止時間を使って役立つ素材を融合できます。%n%nいずれは複数の核融合炉を持って使う余裕ができます。今のところはそうではありません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhQ.desc=最初のT1核融合炉は、このModpackの進行全体を通して乗り越えるべき最大の壁の1つです。その直後にもう1基作る余裕がある可能性は非常に低いので、その1基でいくつかの反応をやりくりする必要があります。%n%n新しい核融合の条件は、クラフトするレシピを切り替えるたびに、EUと時間のコストを払う必要があることです。核融合発電を使っているなら、ユーロピウムやその他の素材の生産は、いつもの発電の合間にまとめて行うべきです。電力を過剰に生産していますか？その場合は、その休止時間を使って役立つ素材を融合できます。%n%nいずれは複数の核融合炉を持って使う余裕ができます。今のところはそうではありません。
 
 # Quest: Establishment of Fusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMhg.name=核融合の確立
@@ -9208,7 +9208,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1g.desc=ここまで本当に長い道�
 
 # Quest: H8N4C2O4 (Green) Rocket Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAkw.name=§2§lH8N4C2O4（緑）ロケット燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAkw.desc=四酸化二窒素と1,1-ジメチルヒドラジンをローレニウム（Tier 7）の化学プラントで組み合わせて、緑のロケット燃料を作りましょう。%n%nこれが最後のロケット燃料です。これがあればどこへでも行けます。もちろん、適切なロケットがあれば、ですが。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAkw.desc=四酸化二窒素と1,1-ジメチルヒドラジンをラウレニウム（Tier 7）の化学プラントで組み合わせて、緑のロケット燃料を作りましょう。%n%nこれが最後のロケット燃料です。これがあればどこへでも行けます。もちろん、適切なロケットがあれば、ですが。
 
 # Quest: Load and Unload the Rocket
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAzA.name=ロケットの積み込みと荷下ろし
@@ -9220,7 +9220,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAzQ.desc=鉱石を取りに行くため�
 
 # Quest: Dire Crafting Table
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADKQ.name=ダイア作業台
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADKQ.desc=Avaritiaの9x9のダイア作業台は...もうロケットを作るのには使われません :(。でも、ソーラーや運動発電機などが欲しいなら、まだ作れます。まず、二重圧縮作業台を作るために作業台81個、いくつかのHVの部品、ウェハー、クリスタルマトリックスが必要です。そう、ネザースターもそれだけ必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADKQ.desc=Avaritiaの9x9のダイア作業台は...もうロケットを作るのには使われません :(。でも、ソーラーや運動発電機などが欲しいなら、まだ作れます。まず、二重圧縮作業台を作るために作業台81個、いくつかのHVの部品、ウェハー、クリスタルマトリクスが必要です。そう、ネザースターもそれだけ必要です。
 
 # Quest: Rocket Tier 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADKg.name=ロケット Tier 1
@@ -9644,7 +9644,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhg.desc=ナフタレンを作るには�
 
 # Quest: Serious Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.name=§9§l本格的なアップグレード
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=「ねえ、紫のやつはそんなに大変じゃなかったし、緑も作ってみない？」と思ったなら、まず、専門家の助けが必要かもしれません。次に、必要なケーシングを作るにはZPMにいる必要があります。以上です。部品にはZPMのABSが必要なので、ZPMのエネルギーハッチを作ったら戻ってきてください。%n%nほとんどは自分で分かるでしょうが、一部の素材はABSで作り、固め、粉砕してから、別のABSのレシピで使う必要があることを覚えておいてください。ここでの例は、ラフィウム化合物用のハステロイNと、ローレニウム用のレニウムです。レニウム自体は非標準のABSのレシピで作ります。ジスプロシウムも必要で、それには希土類(III)を作るか、トキシック・エバーグレーズに行く必要があります。イッテルビウムには、やはりエバーグレーズに行かない限り、希土類(II)か希土類(III)のどちらかも必要です。[warn]エバーグレーズの鉱脈は希少なため、見つけるのが非常に難しいかもしれません。[/warn]GT++の粉砕と泡浮選を試す気があるなら、鉄礬柘榴石（アルマンディン）の鉱石からイッテルビウムを得ることもできます。%n%n楽しんでください！%n%n[note]ほぼ確実にこれ以上必要になりますが、正確な量はいつも通りハッチとバス次第です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=「ねえ、紫のやつはそんなに大変じゃなかったし、緑も作ってみない？」と思ったなら、まず、専門家の助けが必要かもしれません。次に、必要なケーシングを作るにはZPMにいる必要があります。以上です。部品にはZPMのABSが必要なので、ZPMのエネルギーハッチを作ったら戻ってきてください。%n%nほとんどは自分で分かるでしょうが、一部の素材はABSで作り、固め、粉砕してから、別のABSのレシピで使う必要があることを覚えておいてください。ここでの例は、ラフィウム化合物用のハステロイNと、ラウレニウム用のレニウムです。レニウム自体は非標準のABSのレシピで作ります。ジスプロシウムも必要で、それには希土類(III)を作るか、トキシック・エバーグレーズに行く必要があります。イッテルビウムには、やはりエバーグレーズに行かない限り、希土類(II)か希土類(III)のどちらかも必要です。[warn]エバーグレーズの鉱脈は希少なため、見つけるのが非常に難しいかもしれません。[/warn]GT++の粉砕と泡浮選を試す気があるなら、鉄礬柘榴石（アルマンディン）の鉱石からイッテルビウムを得ることもできます。%n%n楽しんでください！%n%n[note]ほぼ確実にこれ以上必要になりますが、正確な量はいつも通りハッチとバス次第です。[/note]
 
 # Quest: Tier 7 Control Computer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjg.name=Tier 7 制御コンピューター
@@ -9906,7 +9906,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG0g.desc=マイクロチップは作る�
 
 # Quest: Your First Computer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG0w.name=最初のコンピューター
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG0w.desc=先ほど入手した電力変換器をケーブルの近くに置き（望むならRFで給電してもいいです）、ワイヤーカッターで接続します。次に変換器のそばにコンピューターケースを置けば、技術の魔法によってコンピューターケースに給電されます！ハードドライブ、メモリ、グラフィックカードを中に入れ、コンピューターの隣にディスクドライブを置いてOSのディスクを入れます。作ったBIOSをケースに入れて、電源を入れましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG0w.desc=先ほど入手した電力変換器をケーブルの近くに置き（望むならRFで給電してもいいです）、ワイヤーカッターで接続します。次に変換器のそばにコンピューターケースを置けば、技術の魔法によってコンピューターケースに給電されます！ハードドライブ、メモリー、グラフィックカードを中に入れ、コンピューターの隣にディスクドライブを置いてOSのディスクを入れます。作ったBIOSをケースに入れて、電源を入れましょう。
 
 # Quest: Arithmetic Logic Circuits
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG1A.name=算術論理回路
@@ -9918,7 +9918,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG1Q.desc=カードベースは思った�
 
 # Quest: Short Term Memory
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG1g.name=短期記憶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG1g.desc=もっとRAMを手に入れなきゃ。%n%nメモリ、つまりRAMは、本質的にプログラムから素早くアクセスできるコンピューター上の一時的なデータの保管場所です。%n%nだからRapid Access Memory（高速アクセスメモリ）という名前なのです。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG1g.desc=もっとRAMを手に入れなきゃ。%n%nメモリー、つまりRAMは、本質的にプログラムから素早くアクセスできるコンピューター上の一時的なデータの保管場所です。%n%nだからRapid Access Memory（高速アクセスメモリー）という名前なのです。
 
 # Quest: Woah, Rad Graphics!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG1w.name=うわ、すごいグラフィック！
@@ -9934,7 +9934,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG2Q.desc=「表に出ろ（キャッシ�
 
 # Quest: Computer Case
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG2g.name=コンピューターケース
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG2g.desc=100パーセント防水。%n%nコンピューターケースは本質的にすべてのコンピューター部品のハブです。コンピューターを動かすには、少なくともメモリ2枚、BIOS ROM、CPU、ハードドライブが必要です。%n%n電力変換器を使えばGregTechの電力網から給電でき、フロッピードライブを使えばOSをハードドライブにインストールできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG2g.desc=100パーセント防水。%n%nコンピューターケースは本質的にすべてのコンピューター部品のハブです。コンピューターを動かすには、少なくともメモリー2枚、BIOS ROM、CPU、ハードドライブが必要です。%n%n電力変換器を使えばGregTechの電力網から給電でき、フロッピードライブを使えばOSをハードドライブにインストールできます。
 
 # Quest: My Little Scrench
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG2w.name=マイ・リトル・スクレンチ
@@ -9989,7 +9989,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=Tier 1ワイヤレスネット�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=ビットコイン12枚でTier 1ワイヤレスネットワークカードを売ってあげましょう。
 
 # Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=Tier 1メモリを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=Tier 1メモリーを購入
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=ビットコイン4枚でTier 1メモリチップ2枚を売ってあげましょう。
 
 # Quest: Purchase Tier 1 Graphics Card
@@ -10296,7 +10296,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAuA.desc=拠点全体からApplied Energ
 
 # Quest: Basic Terminals
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAuQ.name=基本のターミナル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAuQ.desc=MEターミナルは、MEネットワークのネットワーク化されたストレージにアクセスできるインターフェースです。並べ替えと検索、ビューセルを使ったフィルタリングができます。ターミナルに液体を入れたり取り出したりする場合は、液体の保存容器でクリックするときにCtrlキーを押してください。%n%nMEクラフティングターミナルはMEターミナルの上位版で、MEネットワークのネットワーク化されたストレージにアクセスできるクラフトグリッドが統合されています。%n%nMEインターフェースターミナルは、ネットワーク上のすべてのインターフェースのパターンスロットに遠隔でアクセスでき、どの種類の機械に付いているかで分けられています。ターミナルには機械の種類が表示されますが、インスクライバーか金床でMEインターフェースに名前を付ければ、MEインターフェースターミナルに表示される名前を変えられます。エンダーチェストを使って他の場所にものを送って処理することが多いなら、混乱を減らすのに役立つかもしれません。特定の装置を検索することもできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAuQ.desc=MEターミナルは、MEネットワークのネットワーク化されたストレージにアクセスできるインターフェースです。並べ替えと検索、ビューセルを使ったフィルタリングができます。ターミナルに液体を入れたり取り出したりする場合は、液体の保存容器でクリックするときにCtrlキーを押してください。%n%nMEクラフトターミナルはMEターミナルの上位版で、MEネットワークのネットワーク化されたストレージにアクセスできるクラフトグリッドが統合されています。%n%nMEインターフェースターミナルは、ネットワーク上のすべてのインターフェースのパターンスロットに遠隔でアクセスでき、どの種類の機械に付いているかで分けられています。ターミナルには機械の種類が表示されますが、インスクライバーか金床でMEインターフェースに名前を付ければ、MEインターフェースターミナルに表示される名前を変えられます。エンダーチェストを使って他の場所にものを送って処理することが多いなら、混乱を減らすのに役立つかもしれません。特定の装置を検索することもできます。
 
 # Quest: Bundled AE Channels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAyw.name=束ねたAEチャンネル
@@ -10472,7 +10472,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLw.desc=自動クラフトを行うた�
 
 # Quest: Pattern Terminal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFMA.name=パターンターミナル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFMA.desc=空のパターンをエンコード済みのパターンにエンコードするために設計された、MEクラフティングターミナルの特化版です。%n%n他のターミナルと同様にネットワークの中身を閲覧できますが、パターンを設計するエリアもあります。パターンのエンコードには2つのモードがあります。クラフトパターンと処理パターンです。処理パターンは、かまどやその他の機械など、標準のクラフトレシピを使わない機械で使うために設計されています。モードを選ぶには、インターフェースの右にあるボタンをクリックします。標準の作業台が表示されているときはクラフトパターンを、かまどが表示されているときは処理パターンを作ります。%n%nクラフトパターン（「Crafts...」）では、標準の3x3のクラフトグリッドで入力のクラフト素材を指定し、出力の素材は自動的に決まります。%n%n処理パターン（「Creates...」）では、インターフェースにアイテムのスタックを置いて、数量を含む入力素材と出力素材を指定します。処理の操作が成功するとは限らない場合（一部の機械の副産物など）、処理パターンとして正しく機能しません。%n%nクラフトパターンを設計するとき、アイテムをクラフトするのに必要な素材があれば、出力をクリックしてクラフトしたアイテムを取り出せます。%n%n[warn]鉱石辞書の置換をうっかり有効にしないよう注意してください。めったに使われず、99%%の場合は無効のままにしておきます。[/warn]%n%n[note]アイテム、液体、エッセンシアでまったく同じように機能します。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFMA.desc=空のパターンをエンコード済みのパターンにエンコードするために設計された、MEクラフトターミナルの特化版です。%n%n他のターミナルと同様にネットワークの中身を閲覧できますが、パターンを設計するエリアもあります。パターンのエンコードには2つのモードがあります。クラフトパターンと処理パターンです。処理パターンは、かまどやその他の機械など、標準のクラフトレシピを使わない機械で使うために設計されています。モードを選ぶには、インターフェースの右にあるボタンをクリックします。標準の作業台が表示されているときはクラフトパターンを、かまどが表示されているときは処理パターンを作ります。%n%nクラフトパターン（「Crafts...」）では、標準の3x3のクラフトグリッドで入力のクラフト素材を指定し、出力の素材は自動的に決まります。%n%n処理パターン（「Creates...」）では、インターフェースにアイテムのスタックを置いて、数量を含む入力素材と出力素材を指定します。処理の操作が成功するとは限らない場合（一部の機械の副産物など）、処理パターンとして正しく機能しません。%n%nクラフトパターンを設計するとき、アイテムをクラフトするのに必要な素材があれば、出力をクリックしてクラフトしたアイテムを取り出せます。%n%n[warn]鉱石辞書の置換をうっかり有効にしないよう注意してください。めったに使われず、99%%の場合は無効のままにしておきます。[/warn]%n%n[note]アイテム、液体、エッセンシアでまったく同じように機能します。[/note]
 
 # Quest: ME in Your Cleanroom
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFMQ.name=MEネットをクリーンルームで
@@ -10516,7 +10516,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0g.desc=蒸留器（アレンビック�
 
 # Quest: Centi-vis in your network
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.name=ネットワーク内のセンチVis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.desc=この装置を使うと、Visリレーの中身（CV）を、別のVisリレー、秘術組立機、または秘術クラフティングターミナルに転送できます。いずれにせよ、装置の上にリレーを置き（CVを送り込み）、メモリーカードを使って2つ目の装置にリンクします。別のVisリレー・インターフェースに送るなら、当然反対側にも別のVisリレーが必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ0w.desc=この装置を使うと、Visリレーの中身（CV）を、別のVisリレー、秘術組立機、または秘術クラフトターミナルに転送できます。いずれにせよ、装置の上にリレーを置き（CVを送り込み）、メモリーカードを使って2つ目の装置にリンクします。別のVisリレー・インターフェースに送るなら、当然反対側にも別のVisリレーが必要です。
 
 # Quest: Storing Essentia in Jars? Why, again?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1A.name=エッセンシアを瓶に保管？また何で？
@@ -10524,7 +10524,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1A.desc=どうやらこれを虚無／�
 
 # Quest: Magic Terminals
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1Q.name=魔法のターミナル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1Q.desc=秘術クラフティングターミナルは、秘術作業台のターミナル版です。ワンドに加えて、Vis割引の装備一式をインベントリに保持できます。ネットワークを通じてVisリレーをリンクして、ワンドを再充電することもできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1Q.desc=秘術クラフトターミナルは、秘術作業台のターミナル版です。ワンドに加えて、Vis割引の装備一式をインベントリに保持できます。ネットワークを通じてVisリレーをリンクして、ワンドを再充電することもできます。
 
 # Quest: Illuminated Panels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ1w.name=発光パネル
@@ -10592,7 +10592,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8A.desc=MEトグルバスを使うと�
 
 # Quest: Providing Essentia on Demand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8Q.name=オンデマンドでエッセンシアを供給
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8Q.desc=エッセンシアプロバイダーとインフュージョンプロバイダーはどちらも基本的に同じことをします。クラフトのためにエッセンシアを要求する装置にエッセンシアを送ります。%n%nエッセンシアプロバイダーは装置の隣にある必要があり、主にタウマトリウム用です。実質的に魔法のMEインターフェースなので、蒸留器や高度錬金炉の隣でエッセンシアインポートバスの代わりに使うこともできます。%n%nインフュージョンプロバイダーは、ルーン行列（注入）や過剰エンチャント台のように、空気を通してエッセンシアを引き込む装置用です。装置の隣にある必要はありません。%n%nどちらも当然、機能するには要求するエッセンシアにネットワークからアクセスできる必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8Q.desc=エッセンシアプロバイダーとインフュージョンプロバイダーはどちらも基本的に同じことをします。クラフトのためにエッセンシアを要求する装置にエッセンシアを送ります。%n%nエッセンシアプロバイダーは装置の隣にある必要があり、主にソーマトリウム用です。実質的に魔法のMEインターフェースなので、蒸留器や高度錬金炉の隣でエッセンシアインポートバスの代わりに使うこともできます。%n%nインフュージョンプロバイダーは、ルーン行列（注入）や過剰エンチャント台のように、空気を通してエッセンシアを引き込む装置用です。装置の隣にある必要はありません。%n%nどちらも当然、機能するには要求するエッセンシアにネットワークからアクセスできる必要があります。
 
 # Quest: Ordering Essentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8g.name=エッセンシアを注文する
@@ -10608,7 +10608,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9A.desc=特に役立つわけではな�
 
 # Quest: Magical Minions
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.name=魔法の手下たち
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=ワイヤレス・ゴーレムバックパックを使うと、アクセスポイントに十分近ければ、ゴーレムをネットワークに接続できます。詳しくはタウモノミコンを参照してください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ9Q.desc=ワイヤレス・ゴーレムバックパックを使うと、アクセスポイントに十分近ければ、ゴーレムをネットワークに接続できます。詳しくはソーモノミコンを参照してください。
 
 # Quest: AE Tier 3 Item Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJnw.name=AE Tier 3 アイテムストレージ
@@ -10864,7 +10864,7 @@ betterquesting.quest.QHyLarPvSnCb30EbaBQdaw.desc=1kと同じです。
 
 # Quest: Yet Another Singularity?!?!
 betterquesting.quest.SDGKHP7fQx-c3gUBv4DwuQ.name=またまた特異点？！？！
-betterquesting.quest.SDGKHP7fQx-c3gUBv4DwuQ.desc=1000京の1億倍のチェストを注文したいと思って、クラフティングストレージが足りないことに気づいたことはありませんか？%n%nさて、こちらが解決策です。GTNH社（社名未定）の善良な人々が提供します。%n%n§cシンギュラリティ・クラフティングストレージ§rのストレージは9,223,372,036,854,775,807バイトで、数字が読めない人のために言うと、たくさんです。%n%n1つ作るのを楽しんでください :) そのためにはカオスガーディアンを何体か倒す必要があります。
+betterquesting.quest.SDGKHP7fQx-c3gUBv4DwuQ.desc=1000京の1億倍のチェストを注文したいと思って、クラフティングストレージが足りないことに気づいたことはありませんか？%n%nさて、こちらが解決策です。GTNH社（社名未定）の善良な人々が提供します。%n%n§cシンギュラリティ・クラフティングストレージ§rのストレージは9,223,372,036,854,775,807バイトで、数字が読めない人のために言うと、たくさんです。%n%n1つ作るのを楽しんでください :) そのためにはカオス・ガーディアンを何体か倒す必要があります。
 
 # Quest: Cards for AE2 Nerds!
 betterquesting.quest.TP2PEGHQRnGKgKYFziEjrg.name=AE2オタクのためのカード！
@@ -10928,7 +10928,7 @@ betterquesting.quest.n7bXGuetSf2NltGy5xk4IA.desc=アイテムにアクセスす�
 
 # Quest: Optimizing Patterns in Late Game!
 betterquesting.quest.opVg0YQ3RCiBbG62PozSLQ.name=終盤でのパターン最適化！
-betterquesting.quest.opVg0YQ3RCiBbG62PozSLQ.desc=AEシステムで注文するときに§6Optimize Patterns§rというボタンをもう見たことがあるでしょう。今こそそれを活用する時です！%n%nこの機能を解放するには、AEシステムにパターン最適化マトリックスのブロックを追加するだけです（1つだけで構いません）。%n%n§l# 何をするの？%n§r%nこの機能を使うと、大量に必要なパターンを倍増させられます。%n%n1. 大きな注文を計算した後、§6Optimize Patterns§rをクリックすると、新しいウィンドウが表示されます。%n2. そこで、1つのパターンをどれだけ注文したいか（最大ステップ数）を指定します。1000か100にすることを推奨します。[warn]パターンを最適化しすぎると待ち時間が長くなる可能性があることを忘れずに[/warn]。この時点で、個別のパターンをクリックして最適化から除外することもできますが、不要なインターフェースのボタンを切り替えてすでに除外しているなら、不要なパターンはないはずです。%n§%n%n3. §6Optimize§rをクリックすれば完了です！もう一度注文してみて、パターンのステップの変化を確認しましょう%n%nすべての変更は[warn]永続的で、自動的には元に戻せません[/warn]。なので、次のような不要なインターフェースをすべて除外していることを確認してください（§6Allow Pattern Optimization§rボタンが§7灰色§r）:%n- 単一の組立ラインのインターフェース%n- エクストリーム・クラフティングのインターフェース%n- そして反対側に（ほぼ）無限のバッファ（無限チェスト／ストレージセル）がないすべてのインターフェース%nパターンは2のべき乗でしか倍増されないので、AALのパターンは安全なはずです。%n%n[note]最大注文ステップについてまだ混乱しているなら、例を挙げます:%nEOHを注文すると、UHV超伝導体を1,000,008個クラフトする必要があると計算されます（41667ステップ、パターンはUHV SC 24個）。そこでパターンを最適化して最大1000ステップにしたいと指定すると、その目標を達成するためにパターンを64倍にします（41667 / 64 ~= 652 で、1000以下）。最適化をクリックすると、UHV SCのパターンは今度は1536個のUHV SCを出力するようになります（以前は24個）。[/note]
+betterquesting.quest.opVg0YQ3RCiBbG62PozSLQ.desc=AEシステムで注文するときに§6Optimize Patterns§rというボタンをもう見たことがあるでしょう。今こそそれを活用する時です！%n%nこの機能を解放するには、AEシステムにパターン最適化マトリクスのブロックを追加するだけです（1つだけで構いません）。%n%n§l# 何をするの？%n§r%nこの機能を使うと、大量に必要なパターンを倍増させられます。%n%n1. 大きな注文を計算した後、§6Optimize Patterns§rをクリックすると、新しいウィンドウが表示されます。%n2. そこで、1つのパターンをどれだけ注文したいか（最大ステップ数）を指定します。1000か100にすることを推奨します。[warn]パターンを最適化しすぎると待ち時間が長くなる可能性があることを忘れずに[/warn]。この時点で、個別のパターンをクリックして最適化から除外することもできますが、不要なインターフェースのボタンを切り替えてすでに除外しているなら、不要なパターンはないはずです。%n§%n%n3. §6Optimize§rをクリックすれば完了です！もう一度注文してみて、パターンのステップの変化を確認しましょう%n%nすべての変更は[warn]永続的で、自動的には元に戻せません[/warn]。なので、次のような不要なインターフェースをすべて除外していることを確認してください（§6Allow Pattern Optimization§rボタンが§7灰色§r）:%n- 単一の組立ラインのインターフェース%n- エクストリーム・クラフティングのインターフェース%n- そして反対側に（ほぼ）無限のバッファ（無限チェスト／ストレージセル）がないすべてのインターフェース%nパターンは2のべき乗でしか倍増されないので、AALのパターンは安全なはずです。%n%n[note]最大注文ステップについてまだ混乱しているなら、例を挙げます:%nEOHを注文すると、UHV超伝導体を1,000,008個クラフトする必要があると計算されます（41667ステップ、パターンはUHV SC 24個）。そこでパターンを最適化して最大1000ステップにしたいと指定すると、その目標を達成するためにパターンを64倍にします（41667 / 64 ~= 652 で、1000以下）。最適化をクリックすると、UHV SCのパターンは今度は1536個のUHV SCを出力するようになります（以前は24個）。[/note]
 
 # Quest: Oceans in a Bottle
 betterquesting.quest.pDcGv1OwTsueRoVXFZ6wHw.name=瓶の中の海
@@ -11989,16 +11989,16 @@ betterquesting.quest.V3flGsmJS0KdoLi63cw0lw.name=トリニウム
 betterquesting.quest.V3flGsmJS0KdoLi63cw0lw.desc=トリニウムのミツバチを使うと、トリニウムを得られます。%n%n[note]トリニウムという名前の惑星はありませんが、このミツバチはそれでも非常に役立つZPMの素材を提供してくれます。[/note]
 
 # Quest: Sunnarium
-betterquesting.quest.VoQgq6UvTZmo3tpUIZs4Rg.name=サンナリウム
-betterquesting.quest.VoQgq6UvTZmo3tpUIZs4Rg.desc=このミツバチは親の種より多くのグロウストーンを生産するだけでなく、サンナリウムも生産できます。ただし、これには技術的な進歩が必要です。このミツバチを交配するには、その下に超伝導コイルブロックを置く必要があります。
+betterquesting.quest.VoQgq6UvTZmo3tpUIZs4Rg.name=サナリウム
+betterquesting.quest.VoQgq6UvTZmo3tpUIZs4Rg.desc=このミツバチは親の種より多くのグロウストーンを生産するだけでなく、サナリウムも生産できます。ただし、これには技術的な進歩が必要です。このミツバチを交配するには、その下に超伝導コイルブロックを置く必要があります。
 
 # Quest: Kevlar
 betterquesting.quest.YHh-tuXHSCOng60JAB-u-w.name=ケブラー
 betterquesting.quest.YHh-tuXHSCOng60JAB-u-w.desc=ついに、ミツバチの進化の最上位Tierに到達しました！%n%nケブラーはUVからUMVまで非常に役立つ素材です。%n%n[note]このミツバチを使うと、通常ケブラーを生産するのに必要な多くの処理ステップを飛ばせます。[/note]
 
 # Quest: Pyrotheum
-betterquesting.quest.YVlqGPZBS8qCkkHlu1BDpg.name=パイロチウム
-betterquesting.quest.YVlqGPZBS8qCkkHlu1BDpg.desc=ヴォルカヌスの癒えることのない渇きを満たすには、燃え盛るパイロチウムが大量に必要です。このミツバチはパイロチウムの粉を直接生産するので、（もちろん交配チェーンのこの時点に到達した後で）液体抽出するだけです。%n%nエネルギーとレッドストーンのミツバチから交配します。条件にはうるさくなく、地獄のような温度だけが必要です。やった！
+betterquesting.quest.YVlqGPZBS8qCkkHlu1BDpg.name=パイロジウム
+betterquesting.quest.YVlqGPZBS8qCkkHlu1BDpg.desc=ヴォルカナスの癒えることのない渇きを満たすには、燃え盛るパイロジウムが大量に必要です。このミツバチはパイロジウムの粉を直接生産するので、（もちろん交配チェーンのこの時点に到達した後で）液体抽出するだけです。%n%nエネルギーとレッドストーンのミツバチから交配します。条件にはうるさくなく、地獄のような温度だけが必要です。やった！
 
 # Quest: Oriharukon
 betterquesting.quest.ZViN0XrYRwmXV0P60dODWg.name=オリハルコン
@@ -12022,7 +12022,7 @@ betterquesting.quest.csd4ls5qRbSctFw65k9juw.desc=バーナードF - Press F（�
 
 # Quest: Gold
 betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.name=金
-betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=金を手に入れる方法は山ほどありますが、熱心な養蜂家のためにもう1つどうぞ。この交配チェーンはいずれサンナリウムに到達できるようにしてくれます。金のブロックと暑い温度のバイオームが必要です。銅と鉛から交配します。
+betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=金を手に入れる方法は山ほどありますが、熱心な養蜂家のためにもう1つどうぞ。この交配チェーンはいずれサナリウムに到達できるようにしてくれます。金のブロックと暑い温度のバイオームが必要です。銅と鉛から交配します。
 
 # Quest: Pluto
 betterquesting.quest.m6IZ4sQnQrekZK6pkb5dOg.name=冥王星
@@ -12042,7 +12042,7 @@ betterquesting.quest.oofRxeE1QBSGyew83metLg.desc=このミツバチを手に入�
 
 # Quest: Lapotron
 betterquesting.quest.rKrpOyRHRvSF7TeFSskG_A.name=ラポトロン
-betterquesting.quest.rKrpOyRHRvSF7TeFSskG_A.desc=この見事な品種のミツバチは、無限のラピス、エナジウム、ラポトロンの粉など、山ほどの役立つ資源を生産します。ただし、交配に関しては少し好みがうるさく、親としてエナジウムとラピスのミツバチが必要で、工程は月の氷のような温度の下で行う必要があります。
+betterquesting.quest.rKrpOyRHRvSF7TeFSskG_A.desc=この見事な品種のミツバチは、無限のラピス、エネルジウム、ラポトロンの粉など、山ほどの役立つ資源を生産します。ただし、交配に関しては少し好みがうるさく、親としてエネルジウムとラピスのミツバチが必要で、工程は月の氷のような温度の下で行う必要があります。
 
 # Quest: Jupiter
 betterquesting.quest.riyWivmcQDypqdGXh3ZRbQ.name=木星
@@ -12111,7 +12111,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJMw.desc=バイオームコンパスは�
 
 # Quest: Visit the (Enchanted) Laboratory Island
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNA.name=（魔法の）研究所の島を訪れよう
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNA.desc=研究所はエンダーメイジたちがジ・エンドの魔法のアイテムを実験するのに使う大きな構造物で、HEEのコンパスで見つかる魔法のバイオームにもあります。%n%n戦利品の入った通常のチェストもあります。他のいくつかのアイテムに加えて、黒曜石の欠片やオーリシオンが入っていることがあります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNA.desc=研究所はエンダーメイジたちがジ・エンドの魔法のアイテムを実験するのに使う大きな構造物で、HEEのコンパスで見つかる魔法のバイオームにもあります。%n%n戦利品の入った通常のチェストもあります。他のいくつかのアイテムに加えて、黒曜石の欠片やオウリシオンが入っていることがあります。
 
 # Quest: Energy Clusters and the Energy Wand
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJNQ.name=エネルギークラスターとエネルギーの杖
@@ -12432,7 +12432,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.desc=§7《§rシルキージュエ�
 
 # Quest: Blub Blub Blub.....
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.name=ブクブクブク.....
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=醸造台は、暗視、治癒、採掘速度上昇、跳躍などのさまざまなポーションを醸造するのに本当に重要です。毒のポーションやスプラッシュポーションも作れます。醸造機を作るのにも必要になります。%n%n基本のワンドで、ついに作れるようになりました。レシピはタウモノミコンのGTNHのページにあります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=醸造台は、暗視、治癒、採掘速度上昇、跳躍などのさまざまなポーションを醸造するのに本当に重要です。毒のポーションやスプラッシュポーションも作れます。醸造機を作るのにも必要になります。%n%n基本のワンドで、ついに作れるようになりました。レシピはソーモノミコンのGTNHのページにあります。
 
 # Quest: Ironwood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhg.name=魔法の金属 - 樹鉄
@@ -12460,7 +12460,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFWQ.desc=Thaumcraftの染み込んだ石
 
 # Quest: Just Tell Me What to Scan Already!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.name=結局何をスキャンすればいいか教えてくれ！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=どのアイテムにどの相が付いているのか、勘で探るのは面倒ではありませんか？さっさと作業に取り掛かりたいですか？それなら、以下のものをスキャンしてください。最初のセットは順番通りにスキャンする必要があります。もしうまくいかないものがあれば、先に別のものをスキャンしてみてください（特に3つ目のセット）。%n%n§7《§rじょうろ§7／Watering Can》§r%n松明%n石炭%n草ブロック%nトラップドア%nチェスト%nガラスブロック%n§7《§r漂白粘土ブロック§7／Bleached Bone Block》§r%nニワトリ%nソウルサンド%n紙%n腐った肉%n小麦%n火打石%n黒曜石%n%n§7《§r灰雲§7／Ash Cloud》§r%n任意の染料%n羊毛%nクモの目%n雪玉%nミルク入りバケツ%nバニラのクワ%nバニラのツルハシ%n矢%nバニラの防具%n§7《§r水銀§7／Quicksilver》§r%nフェンスゲート%n鉄のナゲット%n金%nゾンビの脳みそ%nエンダーパール%nスライムボール%n任意の汚染されたもの ※大釜を溢れさせて液体フラックスを作るとスライムを生成できます(拠点内では行わないでください)。%n§7《§rウィスプ§7／Wisp》§rから得られる§7《§r天上のエッセンス§7／Ethereal Essence》§r(任意の相)%n%n§7《§rオブジナイトインゴット§7／Obzinite Ingot》§r%n§7《§rプラチナ金属粉末§7／Platinum Metallic Powder》§r%n§7《§r細い銅ワイヤー§7／Fine Copper Wire》§r%n§7《§r磁鉄鉱の粉§7／Magnetite Dust》§r%n§7《§rトリウムの粉§7／Thorium Dust》§r%nブタ%nネザーラック%n金の防具%nベッド%nリード%nガストの涙%n時計%n§7《§rクリスタルマトリックスインゴット§7／Crystal Matrix Ingot》§r%n%n最後の5つの相は基本的に相の合成か、それらを含むノードの作成によって入手します。以下の組み合わせで合成できます。%n%nCognito + Ordo%nCognito + Vitium%nVacuos + Motus%nLux + Primordium%nHumanus + Iter%n%n上記のリストは相の解放用であり、一部の研究の解放にはネザーポータルなどをスキャンする必要があるかもしれません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFtQ.desc=どのアイテムにどの相が付いているのか、勘で探るのは面倒ではありませんか？さっさと作業に取り掛かりたいですか？それなら、以下のものをスキャンしてください。最初のセットは順番通りにスキャンする必要があります。もしうまくいかないものがあれば、先に別のものをスキャンしてみてください（特に3つ目のセット）。%n%n§7《§rじょうろ§7／Watering Can》§r%n松明%n石炭%n草ブロック%nトラップドア%nチェスト%nガラスブロック%n§7《§r漂白粘土ブロック§7／Bleached Bone Block》§r%nニワトリ%nソウルサンド%n紙%n腐った肉%n小麦%n火打石%n黒曜石%n%n§7《§r灰雲§7／Ash Cloud》§r%n任意の染料%n羊毛%nクモの目%n雪玉%nミルク入りバケツ%nバニラのクワ%nバニラのツルハシ%n矢%nバニラの防具%n§7《§r水銀§7／Quicksilver》§r%nフェンスゲート%n鉄のナゲット%n金%nゾンビの脳みそ%nエンダーパール%nスライムボール%n任意の汚染されたもの ※大釜を溢れさせて液体フラックスを作るとスライムを生成できます(拠点内では行わないでください)。%n§7《§rウィスプ§7／Wisp》§rから得られる§7《§r天上のエッセンス§7／Ethereal Essence》§r(任意の相)%n%n§7《§rオブジナイトインゴット§7／Obzinite Ingot》§r%n§7《§rプラチナ金属粉末§7／Platinum Metallic Powder》§r%n§7《§r細い銅ワイヤー§7／Fine Copper Wire》§r%n§7《§r磁鉄鉱の粉§7／Magnetite Dust》§r%n§7《§rトリウムの粉§7／Thorium Dust》§r%nブタ%nネザーラック%n金の防具%nベッド%nリード%nガストの涙%n時計%n§7《§rクリスタルマトリクスインゴット§7／Crystal Matrix Ingot》§r%n%n最後の5つの相は基本的に相の合成か、それらを含むノードの作成によって入手します。以下の組み合わせで合成できます。%n%nCognito + Ordo%nCognito + Vitium%nVacuos + Motus%nLux + Primordium%nHumanus + Iter%n%n上記のリストは相の解放用であり、一部の研究の解放にはネザーポータルなどをスキャンする必要があるかもしれません。
 
 # Quest: Warp Warnings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8g.name=歪み警報
@@ -12508,7 +12508,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.desc=新しい杖があれば、§7�
 
 # Quest: Infinite Bats! Wait, What??
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.name=無限のコウモリ！待って、何？？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.desc=世界を歪める活動に引き寄せられた何千匹ものコウモリの絶え間ないキーキー音にうんざりしていませんか？この便利な装置を使って、それらを中央の場所に引き寄せ、そこで...処分しましょう。コーポリアル・アトラクターはMobを引き寄せるか遠ざけるよう設定でき、与えたレッドストーンの強さを2で割った値が範囲になります。%n%nソウルモールドを使うと、アトラクターが引き寄せたり遠ざけたりするMobをフィルタリングできます。これで自動化のアイデアが湧くでしょう...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.desc=世界を歪める活動に引き寄せられた何千匹ものコウモリの絶え間ないキーキー音にうんざりしていませんか？この便利な装置を使って、それらを中央の場所に引き寄せ、そこで...処分しましょう。コーポラル・アトラクターはMobを引き寄せるか遠ざけるよう設定でき、与えたレッドストーンの強さを2で割った値が範囲になります。%n%nソウルモールドを使うと、アトラクターが引き寄せたり遠ざけたりするMobをフィルタリングできます。これで自動化のアイデアが湧くでしょう...
 
 # Quest: Greedy Chest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAg.name=貪欲なチェスト
@@ -12535,7 +12535,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.name=ちょうだいちょうだい�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.desc=強欲のパールは、Automagyで次のセクションを解放するためにやり取りする必要がある次の物体です。強欲のパールを作り、地面にものを投げ、右クリックを何度も素早く繰り返して強欲のパールをそれらに投げつけ、砕けた（ハハ）パールを手に入れて、さらにいくつかの研究項目を解放しましょう。
 
 # Quest: It's Called the Thaumatorium, OK?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.name=タウマトリウムって言うんだよ、いい？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.name=ソーマトリウムって言うんだよ、いい？
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=この装置を使うと、るつぼを自動化できます。詳しくはるつぼの右端にある研究を確認してください。
 
 # Quest: Growing Auram
@@ -12548,7 +12548,7 @@ betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=魔導金属を魔導鋼に仕�
 
 # Quest: The Burden of Knowledge
 betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知識の重荷
-betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=間違いを重ねすぎて、取り除く方法のないまま歪みを得すぎて、研究で行き詰まってしまいましたか？すべてをやり直せたらと思いますか？[warn]至福の忘却のポーション[/warn]こそ探している解決策です。%n%n[warn]すべての研究、発見したすべてのアスペクト、研究台のすべての知識ポイント、タウモメーターでスキャンしたすべて[/warn]の知識と引き換えに、すべての歪みが取り除かれます。防具による歪みには何の効果もないので、歪みのある防具を着ていると、軽い歪みのイベントは引き続き起こるかもしれません。これを飲む前に、何をしているのか絶対に確信してください。%n%n歪みに対処するにはより良い代替手段がある（熟練の魔術のタブで確認できます）ことを覚えておいてください。これは最も安価なものにすぎません。%n%n[note]これはStrontioのかなり良い供給源でもあります。[/note]
+betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=間違いを重ねすぎて、取り除く方法のないまま歪みを得すぎて、研究で行き詰まってしまいましたか？すべてをやり直せたらと思いますか？[warn]至福の忘却のポーション[/warn]こそ探している解決策です。%n%n[warn]すべての研究、発見したすべてのアスペクト、研究台のすべての知識ポイント、ソーモメーターでスキャンしたすべて[/warn]の知識と引き換えに、すべての歪みが取り除かれます。防具による歪みには何の効果もないので、歪みのある防具を着ていると、軽い歪みのイベントは引き続き起こるかもしれません。これを飲む前に、何をしているのか絶対に確信してください。%n%n歪みに対処するにはより良い代替手段がある（熟練の魔術のタブで確認できます）ことを覚えておいてください。これは最も安価なものにすぎません。%n%n[note]これはStrontioのかなり良い供給源でもあります。[/note]
 
 # Quest: Comparing at a Distance
 betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.name=離れた場所から比較する
@@ -12568,7 +12568,7 @@ betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=時の木の時計（Timewood C
 
 # Quest: Shadow Metal
 betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.name=シャドウメタル
-betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.desc=シャドウメタルは序盤で非常に役立つ金属です。るつぼで簡単に作れ、真空冷凍機を解放したら精製できます。%n%n高い耐久値により、手持ちのツール、プロスペクタースキャナー、タービン、さらには後のワンドのキャップにも素晴らしい候補になります。%n%nまずは鉱石を5個作り、粉砕機でそれを倍にしましょう。%n%n[note]ヒント: 研究はタウモノミコンのMaleficiaのセクションで早い段階に見つかります[/note]
+betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.desc=シャドウメタルは序盤で非常に役立つ金属です。るつぼで簡単に作れ、真空冷凍機を解放したら精製できます。%n%n高い耐久値により、手持ちのツール、プロスペクタースキャナー、タービン、さらには後のワンドのキャップにも素晴らしい候補になります。%n%nまずは鉱石を5個作り、粉砕機でそれを倍にしましょう。%n%n[note]ヒント: 研究はソーモノミコンのMaleficiaのセクションで早い段階に見つかります[/note]
 
 # Quest: Scanning Made Easy
 betterquesting.quest.PKOdH3D6SsG3LQN6-pFF_A.name=スキャンを簡単に
@@ -12612,7 +12612,7 @@ betterquesting.quest.cbv93MoJQESfsccTQMCwUA.desc=ついに、アイテムを溶�
 
 # Quest: Growing your own Knowledge!
 betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.name=自分の知識を育てよう！
-betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=「なんで何でもかんでも原初のアスペクトをこんなに使うんだ？」と思ったことはありませんか？もうそれを心配する必要はありません！%n%nロサ・ミステリア（Rosa Mysteria）のご紹介です。芽をクリスタルブロックの上に植えると、そのブロックのエッセンスを使って同じ種類のアスペクトの欠片に育ちます！これらの欠片は大釜や錬金炉に投げ入れたり、知識の断片として使って研究ポイントを得たりできます。混合クリスタルでさえ触媒として使えます！%n%n[warn]警告: 汚染されたクリスタルブロックの上にロサ・ミステリアを植えると、予§k期§rせ§kぬ§r結§k果§rを§k招§rき§kま§rす§k。§r[/warn]
+betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=「なんで何でもかんでも原初のアスペクトをこんなに使うんだ？」と思ったことはありませんか？もうそれを心配する必要はありません！%n%nローザ・ミステリア（Rosa Mysteria）のご紹介です。芽をクリスタルブロックの上に植えると、そのブロックのエッセンスを使って同じ種類のアスペクトの欠片に育ちます！これらの欠片は大釜や錬金炉に投げ入れたり、知識の断片として使って研究ポイントを得たりできます。混合クリスタルでさえ触媒として使えます！%n%n[warn]警告: 汚染されたクリスタルブロックの上にローザ・ミステリアを植えると、予§k期§rせ§kぬ§r結§k果§rを§k招§rき§kま§rす§k。§r[/warn]
 
 # Quest: Solid, Directional Redstone
 betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.name=固体の指向性レッドストーン
@@ -12757,7 +12757,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABKA.desc=もちろん、基本のエッ�
 
 # Quest: Magical Item Teleportation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKQ.name=魔法のアイテムテレポート
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKQ.desc=やるのは面倒ですが、これでアイテムをテレポートできます。詳しくはタウモノミコンを確認してください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKQ.desc=やるのは面倒ですが、これでアイテムをテレポートできます。詳しくはソーモノミコンを確認してください。
 
 # Quest: (Almost) Automated Essentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.name=（ほぼ）自動化されたエッセンシア
@@ -12893,7 +12893,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJbA.desc=そう！そうだ！目だ！�
 
 # Quest: Purge...Some of Your Warp?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.name=歪みの...一部を浄化？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.desc=作るのは面倒で、歪みが50以上ないと機能しませんが、チェストの中身がぐちゃぐちゃになるせいで認知症になったのかと思っているなら、これはあなた向けかもしれません。これと関連アイテムについては、タウモノミコンの歪みの理論のタブを確認してください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK1Q.desc=作るのは面倒で、歪みが50以上ないと機能しませんが、チェストの中身がぐちゃぐちゃになるせいで認知症になったのかと思っているなら、これはあなた向けかもしれません。これと関連アイテムについては、ソーモノミコンの歪みの理論のタブを確認してください。
 
 # Quest: Essentia Transmission
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALJw.name=エッセンシアの伝送
@@ -13179,7 +13179,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=ワンドフォーカス: 携�
 
 # Quest: Plague Inc.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.name=プレイグ・インク
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=ワンドフォーカス: ペックの呪いは、プレイヤーが作ることのできない希少なワンドフォーカスです。ペックメイジからしか入手できず、貴重なアイテムと物々交換するか、倒してワンドをドロップさせるかです。ペックメイジは珍しく、ドロップ率もかなり低いので、物々交換を推奨します。[warn]攻撃されると、ペックはこのフォーカスをあなたに対して使います！[/warn]%n%nこのフォーカスは、明るい青緑色の尾を引く小さなエネルギーの球を放ちます。この弾は重力の影響を受けるので、遠くの対象に当てるには「弧を描くように」撃つ必要があります。弾がMobに当たると、ハート1つ分のダメージを与え、対象に毒、弱体化、移動速度低下のいずれかの効果をランダムに与えます。%n%n[note]このフォーカスはフォーカルマニピュレーターで以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: 与える効果の効力を上げる。Mobに弱体化IIIを与えられるのは、Blood Magicに役立つかもしれない...%n§5延長§r（偶数レベル）: 与える効果の持続時間を延ばす%n§5ナイトシェード§r（レベル5）: 3つの効果すべてを一度に与える
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=ワンドフォーカス: ペックの呪いは、プレイヤーが作ることのできない希少なワンドフォーカスです。ペックメイジからしか入手できず、貴重なアイテムと物々交換するか、倒してワンドをドロップさせるかです。ペックメイジは珍しく、ドロップ率もかなり低いので、物々交換を推奨します。[warn]攻撃されると、ペックはこのフォーカスをあなたに対して使います！[/warn]%n%nこのフォーカスは、明るい青緑色の尾を引く小さなエネルギーの球を放ちます。この弾は重力の影響を受けるので、遠くの対象に当てるには「弧を描くように」撃つ必要があります。弾がMobに当たると、ハート1つ分のダメージを与え、対象に毒、弱体化、移動速度低下のいずれかの効果をランダムに与えます。%n%n[note]このフォーカスはフォーカルマニピュレーターで以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: 与える効果の効力を上げる。Mobに弱体化IIIを与えられるのは、Blood Magicに役立つかもしれない...%n§5延長§r（偶数レベル）: 与える効果の持続時間を延ばす%n§5ナイトシェイド§r（レベル5）: 3つの効果すべてを一度に与える
 
 # Quest: It's Mesmerizing...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.name=魅了される...
@@ -13304,7 +13304,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmg.desc=§7《§rマナダイヤモン�
 
 # Quest: A Glimpse Into A Watery Future
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmw.name=水に満ちた未来をのぞく
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmw.desc=次のステップは触媒をいくつか作ることです。錬金の触媒はマナを使って、あるアイテムやブロックを関連するアイテムやブロックに変えられます。%n%n満たしたマナプールの下に置き、プリズマリンを作って試してみましょう。%n%nレシピはタウモノミコンで研究する必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMmw.desc=次のステップは触媒をいくつか作ることです。錬金の触媒はマナを使って、あるアイテムやブロックを関連するアイテムやブロックに変えられます。%n%n満たしたマナプールの下に置き、プリズマリンを作って試してみましょう。%n%nレシピはソーモノミコンで研究する必要があります。
 
 # Quest: Botanic Infusion
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMnA.name=植物の注入
@@ -13388,7 +13388,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMwA.desc=ミツバチを食べる花も�
 
 # Quest: Experienced Botanist
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMwQ.name=経験豊富な植物学者
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMwQ.desc=ロサ・アルカナは経験値をマナに変換します。近くに立っているプレイヤーは、この目的のために経験値を吸い取られます。残念ながら、経験値はプレイヤーから直接か地面のオーブからしか取り出せないので、この工程を自動化するのはあまり実用的ではありません。長い時間を過ごす場所に置くのが賢明かもしれません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMwQ.desc=ローザアルカナは経験値をマナに変換します。近くに立っているプレイヤーは、この目的のために経験値を吸い取られます。残念ながら、経験値はプレイヤーから直接か地面のオーブからしか取り出せないので、この工程を自動化するのはあまり実用的ではありません。長い時間を過ごす場所に置くのが賢明かもしれません。
 
 # Quest: Mmmmmm, Slimy!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMwg.name=んー、ぬるぬる！
@@ -13793,7 +13793,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJdg.desc=生き物の罠を作るには�
 
 # Quest: Mad Science is the Best Science
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJdw.name=マッドサイエンスこそ最高の科学
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJdw.desc=次に、罠を生き物、具体的にはコウモリとスライムで満たす必要があります。コウモリについては、歪みがコウモリをスポーンさせるほど高ければ、罠を自分の下に置いて放置するだけです。そうでなければ...えー、洞窟探検でもしますか？%n%nスライムについては、見つからなければ黄昏の森のミノシュルームの迷路にいる迷路スライムを使ってください。それらを手に入れたら、オオカミとヤマネコも捕まえに行きましょう（投げ縄や魂の小瓶がこれに最適です）。%n%nさあ、新しい生命、具体的にはヒキガエルとフクロウを作り出しましょう。水ブロックの上にクモの巣を置き、斜めの位置にグラスパーを、東西南北に2組の罠のうち1組を配置します。グラスパーの1つに充電された調律された石を、他の3つにミュータンディス・エクストリミスを入れます。それから2種の動物のうち1匹を中央に置き、罠を作ったときのように変異の小枝で右クリックします。コウモリにはオオカミを、スライムにはヤマネコを使ってください。飼いならした個体でも機能します。%n%nおめでとうございます、あなたは自然の秩序に逆らい新しい生命を作り出しました！屋外で作ったせいで逃げてしまっていないといいのですが。:(%n%n次のパートのために必ず繁殖させてください。フクロウには生の豚肉か生の牛肉、ヒキガエルには腐った肉を使うと、飼いならしと繁殖の両方ができます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJdw.desc=次に、罠を生き物、具体的にはコウモリとスライムで満たす必要があります。コウモリについては、歪みがコウモリをスポーンさせるほど高ければ、罠を自分の下に置いて放置するだけです。そうでなければ...えー、洞窟探検でもしますか？%n%nスライムについては、見つからなければ黄昏の森のミノッシュルームの迷路にいる迷路スライムを使ってください。それらを手に入れたら、オオカミとヤマネコも捕まえに行きましょう（投げ縄や魂の小瓶がこれに最適です）。%n%nさあ、新しい生命、具体的にはヒキガエルとフクロウを作り出しましょう。水ブロックの上にクモの巣を置き、斜めの位置にグラスパーを、東西南北に2組の罠のうち1組を配置します。グラスパーの1つに充電された調律された石を、他の3つにミュータンディス・エクストリミスを入れます。それから2種の動物のうち1匹を中央に置き、罠を作ったときのように変異の小枝で右クリックします。コウモリにはオオカミを、スライムにはヤマネコを使ってください。飼いならした個体でも機能します。%n%nおめでとうございます、あなたは自然の秩序に逆らい新しい生命を作り出しました！屋外で作ったせいで逃げてしまっていないといいのですが。:(%n%n次のパートのために必ず繁殖させてください。フクロウには生の豚肉か生の牛肉、ヒキガエルには腐った肉を使うと、飼いならしと繁殖の両方ができます。
 
 # Quest: Finally Binding a Familiar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeA.name=ついに使い魔と契約
@@ -14921,8 +14921,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKyA.name=§d§lそもそもこれは何�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKyA.desc=脱水機のマルチブロックであるのに加えて、シングルブロック版が存在しない真空炉でもあります。IsaMill粉砕機のマルチブロックと浮選セル調整器のマルチブロックと一緒に、鉱石製粉のために使うものです。鉱石製粉は多くのインフラを必要とする高度な鉱石処理方法ですが、対応する各鉱石から多くの新しい出力が得られます。%n%n[note]このマルチブロックは現在LuVです！[/note]
 
 # Quest: Dyson Swarm Ground Unit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3w.name=§9§nダイソンスォーム管理ユニット
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3w.desc=ダイソンスウォーム地上ユニットのマルチブロックは基本的にはソーラーパネルで、ダイソンスウォームモジュールを入れる（数は欲しいエネルギー量次第）だけでエネルギーが得られます。ただし、いくつか複雑な点があります:%n- 1時間ごとに、m個のモジュールのうちn個が次の式で破壊されます: n = m (2 * 0.066) / (exp(-0.00005 * (m - 1))+exp(0.00003 * cps))。cpsは毎秒の計算量です。%n- 1時間あたり3.6M Lのジェリッドクライオシウムが必要です。%n- 1つのダイソンスウォームに最大10,000個のモジュールを入れられます。%n- ダイソンスウォームが受け付けられる計算量は最大100kです。%n%n[note]注: TecTechのマルチアンペアダイナモハッチとレーザーソースハッチに対応しています。[/note]%n%n右側の各部品の数は最小限にすぎません。使うダイナモハッチ、入力バス、入力ハッチ、光学受信コネクターの数によっては、エネルギー受信機ベースケーシング、モジュール展開ユニットベースケーシング、コントロールセンターベースケーシングがさらに必要になる場合があります。%n%n豆知識: 最大出力は337B EU/tです（モジュール10,000個とホルスの3.37倍のディメンションボーナスによる上限）%n%n（1時間あたりに必要なモジュール数を計算したくない場合、最大の能力値では64個です）
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3w.name=§9§nダイソンスウォーム管理ユニット
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAL3w.desc=ダイソンスウォーム地上ユニットのマルチブロックは基本的にはソーラーパネルで、ダイソンスウォームモジュールを入れる（数は欲しいエネルギー量次第）だけでエネルギーが得られます。ただし、いくつか複雑な点があります:%n- 1時間ごとに、m個のモジュールのうちn個が次の式で破壊されます: n = m (2 * 0.066) / (exp(-0.00005 * (m - 1))+exp(0.00003 * cps))。cpsは毎秒の計算量です。%n- 1時間あたり3.6M Lの凍て付くクリオジウムが必要です。%n- 1つのダイソンスウォームに最大10,000個のモジュールを入れられます。%n- ダイソンスウォームが受け付けられる計算量は最大100kです。%n%n[note]注: TecTechのマルチアンペアダイナモハッチとレーザーソースハッチに対応しています。[/note]%n%n右側の各部品の数は最小限にすぎません。使うダイナモハッチ、入力バス、入力ハッチ、光学受信コネクターの数によっては、エネルギー受信機ベースケーシング、モジュール展開ユニットベースケーシング、コントロールセンターベースケーシングがさらに必要になる場合があります。%n%n豆知識: 最大出力は337B EU/tです（モジュール10,000個とホルスの3.37倍のディメンションボーナスによる上限）%n%n（1時間あたりに必要なモジュール数を計算したくない場合、最大の能力値では64個です）
 
 # Quest: Where Do I Build the Dyson Swarm?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAL4A.name=§9§l§nダイソンスウォームはどこに建てる？
@@ -14974,7 +14974,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMXQ.desc=ZPMでZPMダイナモハッチ�
 
 # Quest: High Temperature Gas-cooled Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.name=§6§l高温ガス冷却炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.desc=ガス冷却炉を聞いたことがありますか？ペブルベッド炉を聞いたことがありますか？さあ、これで両方知りましたね！%n%n高温ガス冷却炉（HTGR）は、特別に用意した燃料ペレットを使って、リアクターと熱交換器を閉ループで循環する冷却ガス（ヘリウム）を加熱します。リアクターには、冷却ループを動かし続けるポンプのための電力と、ヘリウムガスの絶え間ない供給が必要です。%n%nこのリアクターでは、希少な資源（§5インジウム§r、§9オスミウム§r）や核分裂性物質（§aU235§r、§cPu239§r、§4Pu241§r）を増殖できます。また、§dルテチウム§rを供給し、捉えどころのない§2プロメチウム§rを通じて§dユウロピウム§rと§7アメリシウム§rの代替レシピを解放することもできます。%n%nこのリアクターの欠点は高価なことです。ペブル炉はリアクターをペブルでいっぱいに満たすことで機能し、どれも希少な資源は必要としませんが、一般的な資源を大量に必要とします。多くはリサイクルできますが、まともな速度を得るにはリアクターを満たし続ける必要があります。この維持コストの見返りとして、多くの異なる出力をまずまずの量生産できます。%n[note]%n注意:%n%nHTGRには燃料用の内部バッファがあり、§6eff=1-(1-x)^3§rの式に従って、中に入れる燃料が多いほど速くなります%n%nこのマルチブロックは運転中に0.2A IVを消費し、ヘリウムガスが不足するとこの量が増えます。%nヘリウムガスの量は、蓄えられたヘリウムガスの量とともに増えます。%n%nIC2クーラント、水、またはその両方を供給すると、リアクターは大幅に速くなります。供給する液体の量が最大を下回る場合、速度ボーナスは線形に適用されます。%n%nNEIでHTGRと入力すると、このマルチブロックに関連するすべてのアイテムを確認できます。%n%n正確な数値は、いつも通りHTGRコントローラーのツールチップを見てください[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMbg.desc=ガス冷却炉を聞いたことがありますか？ペブルベッド炉を聞いたことがありますか？さあ、これで両方知りましたね！%n%n高温ガス冷却炉（HTGR）は、特別に用意した燃料ペレットを使って、リアクターと熱交換器を閉ループで循環する冷却ガス（ヘリウム）を加熱します。リアクターには、冷却ループを動かし続けるポンプのための電力と、ヘリウムガスの絶え間ない供給が必要です。%n%nこのリアクターでは、希少な資源（§5インジウム§r、§9オスミウム§r）や核分裂性物質（§aU235§r、§cPu239§r、§4Pu241§r）を増殖できます。また、§dルテチウム§rを供給し、捉えどころのない§2プロメチウム§rを通じて§dユーロピウム§rと§7アメリシウム§rの代替レシピを解放することもできます。%n%nこのリアクターの欠点は高価なことです。ペブル炉はリアクターをペブルでいっぱいに満たすことで機能し、どれも希少な資源は必要としませんが、一般的な資源を大量に必要とします。多くはリサイクルできますが、まともな速度を得るにはリアクターを満たし続ける必要があります。この維持コストの見返りとして、多くの異なる出力をまずまずの量生産できます。%n[note]%n注意:%n%nHTGRには燃料用の内部バッファがあり、§6eff=1-(1-x)^3§rの式に従って、中に入れる燃料が多いほど速くなります%n%nこのマルチブロックは運転中に0.2A IVを消費し、ヘリウムガスが不足するとこの量が増えます。%nヘリウムガスの量は、蓄えられたヘリウムガスの量とともに増えます。%n%nIC2クーラント、水、またはその両方を供給すると、リアクターは大幅に速くなります。供給する液体の量が最大を下回る場合、速度ボーナスは線形に適用されます。%n%nNEIでHTGRと入力すると、このマルチブロックに関連するすべてのアイテムを確認できます。%n%n正確な数値は、いつも通りHTGRコントローラーのツールチップを見てください[/note]
 
 # Quest: Two Million Turbines
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMcw.name=§2§l§n200万タービン
@@ -14998,7 +14998,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyQ.desc=化学反応器で回路基板�
 
 # Quest: Bio Chamber
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyg.name=§2§l§nバイオチャンバー
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyg.desc=新しいテクノロジーには適応が必要です！§9ウェットウェア§rと§cバイオウェア§rの基板を作るには、ニューロンを基板に取り付けている間、適切に維持できるチャンバーが必要です。幸い、§5§lバイオチャンバー§rは簡単なアップグレードで、あまり資源を必要としません。%n%n建設後、データスティックでPCB工場のコントローラーを左クリックし、そのデータスティックでバイオチャンバーのコントローラーを右クリックすると、PCB工場にリンクできます。1つのバイオチャンバーは、半径§216§rブロック以内のいくつものPCB工場に接続できます。%n%n[note]ガラスはどのTierでも使えます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyg.desc=新しいテクノロジーには適応が必要です！§9ウエットウエア§rと§cバイオウエア§rの基板を作るには、ニューロンを基板に取り付けている間、適切に維持できるチャンバーが必要です。幸い、§5§lバイオチャンバー§rは簡単なアップグレードで、あまり資源を必要としません。%n%n建設後、データスティックでPCB工場のコントローラーを左クリックし、そのデータスティックでバイオチャンバーのコントローラーを右クリックすると、PCB工場にリンクできます。1つのバイオチャンバーは、半径§216§rブロック以内のいくつものPCB工場に接続できます。%n%n[note]ガラスはどのTierでも使えます。[/note]
 
 # Quest: Liquid Cooling Tower
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMyw.name=§4§l§n液体冷却塔
@@ -15034,7 +15034,7 @@ betterquesting.quest.E9atHD5uR9CC0G1qEeFDmQ.desc=ウェハー処理をさらに�
 
 # Quest: A Portable Barrel?
 betterquesting.quest.EDtFbLVvQX2Y5mQp84W9bw.name=§2§l持ち運べる樽？
-betterquesting.quest.EDtFbLVvQX2Y5mQp84W9bw.desc=樽のアップグレードとして、EFRはおなじみのシュルカーボックスも追加します！シュルカーボックスなら中身を快適に持ち運べます。研究はタウモノミコンのNew Horizonsタブにあります。%n%n樽やチェストと同じように、追加の収納スペースを与える7つの追加Tierがあります。%n%nどのTierも染料と不定形クラフトすれば染められ、単体で不定形クラフトすれば色を落とせます。中身は保持§nされます§r。%n%n[note]シュルカーの殻を手に入れる方法はたくさんあります:%n1. 黄昏の森のリッチの塔とガストクイーンの塔でシュルカーと戦う。%n2. 自動販売機で手に入る卵から出たシュルカーと戦う。%n3. 殻を手動でクラフトする。[/note]
+betterquesting.quest.EDtFbLVvQX2Y5mQp84W9bw.desc=樽のアップグレードとして、EFRはおなじみのシュルカーボックスも追加します！シュルカーボックスなら中身を快適に持ち運べます。研究はソーモノミコンのNew Horizonsタブにあります。%n%n樽やチェストと同じように、追加の収納スペースを与える7つの追加Tierがあります。%n%nどのTierも染料と不定形クラフトすれば染められ、単体で不定形クラフトすれば色を落とせます。中身は保持§nされます§r。%n%n[note]シュルカーの殻を手に入れる方法はたくさんあります:%n1. 黄昏の森のリッチの塔とガストクイーンの塔でシュルカーと戦う。%n2. 自動販売機で手に入る卵から出たシュルカーと戦う。%n3. 殻を手動でクラフトする。[/note]
 
 # Quest: Infinity Egg
 betterquesting.quest.EUgSnkUkT-6CHxpWCNWrbg.name=§4§l§n無限の卵
@@ -15058,7 +15058,7 @@ betterquesting.quest.JCfcbke6SGO9KCPqXsTyaQ.desc=§5§lヘリオキャスト強�
 
 # Quest: Balance is Everything
 betterquesting.quest.K0_-BjVuR3qh_GZt19SReQ.name=§9§l§nバランスこそすべて
-betterquesting.quest.K0_-BjVuR3qh_GZt19SReQ.desc=すでにディメンションを超越しましたが、電力の需要が馬鹿げたレベルまで跳ね上がる今、そろそろ物質を超越する時かもしれません！%n%nプロトハルコナイトの壊れない安定性を使えば、[warn]混沌[/warn]の力を利用することが現実になります。準安定反物質安定制御装置は、プロトマターから作られる半安定反物質という概念を導入します。%n%nですが、それは残酷な女王様です...管理に失敗すれば、反物質は自らを虚無へと消し去ってしまうかもしれません。%n%n半安定反物質は1秒のサイクルで生産され、生成量は16個の反物質ハッチに現在蓄えられている反物質の合計に基づき、同じ量のプロトマターを消費します。%n%n各サイクルで、ハッチごとの反物質の基本生産量は:%n(1/16)*(§3反物質§r)^(0.5 + §6§nC§r)。%nその後、各ハッチは平均0.2 + §b§nA§r、分散1の正規分布から乱数を引き、それを基本生産量に掛けます。つまり、反物質の総変化量はマイナスになることもあります。%n%nこれにより、ハッチ間に不均衡が生じます。反物質の生産を適切に自動化するには、ハッチ内の反物質の量を常に再調整することが不可欠です。各サイクルの終わりに、ハッチ内にある反物質の最少量が記録され、最少量より多く含むハッチはその差の半分を失います！%n%n安定化液を適切に使えば、エネルギー消費を大幅に減らし、生産を増やせます:%n%n常時10,000,000 + (§3反物質§r * 1000)^(1.5 - §2§nM§r) EU/tを消費します%n磁気安定化液で常時の不安定性を緩和し、その§2指数§rを減らせます:%n溶融精製テンガム 指数 = §2§n0.1§r%nタキオン豊富な液体 指数 = §2§n0.2§r%n溶融マグマター 指数 = §2§n0.3§r%n%n各サイクルで、SSASSは(§3反物質§r * 10000)^(1.5 - §5§nG§r) EUを使います%nフォージの重力封じ込めを調整することで、この§5指数§rも減らせます:%n溶融時空 指数 = §5§n0.05§r%n空間拡張液 指数 = §5§n0.10§r%n溶融エタニティ 指数 = §5§n0.15§r%n%n反物質をよりコンパクトに封じ込めることで、サイクルごとにより大きな利益を生み出せます。封じ込め安定化液は生産の式の§6指数§rを変えます:%n溶融シラボン 指数 = §6§n0.05§r%n溶融MHDCSM 指数 = §6§n0.10§r%n%n高いエネルギーポテンシャルを持つ液体を投入することで、混沌の中の反物質の流れを変え、そのランダム性をより有利にできます。活性化安定化液はガウス分布の§b平均§rを変え、反物質のマイナスの変化のリスクを下げて、より良い利益をもたらします。%n枯渇ナクアダ燃料 Mk V 平均 = §b§n0.05§r%n枯渇ナクアダ燃料 Mk VI 平均 = §b§n0.10§r
+betterquesting.quest.K0_-BjVuR3qh_GZt19SReQ.desc=すでにディメンションを超越しましたが、電力の需要が馬鹿げたレベルまで跳ね上がる今、そろそろ物質を超越する時かもしれません！%n%nプロトハルコナイトの壊れない安定性を使えば、[warn]混沌[/warn]の力を利用することが現実になります。準安定反物質安定制御装置は、プロトマターから作られる半安定反物質という概念を導入します。%n%nですが、それは残酷な女王様です...管理に失敗すれば、反物質は自らを虚無へと消し去ってしまうかもしれません。%n%n半安定反物質は1秒のサイクルで生産され、生成量は16個の反物質ハッチに現在蓄えられている反物質の合計に基づき、同じ量のプロトマターを消費します。%n%n各サイクルで、ハッチごとの反物質の基本生産量は:%n(1/16)*(§3反物質§r)^(0.5 + §6§nC§r)。%nその後、各ハッチは平均0.2 + §b§nA§r、分散1の正規分布から乱数を引き、それを基本生産量に掛けます。つまり、反物質の総変化量はマイナスになることもあります。%n%nこれにより、ハッチ間に不均衡が生じます。反物質の生産を適切に自動化するには、ハッチ内の反物質の量を常に再調整することが不可欠です。各サイクルの終わりに、ハッチ内にある反物質の最少量が記録され、最少量より多く含むハッチはその差の半分を失います！%n%n安定化液を適切に使えば、エネルギー消費を大幅に減らし、生産を増やせます:%n%n常時10,000,000 + (§3反物質§r * 1000)^(1.5 - §2§nM§r) EU/tを消費します%n磁気安定化液で常時の不安定性を緩和し、その§2指数§rを減らせます:%n溶融精製テンガム 指数 = §2§n0.1§r%nタキオン豊富な液体 指数 = §2§n0.2§r%n溶融マグマター 指数 = §2§n0.3§r%n%n各サイクルで、SSASSは(§3反物質§r * 10000)^(1.5 - §5§nG§r) EUを使います%nフォージの重力封じ込めを調整することで、この§5指数§rも減らせます:%n溶融時空 指数 = §5§n0.05§r%n空間拡張液 指数 = §5§n0.10§r%n溶融エタニティー 指数 = §5§n0.15§r%n%n反物質をよりコンパクトに封じ込めることで、サイクルごとにより大きな利益を生み出せます。封じ込め安定化液は生産の式の§6指数§rを変えます:%n溶融シラボン 指数 = §6§n0.05§r%n溶融MHDCSM 指数 = §6§n0.10§r%n%n高いエネルギーポテンシャルを持つ液体を投入することで、混沌の中の反物質の流れを変え、そのランダム性をより有利にできます。活性化安定化液はガウス分布の§b平均§rを変え、反物質のマイナスの変化のリスクを下げて、より良い利益をもたらします。%n枯渇ナクアダ燃料 Mk V 平均 = §b§n0.05§r%n枯渇ナクアダ燃料 Mk VI 平均 = §b§n0.10§r
 
 # Quest: Asgardandelion
 betterquesting.quest.M7CE2a0uSOSZZsyNloB0zg.name=§4§l§nアスガルダンデライオン
@@ -15118,7 +15118,7 @@ betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.desc=MKIから、マターマニピ�
 
 # Quest: Universal Collapser
 betterquesting.quest.ZUdnzN4GSxmaxY7xZIgNTg.name=§4§l§nユニバーサルコラプサー
-betterquesting.quest.ZUdnzN4GSxmaxY7xZIgNTg.desc=§5ユニバーサルコラプサー§r（UC）モジュールは、§nエクソファウンドリー§rで最後に解放されるモジュールです。%n%nUCモジュールは消費電力と処理速度を4倍にし、§9§lUIV以上§rのレシピの処理を可能にし、ケーシングの最小数を15増やして、（SCBモジュールなしでは）入力のスペースを10個分しか残しません。UCモジュールはファウンドリー1台につき1つしか取り付けられません。%n%n§5ハイパークーラー§r（HC）モジュールと組み合わせて「§6実現された可能性§r」を達成すると、これははるかに強力になり、エタニティをクーラントとして使えるようになります。エタニティをクーラントとして使うと、追加で§23§r回のオーバークロックが得られます。この組み合わせは消費電力と処理速度の両方も2倍にします。%n%n[note]宇宙は壊れた...他に壊すものなんてあるだろうか...[/note]
+betterquesting.quest.ZUdnzN4GSxmaxY7xZIgNTg.desc=§5ユニバーサルコラプサー§r（UC）モジュールは、§nエクソファウンドリー§rで最後に解放されるモジュールです。%n%nUCモジュールは消費電力と処理速度を4倍にし、§9§lUIV以上§rのレシピの処理を可能にし、ケーシングの最小数を15増やして、（SCBモジュールなしでは）入力のスペースを10個分しか残しません。UCモジュールはファウンドリー1台につき1つしか取り付けられません。%n%n§5ハイパークーラー§r（HC）モジュールと組み合わせて「§6実現された可能性§r」を達成すると、これははるかに強力になり、エタニティーをクーラントとして使えるようになります。エタニティーをクーラントとして使うと、追加で§23§r回のオーバークロックが得られます。この組み合わせは消費電力と処理速度の両方も2倍にします。%n%n[note]宇宙は壊れた...他に壊すものなんてあるだろうか...[/note]
 
 # Quest: Matter Manipulator MKIII
 betterquesting.quest._zwtTNh-SG6B4wp221XPcQ.name=§b§lマターマニピュレーター MKIII
@@ -15146,7 +15146,7 @@ betterquesting.quest.cejGOPB2QiuW5833Z5ontA.desc=あらゆる用途のための�
 
 # Quest: pH Neutralization
 betterquesting.quest.eon8hLumTS-E7MYJ4TFT3w.name=§a§l§n水処理ライン Tier 4 - §r§b§npH中和処理
-betterquesting.quest.eon8hLumTS-E7MYJ4TFT3w.desc=ユウロピウムドープウェハーを大幅な速度向上で処理したいなら、この機械がうってつけです。この機械で得られるpH中性の水を使えば、ウェハーを2倍の速さで処理できます。%n%nこれは浄水ラインで最初の本格的に複雑な自動化の挑戦で、pH中和の工程にどう対処するかはあなた次第です。楽しんでください！%n%n[note]このマルチブロックは酸と塩基のハッチの位置に非常にうるさいです。なぜ形成されないのかわからない場合は、これらのハッチを正しい位置に置き忘れている可能性が高いです。ホログラムプロジェクターで位置を確認してください。[/note]
+betterquesting.quest.eon8hLumTS-E7MYJ4TFT3w.desc=ユーロピウムドープウェハーを大幅な速度向上で処理したいなら、この機械がうってつけです。この機械で得られるpH中性の水を使えば、ウェハーを2倍の速さで処理できます。%n%nこれは浄水ラインで最初の本格的に複雑な自動化の挑戦で、pH中和の工程にどう対処するかはあなた次第です。楽しんでください！%n%n[note]このマルチブロックは酸と塩基のハッチの位置に非常にうるさいです。なぜ形成されないのかわからない場合は、これらのハッチを正しい位置に置き忘れている可能性が高いです。ホログラムプロジェクターで位置を確認してください。[/note]
 
 # Quest: Silver Barrel
 betterquesting.quest.fhzjYvdATJuUQTMUO1pVvA.name=§c§n銀の樽
@@ -15154,7 +15154,7 @@ betterquesting.quest.fhzjYvdATJuUQTMUO1pVvA.desc=§7《§r銀の樽§7／Silver 
 
 # Quest: Hypercooler
 betterquesting.quest.h4k6r6ohQp2DJl07w8Boog.name=§9§l§nハイパークーラー
-betterquesting.quest.h4k6r6ohQp2DJl07w8Boog.desc=§5§lハイパークーラー§r（HC）モジュールは、§nエクソファウンドリー§rで最初に解放される§9§lUIV§r Tierのモジュールです。%n%nHCモジュールは、ファウンドリーにオーバークロックのボーナスを与える代わりに、入力ハッチから3種類のうちいずれかのクーラントを供給する必要があります。入力ハッチは任意の極低温ケーシングと置き換えて設置できます。%n%n使えるクーラントの種類:%n1. スーパークーラント（§c100L/s§r） -> §21§r回のオーバークロック%n2. 時空（§c50L/s§r） -> §22§r回のオーバークロック%n3. エタニティ（§c25L/s§r） -> §23§r回のオーバークロック%n%n[note]エタニティは、後にUXVで解放される別のモジュールと組み合わせない限り、実際にはクーラントとして使えません。[/note]%n%n[warn]このモジュールはファウンドリー1台につき1つしか取り付けられません。[/warn]
+betterquesting.quest.h4k6r6ohQp2DJl07w8Boog.desc=§5§lハイパークーラー§r（HC）モジュールは、§nエクソファウンドリー§rで最初に解放される§9§lUIV§r Tierのモジュールです。%n%nHCモジュールは、ファウンドリーにオーバークロックのボーナスを与える代わりに、入力ハッチから3種類のうちいずれかのクーラントを供給する必要があります。入力ハッチは任意の極低温ケーシングと置き換えて設置できます。%n%n使えるクーラントの種類:%n1. スーパークーラント（§c100L/s§r） -> §21§r回のオーバークロック%n2. 時空（§c50L/s§r） -> §22§r回のオーバークロック%n3. エタニティー（§c25L/s§r） -> §23§r回のオーバークロック%n%n[note]エタニティーは、後にUXVで解放される別のモジュールと組み合わせない限り、実際にはクーラントとして使えません。[/note]%n%n[warn]このモジュールはファウンドリー1台につき1つしか取り付けられません。[/warn]
 
 # Quest: Multiblock Revolution
 betterquesting.quest.hEsmeH74S4aOOrROI1AHxQ.name=§c§nマルチブロック革命
@@ -15162,7 +15162,7 @@ betterquesting.quest.hEsmeH74S4aOOrROI1AHxQ.desc=あなたの拠点の蒸気機�
 
 # Quest: Nano Forge Tier 4
 betterquesting.quest.hUEbNbngSA6JxT_Pjq8DNw.name=§4§l§nナノフォージ Tier 4
-betterquesting.quest.hUEbNbngSA6JxT_Pjq8DNw.desc=超越ナナイトは、ほとんどのナナイトを作るのに必要な複雑さと速度を持っていますが、先に進むために操作する必要のある、エキゾチックで超高密度、磁性を持つ物質の形態を扱うのに必要な強度に欠けています。幸い、エタニティという、この仕事をこなせるはずの十分な代わりを見つけました...ですが、そのような工程を封じ込めるには、はるかに複雑な構造が必要になるのではないかと思っています。%n%n[note]より高価な構造を組み立てる代わりに、より高い速度に加えて§lマグマターナナイト§rを作る能力が得られます。[/note]
+betterquesting.quest.hUEbNbngSA6JxT_Pjq8DNw.desc=超越ナナイトは、ほとんどのナナイトを作るのに必要な複雑さと速度を持っていますが、先に進むために操作する必要のある、エキゾチックで超高密度、磁性を持つ物質の形態を扱うのに必要な強度に欠けています。幸い、エタニティーという、この仕事をこなせるはずの十分な代わりを見つけました...ですが、そのような工程を封じ込めるには、はるかに複雑な構造が必要になるのではないかと思っています。%n%n[note]より高価な構造を組み立てる代わりに、より高い速度に加えて§lマグマターナナイト§rを作る能力が得られます。[/note]
 
 # Quest: NEI Next Level Recipe Search
 betterquesting.quest.hmQlN9vLSEOyCnCSOOXz7Q.name=§a§nNEIのレシピ検索は次世代的だ
@@ -15198,7 +15198,7 @@ betterquesting.quest.pl7uw8oSRhe6L4DmTRfrOQ.desc=NEIは類似したアイテム�
 
 # Quest: Flocculation
 betterquesting.quest.sZ9d2SzSSLSc9tccXG_L4g.name=§a§l§n水処理ライン Tier 3 - §r§b§n凝集処理
-betterquesting.quest.sZ9d2SzSSLSc9tccXG_L4g.desc=新しいユウロピウムを使ってさらに良いウェハーを作り始めたいところですが、浄化水を作る従来の方法ではもう足りないことがわかりました。まず凝集浄化ユニットを使って、さらに良い浄化水を作る必要があります。この機械を動かすには大量のポリ塩化アルミニウムが必要ですが、幸い廃液を適切にリサイクルすれば塩素をすべて取り戻せます。
+betterquesting.quest.sZ9d2SzSSLSc9tccXG_L4g.desc=新しいユーロピウムを使ってさらに良いウェハーを作り始めたいところですが、浄化水を作る従来の方法ではもう足りないことがわかりました。まず凝集浄化ユニットを使って、さらに良い浄化水を作る必要があります。この機械を動かすには大量のポリ塩化アルミニウムが必要ですが、幸い廃液を適切にリサイクルすれば塩素をすべて取り戻せます。
 
 # Quest: Dark Steel Chest
 betterquesting.quest.t6xRGFm_S2SG6_-xNh8mwQ.name=§6§nダークスチールチェスト
@@ -15440,7 +15440,7 @@ betterquesting.quest.ga66-32nQbOenvN_PQT0JQ.name=トリガー: 分割のシジ�
 betterquesting.quest.ga66-32nQbOenvN_PQT0JQ.desc=説明なし
 
 # Quest: Trigger: Polyphenylene Sulfide Skip
-betterquesting.quest.gg1I91tdRK2us5ETzB2VjA.name=トリガー: ポリフェニレンスルフィド スキップ
+betterquesting.quest.gg1I91tdRK2us5ETzB2VjA.name=トリガー: ポリフェニレンサルファイド スキップ
 betterquesting.quest.gg1I91tdRK2us5ETzB2VjA.desc=説明なし
 
 # Quest: Trigger: Rocket Tier 7 Skip
@@ -15523,7 +15523,7 @@ betterquesting.quest.rA2Sj_FSRtSF63MqOcVFDw.desc=[quest]基本蒸気発電機[/q
 betterquesting.quest.zmQVp-q7Q9yBKouqgGDWpQ.name=ハチハチハチハチハチハチハチ
 betterquesting.quest.zmQVp-q7Q9yBKouqgGDWpQ.desc=[quest]ミツバチ技師[/quest]%n%n§6機械タイプ: §aミツバチ技師%n%n§rオスバチを王女に変えます。%n%n§c128kL§f§rのハチミツを消費し、失敗率は§c40%%§f§rです。%n%n§c32kL§f§rのUUMatterを供給すると、成功率が§c80%%§f§rに上がります。%n%n[warn]レシピが失敗すると、素材は一切戻ってきません[/warn]
 betterquesting.quest.wH_SroFZRZqNE-tBCQALhw.name=未来へ向けて溶鉱！
-betterquesting.quest.wH_SroFZRZqNE-tBCQALhw.desc=[quest]スウェレグファイア溶鉱炉[/quest]%n%n§6機械タイプ: §a溶鉱炉§r%n%n§9パッシブモード§rでは温度が徐々に上昇します。%n%nレシピが変わると、追加の炉温度はリセットされます。%n%nレシピの必要温度を§b1800K§r上回るごとに、消費電力が§c10%%§r減少します。%n%nエネルギーハッチのTierはガラスのTierによって§a制限§rされます。%n%n§6 --- 詳細 --- §r%n%n§5温度上限§r:%n%n通常モード: §bコイル温度§r%nパッシブモード: §bコイル温度§r ^ §c1.08§r%n%n§5Blazing Pyrotheum消費量§r:%n%n通常モード: §c1000§r L/s%nパッシブモード: §b現在の温度§r / §c5§r L/s%n急速加熱モード: (§b現在の温度§r × §b最大温度§r) / §b電圧Tier§r ^ §c3§r L/s%n%n§5熱量の変化§r:%n%nパッシブモード: §c5§r K/s [§a上昇§r]%n急速加熱モード: §c100§r K/s [§a上昇§r]%n通常モード (最低: コイル温度): §b現在の温度§r × §c10%%§r K/s [§9下降§r]%n非保持モードで停止中 (最低: コイル温度): §b現在の温度§r × §c20%%§r K/s [§9下降§r]%n%n[note]このマルチブロックには§aPyrotheum Heating Vent§rを使う必要はありません[/note]
+betterquesting.quest.wH_SroFZRZqNE-tBCQALhw.desc=[quest]スウェレグファイア溶鉱炉[/quest]%n%n§6機械タイプ: §a溶鉱炉§r%n%n§9パッシブモード§rでは温度が徐々に上昇します。%n%nレシピが変わると、追加の炉温度はリセットされます。%n%nレシピの必要温度を§b1800K§r上回るごとに、消費電力が§c10%%§r減少します。%n%nエネルギーハッチのTierはガラスのTierによって§a制限§rされます。%n%n§6 --- 詳細 --- §r%n%n§5温度上限§r:%n%n通常モード: §bコイル温度§r%nパッシブモード: §bコイル温度§r ^ §c1.08§r%n%n§5燃え盛るパイロジウム消費量§r:%n%n通常モード: §c1000§r L/s%nパッシブモード: §b現在の温度§r / §c5§r L/s%n急速加熱モード: (§b現在の温度§r × §b最大温度§r) / §b電圧Tier§r ^ §c3§r L/s%n%n§5熱量の変化§r:%n%nパッシブモード: §c5§r K/s [§a上昇§r]%n急速加熱モード: §c100§r K/s [§a上昇§r]%n通常モード (最低: コイル温度): §b現在の温度§r × §c10%%§r K/s [§9下降§r]%n非保持モードで停止中 (最低: コイル温度): §b現在の温度§r × §c20%%§r K/s [§9下降§r]%n%n[note]このマルチブロックには§aパイロジウム Heating Vent§rを使う必要はありません[/note]
 betterquesting.quest.VaD7wEIUSlm2G8j5FMQFlw.name=ブラッディ・ヘル
 betterquesting.quest.VaD7wEIUSlm2G8j5FMQFlw.desc=[quest]ブラッディ・ヘル[/quest]%n%n§6機械タイプ: §a血の祭壇§r | §a錬金術化学セット§r | §a束縛の儀式§r%n%nイギリス製だと思ったでしょう？ (訳注: "ブラッディ・ヘル" はイギリス英語の悪態)%n%n[warn]このマルチブロックには7つのTierがあります。任意タスクはTier 1のみが対象です。[/warn]%n%n§9残りも頑張ってください。
 betterquesting.quest.-7q3vNsBSZSq5azIVoPKmw.name=バッファ付きエネルギーハッチ LV
@@ -15610,7 +15610,7 @@ betterquesting.quest.GKm6kqbkSj2EaMqoYMX4Xw.name=より速いアーク、より�
 betterquesting.quest.GKm6kqbkSj2EaMqoYMX4Xw.desc=[quest]球電[/quest]%n%n§6機械タイプ: §a(プラズマ/電気)アーク炉§r | §a核融合炉§r | §a恒星核生成機§r%n%n[note]この構造体には少なくともインフィニティコイルが必要です[/note]%n%n球電には§c4§rつのレベルがあり、それぞれ異なるモードが解放されます。%n%n§9T1§r: アーク炉%n§9T2§r: プラズマアーク炉%n§9T3§r: 核融合炉%n§9T4§r: 恒星核生成機%n%n基本構造がT1です。%n本体に重力レンズを入れるとT2が解放されます。%nT2の構造体を作り、本体に球電強化チップを入れるとT3が解放されます。%n高度な高出力コイルでT4が解放されます。%n%n§5ワイヤレスモード§r%n%nT4の球電でワイヤレスEUモードが解放されます。%n処理時間は§c3.2§r秒で固定となり、EUコストは§c64倍§rになります。%n%n本体に強化チップを追加で入れると、EUが増える代わりに処理時間を短縮できます。%n%n処理時間 = 基本値 / 強化チップのスタック数%nEUコスト = レシピの値 × 強化チップのスタック数 ^ §c2§r × §c64§r%n%n§6 --- 機械モード --- §r%n%n§aプラズマ/電気アーク炉§r:%n%n並列数 = §c2§r ^ (コンパクト核融合コイルのTier × (コイルTier - §c10§r))%n%n§a核融合炉§r:%n%n最大EU消費: §c4§r ^ (コンパクト核融合コイルのTier - §c2§r) × §c1.8§r ^ (フィールド発生器のTier - §c1§r)%n並列数§c65,536§r | §9パーフェクトオーバークロック§r%n実行できるレシピの最大Tierはコンパクト核融合コイルのTierで制限されます。%n%n§a恒星核生成機§r:%n%n並列数はほぼ無制限 | フィールド発生器をアップグレードすると速度が上がります%nEU補正: §c1§r - §r9.9%%§r × (フィールド発生器のTier - §c1§r)%n%n[note]§aドライバー§rでモードを切り替えられます[/note]
 betterquesting.quest.ll-JscZAS8m3DT7mZExPkg.name=§c§l虚無を満たせ
 betterquesting.quest.ll-JscZAS8m3DT7mZExPkg.desc=安定化虚空物質。ここまで来たなら、この先のステップへの準備は本当に整っています。%n%nツイストトークンを手に入れるにはこの液体が§c51K§r必要で、まあ…巨大な資源の消費先です。%n頑張ってください！
-betterquesting.quest.Zci-faB5RKCiluWF-lFV7A.name=§6§lついにスターゲートを達成した！
+betterquesting.quest.Zci-faB5RKCiluWF-lFV7A.name=§6§lついにスターゲイトを達成した！
 betterquesting.quest.Zci-faB5RKCiluWF-lFV7A.desc=フラスコには、各Tier専用の部品・回路・超伝導体がそれぞれ§c10万§r個と、大量の液体素材が必要です。
 betterquesting.quest.3DSvyMFFRZWvuIG2Z5FbsQ.name=燃料棒
 betterquesting.quest.3DSvyMFFRZWvuIG2Z5FbsQ.desc=[quest]反物質燃料棒[/quest]%n%n反物質燃料棒は、クラフト素材として、また人工恒星の燃料として使われるエンドゲームのTwist素材です。%n%nすぐにより良い方法が手に入るので、今すぐパッシブ化(自動化)しようと焦る必要はありませんが、先に進むにつれて安定して生産できるようになっておくべきです。
@@ -15661,9 +15661,9 @@ betterquesting.quest.WmA_ru82SV-NPp5mBIkNlA.desc=[quest]レーザー隕石採掘
 betterquesting.quest.RuM2UtcPQ72shh5mJRKkIw.name=レーザースマートノード
 betterquesting.quest.RuM2UtcPQ72shh5mJRKkIw.desc=[quest]レーザースマートノード[/quest]%n%nTwistのレーザースマートノードを使うと、Mini-Active Transformerのようにレーザーを別々の方向に分岐できます。%n%n素のGTNHのLaser Mirrorの代わりとして、Twist版なら複数の機械や設備にレーザーを均等に分配するのがずっと簡単になります。
 betterquesting.quest.sdZi3PUVQ1e-LgIDuiDGog.name=稲妻の尖塔
-betterquesting.quest.sdZi3PUVQ1e-LgIDuiDGog.desc=[quest]稲妻の尖塔[/quest]%n%n§6機械タイプ: §aMulti 避雷針§r%n%n最大で§c512§r本の避雷針 (I)を格納できます。%n各避雷針は落雷1回につき§c28 MEU§rを生産し、§c280 MEU§rを蓄えます。%n%n落雷ごとにCryotheumを§c128L§r、溶融鉄を§c72L§r × (避雷針の本数) 消費します。%n%n定量の入力が必要です。入力が多すぎても少なすぎても失敗します。%n%n§r[note]発電に§c雷雨§rの天候は関係ありません[/note]%n%n[warn]§aドライバー§rでモードを切り替えます。[/warn]%n[warn]避雷針を取り出す前に内部キャッシュをクリアしてください。[/warn]%n[warn]機械を解体する前に、避雷針をすべて取り出してください。[/warn]%n%n[note]§aワイヤーカッター§rでアニメーションのオン/オフを切り替えられます。[/note]
-betterquesting.quest.CuygzBUiRgOeq3ePAYQl6g.name=§9§l液体スターゲート？
-betterquesting.quest.CuygzBUiRgOeq3ePAYQl6g.desc=はい、読み間違いではありません。液体スターゲートです。楽しんでください！
+betterquesting.quest.sdZi3PUVQ1e-LgIDuiDGog.desc=[quest]稲妻の尖塔[/quest]%n%n§6機械タイプ: §aMulti 避雷針§r%n%n最大で§c512§r本の避雷針 (I)を格納できます。%n各避雷針は落雷1回につき§c28 MEU§rを生産し、§c280 MEU§rを蓄えます。%n%n落雷ごとにクリオジウムを§c128L§r、溶融鉄を§c72L§r × (避雷針の本数) 消費します。%n%n定量の入力が必要です。入力が多すぎても少なすぎても失敗します。%n%n§r[note]発電に§c雷雨§rの天候は関係ありません[/note]%n%n[warn]§aドライバー§rでモードを切り替えます。[/warn]%n[warn]避雷針を取り出す前に内部キャッシュをクリアしてください。[/warn]%n[warn]機械を解体する前に、避雷針をすべて取り出してください。[/warn]%n%n[note]§aワイヤーカッター§rでアニメーションのオン/オフを切り替えられます。[/note]
+betterquesting.quest.CuygzBUiRgOeq3ePAYQl6g.name=§9§l液体スターゲイト？
+betterquesting.quest.CuygzBUiRgOeq3ePAYQl6g.desc=はい、読み間違いではありません。液体スターゲイトです。楽しんでください！
 betterquesting.quest.8QS3aPupShCb31sEssL3ZA.name=Ludicrous Voltage
 betterquesting.quest.8QS3aPupShCb31sEssL3ZA.desc=LuV Tier向けのTwistマルチブロックです。
 betterquesting.quest.LUKxwtJvSeOsn0sc_dQNXQ.name=何でも粉砕
@@ -15677,7 +15677,7 @@ betterquesting.quest.7g1JEtT_QR-TzsunjUMl_Q.desc=[quest]メガアレイ[/quest]%
 betterquesting.quest.dHzsOIq2QOOW12qzkiXuzQ.name=メガレンガ高炉
 betterquesting.quest.dHzsOIq2QOOW12qzkiXuzQ.desc=[quest]MBBF[/quest]%n%n§6機械タイプ:§r §a溶鉱炉§r%n%n基本レシピ時間 = §c240§r秒 | 錬鉄と石炭の入力を増やすと処理時間が短縮されます%n%n計算式 = 基本値 × 並列数 / ((§c1§r + §c4§r × 鉄/錬鉄の入力比率) × sqrt(石炭/コークスの入力量))%n%n石炭/コークスの入力はすべて一度に消費されます | 鉄/錬鉄の入力のうち§c50%%§rを処理します%n%n最低燃料必要量 = §c2§r × 処理する鉄/錬鉄の量%n%n最大効率§c800%%§rに達するには、§c8§r時間の連続稼働が必要です。%n%n原始モードでは、通常の溶鉱炉のようにすべての原始的なレシピを処理できますが、錬鉄は処理できなくなります。%n%n[note]§aドライバー§rでモードを切り替えられます[/note]%n%n-------------------------%n%nメガレンガ高炉は§933x24x33§rのDTPF型マルチブロックで、コークスブロックを燃料に、膨大な量の鉄/錬鉄インゴットを鋼鉄に加工するために使います。%n%n§d一部執筆: Annie Pendragon
 betterquesting.quest.zTXR_riBRDyW1MBTXB9mIA.name=メガナクアダ反応炉
-betterquesting.quest.zTXR_riBRDyW1MBTXB9mIA.desc=[quest]メガナクアダ反応炉[/quest]%n%n§r機械タイプ: §aナクアダ反応炉%n%n§r[warn]ダイナモハッチの容量が足りないと機械が停止します！[/warn]%n%n§r最大§c1000 §r並列で稼働できます。%n%n連続稼働すると、§c24時間§rかけて§9冷却材§rと§c励起液体§rの消費量が§c50%% §rまで減少します。この軽減効果は反応炉が停止している間に減衰します。%n%n§9§r使用可能な§9冷却材§r:%n1000 L/s : §d105%%§r : §9IC2 Coolant§r%n1000 L/s : §d150%% §r: §9Super Coolant§r%n1000 L/s : §d275%% §r: §9Cryotheum§r%n20 L/s : §d500%% §r: §9Tachyon Rich Temporal Fluid§r%n%n使用可能な§c励起液体§r:%n180 L/s : §d電力2倍 §r: §cMolten Caesium§r%n180 L/s : §d電力3倍 §r: §cMolten Uranium-235§r%n20 L/s : §d電力4倍 §r: §cMolten Naquadah§r%n20 L/s : §d電力16倍 §r: §cMolten Atomic Seperation Catalyst§r%n20 L/s : §d電力64倍 §r: §cSpatially Enlarged Fluid§r%n%n上記の消費量は基本値です。%n%n§dクエスト追加: TheBigCheesish
+betterquesting.quest.zTXR_riBRDyW1MBTXB9mIA.desc=[quest]メガナクアダ反応炉[/quest]%n%n§r機械タイプ: §aナクアダ反応炉%n%n§r[warn]ダイナモハッチの容量が足りないと機械が停止します！[/warn]%n%n§r最大§c1000 §r並列で稼働できます。%n%n連続稼働すると、§c24時間§rかけて§9冷却材§rと§c励起液体§rの消費量が§c50%% §rまで減少します。この軽減効果は反応炉が停止している間に減衰します。%n%n§9§r使用可能な§9冷却材§r:%n1000 L/s : §d105%%§r : §9IC2 Coolant§r%n1000 L/s : §d150%% §r: §9Super Coolant§r%n1000 L/s : §d275%% §r: §9クリオジウム§r%n20 L/s : §d500%% §r: §9Tachyon Rich Temporal Fluid§r%n%n使用可能な§c励起液体§r:%n180 L/s : §d電力2倍 §r: §cMolten Caesium§r%n180 L/s : §d電力3倍 §r: §cMolten Uranium-235§r%n20 L/s : §d電力4倍 §r: §cMolten Naquadah§r%n20 L/s : §d電力16倍 §r: §cMolten Atomic Seperation Catalyst§r%n20 L/s : §d電力64倍 §r: §cSpatially Enlarged Fluid§r%n%n上記の消費量は基本値です。%n%n§dクエスト追加: TheBigCheesish
 betterquesting.quest.S3_uedI4Rbu9YSc7omRXYw.name=メガソーラーパネル工場
 betterquesting.quest.S3_uedI4Rbu9YSc7omRXYw.desc=[quest]メガソーラーパネル工場[/quest]%n%n機械タイプ: §aソーラー工場§r%n%n§9パーフェクト§rオーバークロック。%n%nレシピ時間倍率 = §c100%%§r / §bコンポーネント組立ライン外装§rのTier
 betterquesting.quest.sLx-wNh_QKmCYG7o3I7PsA.name=§6§lMEGA ULTIMATE MEGA VOLTAGE OF MEGA

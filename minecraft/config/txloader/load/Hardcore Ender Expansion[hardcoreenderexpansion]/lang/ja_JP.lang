@@ -29,7 +29,7 @@ tile.endiumOre.bacon.name=Baconium Ore
 tile.stardustOre.name=Stardust Ore
 tile.igneousRockOre.name=Igneous Rock Ore
 tile.instabilityOrbOre.name=Instability Orb Ore
-tile.enderGoo.name=エンダー・グー
+tile.enderGoo.name=エンダーグー
 tile.endiumBlock.name=エンディウムブロック
 tile.endiumBlock.bacon.name=Baconium Block
 tile.endStoneTerrain.name=End Stone
@@ -132,7 +132,7 @@ item.spectralTear.bacon.name=霊的なベーコン
 item.livingMatter.name=生命の物質
 item.livingMatter.bacon.name=生命のベーコン
 item.curseAmulet.name=呪われた魔除け
-item.bucketEnderGoo.name=エンダー・グー入りバケツ
+item.bucketEnderGoo.name=エンダーグー入りバケツ
 item.knowledgeNote.name=知識のメモ
 item.knowledgeNote.bacon.name=知識のベーコン
 item.enhancedBrewingStand.name=発展型醸造台
@@ -383,7 +383,7 @@ challenge.difficulty.mediumorhard=Normal / Hard difficulty
 
 baconizer.bacon=bacon
 
-fluid.enderGoo=エンダー・グー
+fluid.enderGoo=エンダーグー
 
 # Baubles (Expanded) Compat
 baubletype.belt=Equippable in the §aBelt§7 slot

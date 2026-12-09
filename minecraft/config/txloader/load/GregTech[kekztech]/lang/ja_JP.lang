@@ -52,7 +52,7 @@ tile.kekztech_tfftstoragefield_block.hint.4=ヒント 4 ドット: Tier EV 以�
 
 # -------- Lapotronic Super Capacitor: Structure Blocks
 tile.kekztech_lapotronicenergyunit_block.name=ラポトロニック外装/キャパシター
-tile.kekztech_lapotronicenergyunit_block.0.name=ラポトロニックスーパーキャパシター外装
+tile.kekztech_lapotronicenergyunit_block.0.name=ラポトロンスーパーキャパシター外装
 tile.kekztech_lapotronicenergyunit_block.1.name=ラポトロニックキャパシター (IV)
 tile.kekztech_lapotronicenergyunit_block.2.name=ラポトロニックキャパシター (LuV)
 tile.kekztech_lapotronicenergyunit_block.3.name=ラポトロニックキャパシター (ZPM)
@@ -63,7 +63,7 @@ tile.kekztech_lapotronicenergyunit_block.7.name=ラポトロンキャパシタ�
 tile.kekztech_lapotronicenergyunit_block.8.name=エクストリームアルティメットキャパシター (UEV)
 tile.kekztech_lapotronicenergyunit_block.9.name=インセインアルティメットキャパシター (UIV)
 tile.kekztech_lapotronicenergyunit_block.10.name=メガアルティメットキャパシター (UMV)
-tile.kekztech_lapotronicenergyunit_block.desc=ラポトロニックスーパーキャパシターの部品
+tile.kekztech_lapotronicenergyunit_block.desc=ラポトロンスーパーキャパシターの部品
 
 # -------- Thaumium Reinforced Jar: Block
 tile.kekztech_thaumiumreinforcedjar_block.name=魔導金属で強化された保護瓶
@@ -172,7 +172,7 @@ kekztech.infodata.tank.tfft.auto_voiding=自動消去: %b
 kekztech.structure.glass_incompatible=§cガラスの構成に互換性なし
 
 kekztech.multiblock.LapotronicSuperCapacitor.machine_type=エネルギー貯蔵、LSC
-kekztech.multiblock.LapotronicSuperCapacitor.casing=ラポトロニック・スーパーキャパシター外装
+kekztech.multiblock.LapotronicSuperCapacitor.casing=ラポトロンスーパーキャパシター外装
 kekztech.multiblock.LapotronicSuperCapacitor.capacitor=ラポトロニックキャパシター
 kekztech.multiblock.LapotronicSuperCapacitor.structure_footer=空でないキャパシターは全体の50%以上あれば十分です
 

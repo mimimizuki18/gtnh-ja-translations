@@ -1,5 +1,5 @@
-item.ifu_buildingKit.name=ダウンジングロッド
-gui.ifu_buildingKit.title=ダウンジングロッド
+item.ifu_buildingKit.name=ダウジングロッド
+gui.ifu_buildingKit.title=ダウジングロッド
 itemGroup.IFU=IFU
 IFU.FindTarget=探知対象: %s
 IFU.description1=探したい鉱石ブロックをインベントリ内に配置してください

@@ -84,10 +84,10 @@ ingameinfoxml.tag.italic.desc=斜体 (§o見本§r)。
 ingameinfoxml.tag.reset.desc=書式をリセットする。
 
 # gui - tag list - misc
-ingameinfoxml.tag.memmax.desc=最大メモリ量。
-ingameinfoxml.tag.memtotal.desc=確保済みメモリ量。
-ingameinfoxml.tag.memfree.desc=空きメモリ量。
-ingameinfoxml.tag.memused.desc=使用中のメモリ量。
+ingameinfoxml.tag.memmax.desc=最大メモリー量。
+ingameinfoxml.tag.memtotal.desc=確保済みメモリー量。
+ingameinfoxml.tag.memfree.desc=空きメモリー量。
+ingameinfoxml.tag.memused.desc=使用中のメモリー量。
 ingameinfoxml.tag.fps.desc=現在のFPS。
 ingameinfoxml.tag.resourcepack.desc=現在のリソースパック。
 ingameinfoxml.tag.entitiesrendered.desc=描画中のエンティティ数。

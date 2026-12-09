@@ -560,7 +560,7 @@ achievement.botania:l20ShardUse.desc=力がXXのラピュタの破片で大地�
 achievement.botania:gaiaGuardianNoArmor=終末のミュートロギア
 achievement.botania:gaiaGuardianNoArmor.desc=防具を装備せずにガイアの守護者を討伐する
 achievement.botania:rankSSPick=六兆年と一夜物語
-achievement.botania:rankSSPick.desc=ランクSSのテラシャッテラーで世界を掘り進む
+achievement.botania:rankSSPick.desc=ランクSSのテラシャッタラーで世界を掘り進む
 achievement.botania:superCorporeaRequest=いんべーだーがーる
 achievement.botania:superCorporeaRequest.desc=コーポリア・インデックスで50000個以上の単一アイテムの要求を成功させる
 achievement.botania:pinkinator=DECORATOR
@@ -2957,7 +2957,7 @@ botania.page.medumone1=&oそのクレジット、偽物っぽい&r...
 # -- MARIMORPHOSIS
 botania.entry.marimorphosis=マリモルフォシス
 botania.tagline.marimorphosis=新たな石を生成
-botania.page.marimorphosis0=&7《&1マルモルフォシス&7／Marimorphosis》&0は、周囲の&1石&0をブロックを変質させる花です。変質すると、8種類の&7《&1変質した石&7／Metamorphic Stone》&0のいずれかになります。8種類すべての石が生成されますが、バイオームによって生成されやすさは変わります。これらを使って、石レンガ、模様入り石レンガ、ハーフブロック、階段、&7《&1花びらの調合台&7／Petal Apothecary》&0の別バージョンを作ることができます。
+botania.page.marimorphosis0=&7《&1マリモルフォシス&7／Marimorphosis》&0は、周囲の&1石&0をブロックを変質させる花です。変質すると、8種類の&7《&1変質した石&7／Metamorphic Stone》&0のいずれかになります。8種類すべての石が生成されますが、バイオームによって生成されやすさは変わります。これらを使って、石レンガ、模様入り石レンガ、ハーフブロック、階段、&7《&1花びらの調合台&7／Petal Apothecary》&0の別バージョンを作ることができます。
 botania.page.marimorphosis1=様々な&1変質した石&0
 botania.page.marimorphosis3=ClariSの楽曲のようにカラフル
 botania.page.marimorphosis2=&oこの花はとてもナイスだ&r
@@ -3348,7 +3348,7 @@ botania.page.avatar2=それってアニメ？
 # -- FEL PUMPKIN
 botania.entry.felPumpkin=フェル・パンプキン
 botania.tagline.felPumpkin=ブレイズを召喚できるカボチャ
-botania.page.felPumpkin0=&7《&1フェル・パンプキン&7／Fel Pumpkin》&0は、倒したモンスターのフェル・スピリットを&1カボチャ&0に注入したものです。この卑しいカボチャは、&1スノウゴーレム&0のように&1鉄格子&02つの上に置くことで&1ブレイズ&0をスポーンさせれます。<br>これによりスポーンした&1ブレイズ&0は、少量の&1ブレイズロッド&0ではなくそこそこの量の&1ブレイズパウダー&0をドロップします。
+botania.page.felPumpkin0=&7《&1フェル・パンプキン&7／Fel Pumpkin》&0は、倒したモンスターのフェル・スピリットを&1カボチャ&0に注入したものです。この卑しいカボチャは、&1スノーゴーレム&0のように&1鉄格子&02つの上に置くことで&1ブレイズ&0をスポーンさせれます。<br>これによりスポーンした&1ブレイズ&0は、少量の&1ブレイズロッド&0ではなくそこそこの量の&1ブレイズパウダー&0をドロップします。
 botania.page.felPumpkin1=ウォーロックが再び弱体化されます
 
 # - MYSTICAL INSTRUMENTS

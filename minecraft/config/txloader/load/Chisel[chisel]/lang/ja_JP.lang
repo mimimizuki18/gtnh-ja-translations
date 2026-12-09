@@ -4,7 +4,7 @@
 stat.blockChiseled=ノミでブロックを彫刻した回数
 
 #Entity localizations
-entity.chisel.snowman.name=スノウゴーレム
+entity.chisel.snowman.name=スノーゴーレム
 
 item.chisel.nomobspawnsonthisblock.desc=このブロックにはMobがスポーンしません
 

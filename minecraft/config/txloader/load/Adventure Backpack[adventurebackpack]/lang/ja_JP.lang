@@ -32,7 +32,7 @@ item.adventurebackpack:hose_rightTank_drink.name=ホース: 左タンク／排�
 item.adventurebackpack:hoseUseless.name=ホース: バックパックなし
 
 ## Wearables
-item.adventurebackpack:adventureBackpack.name=アドベンチャーバックバック
+item.adventurebackpack:adventureBackpack.name=アドベンチャーバックパック
 item.adventurebackpack:copterPack.name=コプターパック
 item.adventurebackpack:coalJetpack.name=内燃式ジェットパック
 

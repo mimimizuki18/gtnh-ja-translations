@@ -207,7 +207,7 @@ ae2fc.gui.magnet.blacklist=ブラックリスト
 error.unknown=不明
 
 ae2fc.key.OpenTerminal=無線ユニバーサルターミナルを開く
-ae2fc.key.OpenCraftingTerminal=無線ユニバーサルクラフティングターミナルを開く
+ae2fc.key.OpenCraftingTerminal=無線ユニバーサルクラフトターミナルを開く
 ae2fc.key.OpenLevelTerminal=無線ユニバーサルレベルターミナルを開く
 ae2fc.key.OpenInterfaceTerminal=無線ユニバーサルインターフェースターミナルを開く
 ae2fc.key.OpenPatternTerminal=無線ユニバーサルパターンターミナルを開く

@@ -93,7 +93,7 @@ achievement.tile.DysonSwarmControlPrimary=ダイソンスウォームコント�
 achievement.tile.DysonSwarmControlPrimary.desc=このアイテムのレシピをNEIで確認してください。
 achievement.tile.DysonSwarmDeploymentUnitCasing=ダイソンスウォームモジュール展開ユニットベース外装
 achievement.tile.DysonSwarmDeploymentUnitCasing.desc=このアイテムのレシピをNEIで確認してください。
-achievement.gt.blockmachines.dysonswarm=ダイソンスォーム管理ユニット
+achievement.gt.blockmachines.dysonswarm=ダイソンスウォーム管理ユニット
 achievement.gt.blockmachines.dysonswarm.desc=このアイテムのレシピをNEIで確認してください。
 achievement.item.dysonSwarmModule=ダイソンスウォームモジュール
 achievement.item.dysonSwarmModule.desc=このアイテムのレシピをNEIで確認してください。
@@ -206,7 +206,7 @@ gt.blockmachines.multimachine.ig.siphon.lore2=EU -> 流体交換
 gt.blockmachines.multimachine.ig.siphon.lore3=その名前は定義上間違ってるんだが...
 
 # Dyson Swarm
-gt.blockmachines.multimachine.ig.dyson.name=ダイソンスォーム管理ユニット
+gt.blockmachines.multimachine.ig.dyson.name=ダイソンスウォーム管理ユニット
 gt.blockmachines.multimachine.ig.dyson.type=ダイソンスウォーム
 gt.blockmachines.multimachine.ig.dyson.desc1=ダイソンスウォームモジュールを入力バスに配置して次の星に送ります
 gt.blockmachines.multimachine.ig.dyson.desc2=最大§a10,000個§7のモジュール1個あたり§a%s*§9§lD§r §7EU/tを出力します
@@ -448,7 +448,7 @@ ig.infodata.gas_siphon.fluid.fmt=液体: §e%s§rL/s §9%s§r
 ig.infodata.gas_siphon.eu_required.fmt=必要なEU/t: §e%s§r EU/t
 
 # Multiblocks
-gt.blockmachines.dysonswarm.name=ダイソンスォーム管理ユニット
+gt.blockmachines.dysonswarm.name=ダイソンスウォーム管理ユニット
 gt.blockmachines.planetarygassiphon.name=惑星ガスサイフォン
 gt.blockmachines.projectmoduleassemblert1.name=宇宙組立モジュール Mk-I
 gt.blockmachines.projectmoduleassemblert2.name=宇宙組立モジュール Mk-II
