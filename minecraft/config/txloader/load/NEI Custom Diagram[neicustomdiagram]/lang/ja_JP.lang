@@ -1,14 +1,14 @@
 neicustomdiagram.api.stacksize=スタック数: %,d
 neicustomdiagram.api.hasnbt=NBTタグを持ちます (<Shift>で閲覧)
-neicustomdiagram.api.cycleindex=Cycle index: %,d / %,d
-neicustomdiagram.api.cycleindexwithshift=Cycle index: %,d / %,d (<Shift> to view)
-neicustomdiagram.api.cyclecomponents=Cycle components:
-neicustomdiagram.api.excesscyclecomponents=(+%,d more)
+neicustomdiagram.api.cycleindex=切り替え番号: %,d / %,d
+neicustomdiagram.api.cycleindexwithshift=切り替え番号: %,d / %,d（<Shift>で表示）
+neicustomdiagram.api.cyclecomponents=切り替える要素:
+neicustomdiagram.api.excesscyclecomponents=（ほか %,d 個）
 neicustomdiagram.api.showalldiagrams=全ての図表を表示
 
 neicustomdiagram.util.capacity=容量: %,d
-neicustomdiagram.util.fluidcontainercontents=Contents:
-neicustomdiagram.util.emptyfluidcontainer=Empty container:
+neicustomdiagram.util.fluidcontainercontents=中身:
+neicustomdiagram.util.emptyfluidcontainer=空の容器:
 
 neicustomdiagram.util.gregtech5.materialinfohot=熱に注意！
 neicustomdiagram.util.gregtech5.materialinfocold=低温に注意！
@@ -18,10 +18,10 @@ neicustomdiagram.util.gregtech5.outputchance=確率: %.2f%%
 neicustomdiagram.util.gregtech5.recipecleanroom=クリーンルームが必要
 neicustomdiagram.util.gregtech5.recipelowgravity=低重力が必要
 
-neicustomdiagram.generators.debug.nbtviewer.groupname=NBT Viewer
+neicustomdiagram.generators.debug.nbtviewer.groupname=NBTビューアー
 
 neicustomdiagram.generators.debug.ruler.groupname=デバッグ定規
-neicustomdiagram.generators.debug.ruler.slotlabel=Slot (%02d, %02d)
+neicustomdiagram.generators.debug.ruler.slotlabel=スロット（%02d, %02d）
 
 neicustomdiagram.generators.enderstorage.chestoverview.groupname=エンダーチェストオーバービュー
 neicustomdiagram.generators.enderstorage.chestoverview.globalbutton=公開周波数を閲覧
@@ -44,17 +44,17 @@ neicustomdiagram.generators.enderstorage.tankoverview.personallabel=個人用周
 neicustomdiagram.generators.enderstorage.tankoverview.frequencyslot=周波数
 neicustomdiagram.generators.enderstorage.tankoverview.tankslot=タンクの内容物
 neicustomdiagram.generators.enderstorage.tankoverview.nodataheader=タンクのデータが見つかりません！
-neicustomdiagram.generators.enderstorage.tankoverview.nodatasubheader1=On the server, it will be viewed by operators
-neicustomdiagram.generators.enderstorage.tankoverview.nodatasubheader2=or if the config option is enabled.
+neicustomdiagram.generators.enderstorage.tankoverview.nodatasubheader1=サーバーでは、オペレーターなら見られます
+neicustomdiagram.generators.enderstorage.tankoverview.nodatasubheader2=（設定で有効にした場合はだれでも見られます）
 
-neicustomdiagram.generators.forge.fluidcontainers.groupname=Forge Fluid Containers
+neicustomdiagram.generators.forge.fluidcontainers.groupname=Forgeの液体容器
 neicustomdiagram.generators.forge.fluidcontainers.fluidlabel=流体
-neicustomdiagram.generators.forge.fluidcontainers.fluidnamelabel=Internal name: %s
+neicustomdiagram.generators.forge.fluidcontainers.fluidnamelabel=内部名: %s
 neicustomdiagram.generators.forge.fluidcontainers.blocklabel=ブロック
-neicustomdiagram.generators.forge.fluidcontainers.gregtechitemlabel=GregTech display item
-neicustomdiagram.generators.forge.fluidcontainers.containersslot=Containers
+neicustomdiagram.generators.forge.fluidcontainers.gregtechitemlabel=GregTechの表示用アイテム
+neicustomdiagram.generators.forge.fluidcontainers.containersslot=容器
 
-neicustomdiagram.generators.forge.oredictionary.groupname=Forge Ore Dictionary
+neicustomdiagram.generators.forge.oredictionary.groupname=Forgeの鉱石辞書
 neicustomdiagram.generators.forge.oredictionary.orenamelabel=鉱石名
 
 neicustomdiagram.generators.forge.worldgenloot.groupname=ワールド生成のお宝
@@ -101,7 +101,7 @@ neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.troll_garden=
 neicustomdiagram.generators.forge.worldgenloot.twilightforest.loot.troll_vault=トロールの金庫
 
 neicustomdiagram.generators.gregtech5.circuits.groupname=GregTech電子回路
-neicustomdiagram.generators.gregtech5.circuits.tierlabel=%s tier
+neicustomdiagram.generators.gregtech5.circuits.tierlabel=%s ティア
 neicustomdiagram.generators.gregtech5.circuits.circuitboardsslot=回路基板
 neicustomdiagram.generators.gregtech5.circuits.circuitlinesslot=回路ライン
 neicustomdiagram.generators.gregtech5.circuits.individualcircuitsslot=シンプル回路
@@ -116,7 +116,7 @@ neicustomdiagram.generators.gregtech5.circuits.assemblingmachinelabel=組立機�
 neicustomdiagram.generators.gregtech5.circuits.assemblinglinelabel=組立ラインのレシピあり
 neicustomdiagram.generators.gregtech5.circuits.circuitassemblingmachinelabel=回路組立機のレシピあり
 neicustomdiagram.generators.gregtech5.circuits.recipeindexlabel=表示中のレシピ: %d / %d
-neicustomdiagram.generators.gregtech5.circuits.missingcombinationslabel=Some combinations are invalid!
+neicustomdiagram.generators.gregtech5.circuits.missingcombinationslabel=無効な組み合わせがあります！
 neicustomdiagram.generators.gregtech5.circuits.requirescleanroomlabel=クリーンルームが必要
 neicustomdiagram.generators.gregtech5.circuits.requireslowgravitylabel=低重力が必要
 neicustomdiagram.generators.gregtech5.circuits.recipeiteminputsslot=%d番目のアイテム
@@ -203,7 +203,7 @@ neicustomdiagram.generators.gregtech5.materialparts.specialpipesslot=特殊な�
 
 neicustomdiagram.generators.gregtech5.materialtools.groupname=GregTech 素材ツール
 neicustomdiagram.generators.gregtech5.materialtools.handlelabel=持ち手
-neicustomdiagram.generators.gregtech5.materialtools.prefixlabel=Ore prefix: %s
+neicustomdiagram.generators.gregtech5.materialtools.prefixlabel=鉱石辞書の接頭辞: %s
 neicustomdiagram.generators.gregtech5.materialtools.primarymateriallabel=主要素材: %s
 neicustomdiagram.generators.gregtech5.materialtools.secondarymateriallabel=副次素材: %s
 neicustomdiagram.generators.gregtech5.materialtools.toolpartsslot=ツール部品
@@ -217,12 +217,12 @@ neicustomdiagram.generators.gregtech5.materialtools.electricscannersslot=電動�
 
 neicustomdiagram.generators.gregtech5.oredictionary.groupname=GregTech鉱石辞書
 neicustomdiagram.generators.gregtech5.oredictionary.materialnamelabel=素材名
-neicustomdiagram.generators.gregtech5.oredictionary.prefixnamelabel=Ore prefix name
-neicustomdiagram.generators.gregtech5.oredictionary.unifyslot=Unified items
-neicustomdiagram.generators.gregtech5.oredictionary.allslot=All associated items
+neicustomdiagram.generators.gregtech5.oredictionary.prefixnamelabel=鉱石辞書の接頭辞名
+neicustomdiagram.generators.gregtech5.oredictionary.unifyslot=統一されたアイテム
+neicustomdiagram.generators.gregtech5.oredictionary.allslot=関連するすべてのアイテム
 
-neicustomdiagram.generators.gregtech5.oreprefixes.groupname=GregTech Ore Prefixes
-neicustomdiagram.generators.gregtech5.oreprefixes.prefixlabel=Ore prefix: %s
+neicustomdiagram.generators.gregtech5.oreprefixes.groupname=GregTechの鉱石辞書接頭辞
+neicustomdiagram.generators.gregtech5.oreprefixes.prefixlabel=鉱石辞書の接頭辞: %s
 
 neicustomdiagram.generators.gregtech5.oreprocessing.groupname=GregTech 鉱石処理
 neicustomdiagram.generators.gregtech5.oreprocessing.oreslot=処理する鉱石
@@ -249,19 +249,19 @@ neicustomdiagram.generators.gregtech5.oreprocessing.mixerlabel=その他のミ�
 neicustomdiagram.generators.gregtech5.oreprocessing.autoclavelabel=その他のオートクレーブのレシピ
 neicustomdiagram.generators.gregtech5.oreprocessing.additionalrecipeoutputsslot=その他のレシピの出力
 
-neicustomdiagram.generators.gregtech5.recipedebugger.groupname=GregTech Recipe Debugger
-neicustomdiagram.generators.gregtech5.recipedebugger.totalrecipecount=Total recipes: %,d
-neicustomdiagram.generators.gregtech5.recipedebugger.diagramcount=Diagrams: %,d
-neicustomdiagram.generators.gregtech5.recipedebugger.menubutton=Return to menu
-neicustomdiagram.generators.gregtech5.recipedebugger.programmedcircuitsbutton=All programmed circuits
-neicustomdiagram.generators.gregtech5.recipedebugger.consumecircuitrecipesbutton=Recipes which consume circuits
-neicustomdiagram.generators.gregtech5.recipedebugger.unnecessarycircuitrecipesbutton=Recipes with unnecessary circuits
-neicustomdiagram.generators.gregtech5.recipedebugger.collidingrecipesbutton=Recipes with colliding inputs
-neicustomdiagram.generators.gregtech5.recipedebugger.voidingrecipesbutton=Recipes which void inputs
-neicustomdiagram.generators.gregtech5.recipedebugger.unequalcellrecipesbutton=Recipes which output unequal cells
-neicustomdiagram.generators.gregtech5.recipedebugger.smallvariantrecipesbutton=Recipes with tiny / small dusts or nuggets
-neicustomdiagram.generators.gregtech5.recipedebugger.badcraftingtablerecipesbutton=Crafting Table recipes with bad item stacks
-neicustomdiagram.generators.gregtech5.recipedebugger.wildcardLabel=Has wildcard damage
+neicustomdiagram.generators.gregtech5.recipedebugger.groupname=GregTechレシピデバッガー
+neicustomdiagram.generators.gregtech5.recipedebugger.totalrecipecount=レシピの総数: %,d
+neicustomdiagram.generators.gregtech5.recipedebugger.diagramcount=図の数: %,d
+neicustomdiagram.generators.gregtech5.recipedebugger.menubutton=メニューに戻る
+neicustomdiagram.generators.gregtech5.recipedebugger.programmedcircuitsbutton=すべてのプログラム回路
+neicustomdiagram.generators.gregtech5.recipedebugger.consumecircuitrecipesbutton=回路を消費するレシピ
+neicustomdiagram.generators.gregtech5.recipedebugger.unnecessarycircuitrecipesbutton=不要な回路があるレシピ
+neicustomdiagram.generators.gregtech5.recipedebugger.collidingrecipesbutton=入力が衝突するレシピ
+neicustomdiagram.generators.gregtech5.recipedebugger.voidingrecipesbutton=入力を消滅させるレシピ
+neicustomdiagram.generators.gregtech5.recipedebugger.unequalcellrecipesbutton=セルの数が合わないレシピ
+neicustomdiagram.generators.gregtech5.recipedebugger.smallvariantrecipesbutton=極小/小さな粉や塊を使うレシピ
+neicustomdiagram.generators.gregtech5.recipedebugger.badcraftingtablerecipesbutton=アイテムスタックがおかしい作業台レシピ
+neicustomdiagram.generators.gregtech5.recipedebugger.wildcardLabel=ダメージ値がワイルドカード
 neicustomdiagram.generators.gregtech5.recipedebugger.craftingtablelabel=作業台のレシピ
 neicustomdiagram.generators.gregtech5.recipedebugger.orewashingplantlabel=鉱石洗浄槽のレシピ
 neicustomdiagram.generators.gregtech5.recipedebugger.thermalcentrifugelabel=熱遠心分離機のレシピ

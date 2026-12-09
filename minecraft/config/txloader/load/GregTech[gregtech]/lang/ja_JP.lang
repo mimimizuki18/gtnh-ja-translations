@@ -2435,8 +2435,8 @@ GT5U.tooltip.manual_trafo.tapped_mode=タップモード:
 GT5U.tooltip.manual_trafo.touching_winding=%sに接する
 GT5U.tooltip.manual_trafo.tapped_hatch_tiers=%sに接するハッチは下から上へTier順に並べる必要があります
 GT5U.tooltip.windmill.any_color=%s（任意の色）
-GT5U.tooltip.windmill.any_type=%s (any)
-GT5U.tooltip.windmill.any_block=Any %s
+GT5U.tooltip.windmill.any_type=%s（種類は問わない）
+GT5U.tooltip.windmill.any_block=任意の%s
 
 # Tooltip flavor text
 gt.mbtt.flavor.spinmatron=マアヘスが道を示す...
@@ -4225,7 +4225,7 @@ GT5U.gui.text.status.incomplete=マルチブロック構造が不完全です
 GT5U.gui.text.x=X:
 GT5U.gui.text.y=Y:
 GT5U.gui.text.z=Z:
-GT5U.gui.text.dim=Dim:
+GT5U.gui.text.dim=ディメンション:
 GT5U.gui.text.dim.valid=ディメンション有効: はい
 GT5U.gui.text.dim.invalid=ディメンション有効: いいえ
 
@@ -4287,7 +4287,7 @@ GT5U.gui.circuit.timer.description=レッドストーンをパルス出力
 GT5U.gui.circuit.timer.data_description.pulses=パルス数
 GT5U.gui.circuit.timer.data_description.time=時間
 
-GT5U.gui.text.tick=%s tick
+GT5U.gui.text.tick=%s ティック
 GT5U.gui.text.tick.plural=%s tick
 GT5U.gui.text.second=%s秒
 GT5U.gui.text.second.plural=%s秒
@@ -4331,7 +4331,7 @@ GT5U.gui.text.LHC.beamenergykeV=現在のビームエネルギー %seV
 GT5U.gui.text.LHC.beamrate=現在のビームレート
 GT5U.gui.text.LHC.powercost=現在の消費電力: %s EU/t
 GT5U.gui.text.LHC.status=状態: %s
-GT5U.gui.text.LHC.off=Off
+GT5U.gui.text.LHC.off=オフ
 GT5U.gui.text.LHC.acceleratormode=ビームを加速中...
 GT5U.gui.text.LHC.collidermode=ビームを衝突中...
 GT5U.gui.text.LHC.completedcycles=完了したサイクル
@@ -4960,7 +4960,7 @@ GT5U.gui.tooltip.redstone_receiver.OR_Gate=ORゲート
 GT5U.gui.tooltip.redstone_receiver.NOR_Gate=NORゲート
 
 ## Arm
-gt.interact.desc.arm.any=Any
+gt.interact.desc.arm.any=任意
 gt.interact.desc.arm.Internal_Slot=§8内部スロット#
 gt.interact.desc.arm.Adjacent_Slot=§8隣接スロット#
 
@@ -5032,7 +5032,7 @@ gt.interact.desc.Item_Filter.Filter=§8フィルター:
 gt.interact.desc.Item_Filter.CheckMode=§8チェックモード
 
 ## Item Meter
-gt.interact.desc.Item_Meter.All=All
+gt.interact.desc.Item_Meter.All=すべて
 gt.interact.desc.Item_Meter.DetectSlot=§8検出するスロット #
 gt.interact.desc.Item_Meter.ItemThreshold=§8アイテムのしきい値
 
@@ -5083,7 +5083,7 @@ gt.interact.tooltip.Wireless_Activity.Enabled=機械が有効
 gt.interact.desc.Wireless_Fluid_Detector.FluidThreshold=§8流体のしきい値
 
 ## Wireless Item Detector
-gt.interact.desc.Item_Item_Detector.All=All
+gt.interact.desc.Item_Item_Detector.All=すべて
 gt.interact.desc.Item_Item_Detector.ItemThreshold=§8アイテムのしきい値
 gt.interact.desc.Item_Item_Detector.DetectSlot=§8検出するスロット #
 
@@ -6155,7 +6155,7 @@ gt.item.food.icecream_pitofdoomanddespair.name=破滅と絶望の穴のアイス
 gt.item.food.icecream_pitofdoomanddespair.tooltip=穴をのぞき込まないで。穴もまたこちらをのぞいている
 gt.item.food.icecream_masterofdreams.name=夢の支配者のアイスクリーム
 gt.item.food.icecream_masterofdreams.tooltip=夢のような味。本当に夢かもしれない
-gt.item.food.icecream_explosive.name=TNTwich
+gt.item.food.icecream_explosive.name=TNTサンド
 gt.item.food.icecream_explosive.tooltip=召し上がれ。あるいは、良い旅を\n警告: これを食べると文字どおり爆発します。本当に
 gt.item.food.icecream_notfound404.name=404 アイスクリームが見つかりません
 gt.item.food.icecream_notfound404.tooltip=冷凍庫が404を返しました。別の味を試してください
@@ -6940,7 +6940,7 @@ gt.item.naquarite_universal_insulator_foil.name=ナクアライト万能絶縁�
 gt.item.naquarite_universal_insulator_foil.tooltip=完璧な絶縁体！\nあらゆる熱、放射線、電気を吸収する
 
 ## Manafly
-gt.item.manafly.name=Manafly
+gt.item.manafly.name=マナフライ
 gt.item.manafly.tooltip=これをふるいにかけるなんて、あなたは怪物だ
 
 # NEI Display
@@ -6958,7 +6958,7 @@ GT5U.nei.display.voltage=電圧: %s EU/t %s
 GT5U.nei.display.amperage=アンペア数: %s A
 GT5U.nei.display.overclock=(OC)
 GT5U.nei.display.average=平均: %s EU/t %s
-GT5U.nei.display.windmill=Windmill
+GT5U.nei.display.windmill=風車
 GT5U.nei.display.require_heavy_mode=ヘビーモードが必要
 GT5U.nei.display.casing_tier=筐体のTier: %s
 GT5U.biomes.humidity=湿度:
@@ -8237,7 +8237,7 @@ gt.cover.info.button.bounds_notification.maximum=§7 (最大)§r
 gt.cover.wirelessdetector.redstone.tooltip=このカバーのレッドストーン信号出力時の挙動を変更します
 gt.cover.wirelessdetector.redstone.0=§8無線信号のみ
 gt.cover.wirelessdetector.redstone.1=§8無線信号と直接入力信号
-gt.time.tick.singular=tick
+gt.time.tick.singular=ティック
 gt.time.tick.plural=tick
 gt.time.second.singular=秒
 gt.time.second.plural=秒
@@ -9080,7 +9080,7 @@ abbrev.entangled_phononmedium=ロスレスフォノン伝達媒質
 abbrev.entangled_quarkgluonplasma=縮退クォークグルーオンプラズマ
 abbrev.entangled_eternity=エタニティー
 abbrev.entangled_hypogen=ハイポジェン
-abbrev.entangled_infinity=Infinity
+abbrev.entangled_infinity=インフィニティ
 abbrev.entangled_magmatter=マグマター
 abbrev.entangled_mhdcsm=MHDCSM
 abbrev.entangled_space=空間的に拡大された
