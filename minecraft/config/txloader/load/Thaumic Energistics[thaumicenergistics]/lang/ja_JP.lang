@@ -113,7 +113,7 @@ thaumicenergistics.research_page.TERESEARCH.1=科学者であると同時に神�
 tc.research_name.thaumicenergistics.TECORES=デジセンシア
 tc.research_text.thaumicenergistics.TECORES=デジタル・エッセンシア
 thaumicenergistics.research_page.TECORES.1=エッセンシア蒸留法の発見から、エッセンシアをデジタルに貯蔵することができるかもしれないと考えついた。<BR>§l形成コア§rと§l消滅コア§rを調査し、そこにちょっとした改造を施すことでエッセンシアをデジタル形式に変換・復元する機能を持たせられることがわかった。<BR>ただし、一部エッセンシアが有する腐食性から回路を保護するため、回路の周囲に水銀の層を設ける必要がある。
-thaumicenergistics.research_page.TECORES.2=§l拡散コア§r<BR>蒸留されたエッセンシアは比較的揮発性が高く、膨大なエネルギーを有するため、まず拡散させてからデジタル化する必要がある。拡散されたエッセンシアを保持するには、おそらく何らかのバッファーになるものが必要になるだろう。<LINE>§l凝集コア§r<BR>再物質化された拡散状態のエッセンシアを圧縮・結合させ、元の状態に戻す。こちらにも何らかのバッファーが必要だろう。
+thaumicenergistics.research_page.TECORES.2=§l拡散コア§r<BR>蒸留されたエッセンシアは比較的揮発性が高く、膨大なエネルギーを有するため、まず拡散させてからデジタル化する必要がある。拡散されたエッセンシアを保持するには、おそらく何らかのバッファになるものが必要になるだろう。<LINE>§l凝集コア§r<BR>再物質化された拡散状態のエッセンシアを圧縮・結合させ、元の状態に戻す。こちらにも何らかのバッファが必要だろう。
 
 # Research storage
 tc.research_name.thaumicenergistics.TESTORAGE=デジセンシア保存
@@ -124,7 +124,7 @@ thaumicenergistics.research_page.TESTORAGE.2=§lコンポーネント§r<BR>エ�
 # Research IO
 tc.research_name.thaumicenergistics.TEIO=デジセンシア輸送
 tc.research_text.thaumicenergistics.TEIO=エッセンシアをデジタルに移動！
-thaumicenergistics.research_page.TEIO.1=エッセンシアをデジタル化する方法を知った今、その知識を実務に活用する時だ。<LINE>§lインポート & エクスポート§r<BR>適切なコアをエッセンシア管とバッファー空間に結合させることで、ネットワークからエッセンシアを出し入れできるようになる。フィルター付きエッセンシア管を使用することで、輸送する相を指定可能になっている。
+thaumicenergistics.research_page.TEIO.1=エッセンシアをデジタル化する方法を知った今、その知識を実務に活用する時だ。<LINE>§lインポート & エクスポート§r<BR>適切なコアをエッセンシア管とバッファ空間に結合させることで、ネットワークからエッセンシアを出し入れできるようになる。フィルター付きエッセンシア管を使用することで、輸送する相を指定可能になっている。
 thaumicenergistics.research_page.TEIO.2=§lストレージバス§r<BR>インポート・エクスポートバスを1つの装置に融合させることで、外部のエッセンシア貯蔵容器をネットワーク内のストレージとして使えるようになる。<BR>ストレージと同様、虚無の瓶かMEコンデンサーを使用してネットワークから超過分のエッセンシアを削除することができる。虚無の瓶を使用する場合、GUIの"超過分の消去"ボタンから設定する必要がある。このときストレージバスの優先度は低く設定しておくことを推奨する。
 
 # Research Arcane crafting terminal

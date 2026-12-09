@@ -27,7 +27,7 @@ jm.advanced.port.tooltip=ブラウザ上でマップを表示する際に使う�
 jm.advanced.recordcachestats=統計を記録
 jm.advanced.recordcachestats.tooltip=有効にするとプレイヤーの統計を記録します。パフォーマンスが低下する恐れがあります。ベータテスター、または指示された場合以外はチェックを外して下さい。
 jm.advanced.tile_render_type=マップ上のタイルの描画タイプ
-jm.advanced.tile_render_type.tooltip=あなたのビデオカードで表示がぼやける時は、この描画タイプを変更して下さい。テクスチャのフィルタと包み方を次の4タイプから選びます: 1=Linear+Mirrored, 2=Linear+Clamped, 3=Nearest+Mirrored, 4=Nearest+Clamped.
+jm.advanced.tile_render_type.tooltip=あなたのビデオカードで表示がぼやける時は、この描画タイプを変更して下さい。テクスチャのフィルターと包み方を次の4タイプから選びます: 1=Linear+Mirrored, 2=Linear+Clamped, 3=Nearest+Mirrored, 4=Nearest+Clamped.
 jm.colorpalette.basic_colors=基本の色
 jm.colorpalette.biome_colors=バイオームの色
 jm.colorpalette.file_error=カラーパレットファイルに異常があり、使用できません: %1$s

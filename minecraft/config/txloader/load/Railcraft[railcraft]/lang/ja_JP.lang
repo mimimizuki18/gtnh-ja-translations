@@ -447,7 +447,7 @@ railcraft.gui.ic2.energy.rate=送電速度: @d EU
 
 railcraft.gui.item.loader.all.tip=一致するアイテムを全て輸送します
 railcraft.gui.item.loader.all=全て
-railcraft.gui.item.loader.buffer=バッファー
+railcraft.gui.item.loader.buffer=バッファ
 railcraft.gui.item.loader.complete.tip=完了時にレッドストーン信号を出力します
 railcraft.gui.item.loader.complete=完了時
 railcraft.gui.item.loader.excess.tip=在庫がフィルターで指定した\n個数になるまで輸送します

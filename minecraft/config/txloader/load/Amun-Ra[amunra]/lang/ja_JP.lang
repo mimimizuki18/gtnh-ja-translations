@@ -240,7 +240,7 @@ profession.generator.name=パワーユニット
 profession.refinery.name=精製ユニット
 profession.ingotcompressor.name=金属加工ユニット
 profession.circuitfabricator.name=回路製造機
-profession.crafter.name=クラフトユニット
+profession.crafter.name=クラフティングユニット
 
 death.attack.wrongAtmoSuffocate=%1$sは不適切な大気の中で窒息した
 death.attack.fallOffMothership=%1$sは宇宙で失われてしまった

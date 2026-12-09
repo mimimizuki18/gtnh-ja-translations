@@ -1,7 +1,7 @@
 tile.ae2stuff.Encoder.name=パターンエンコーダー
 tile.ae2stuff.Grower.name=クリスタル成長チャンバー
 tile.ae2stuff.Inscriber.name=発展刻印機
-tile.ae2stuff.Wireless.name=無線コネクタ
+tile.ae2stuff.Wireless.name=無線コネクター
 tile.ae2stuff.Wireless.colorTip=Can be colored
 tile.ae2stuff.WirelessHub.name=Wireless Hub
 
@@ -32,9 +32,9 @@ ae2stuff.gui.lock.note=素材が無くなるまでクラフトします
 
 ae2stuff.gui.recipes=レシピ
 
-ae2stuff.wireless.tool.empty=無線コネクタと接続するのに使います
+ae2stuff.wireless.tool.empty=無線コネクターと接続するのに使います
 ae2stuff.wireless.tool.bound1=§a接続 %s %s %s
-ae2stuff.wireless.tool.bound2=接続する為に、他の無線コネクタをクリックします
+ae2stuff.wireless.tool.bound2=接続する為に、他の無線コネクターをクリックします
 ae2stuff.wireless.advtool.queueing=§aQueuing Mode
 ae2stuff.wireless.advtool.binding=§aBinding Mode
 ae2stuff.wireless.advtool.queueing.activated=§aQueuing mode activated
@@ -57,8 +57,8 @@ ae2stuff.wireless.tooltips.advtool.hubqols.queueing=§f%s + R-click§7 to add al
 ae2stuff.wireless.tool.connected=§a%s %s %s と接続中
 ae2stuff.wireless.tool.failed=§c接続に失敗しました
 ae2stuff.wireless.tool.failed.detail=§cConnection failed: §f%s
-ae2stuff.wireless.tool.dimension=§cコネクタ同士は同じディメンションに存在する必要があります
-ae2stuff.wireless.tool.noexist=§c接続先のコネクタが存在しません
+ae2stuff.wireless.tool.dimension=§cコネクター同士は同じディメンションに存在する必要があります
+ae2stuff.wireless.tool.noexist=§c接続先のコネクターが存在しません
 ae2stuff.wireless.tool.security.player=§cセキュリティ違反 - あなたはこのネットワークを変更することはできません
 ae2stuff.wireless.tool.targethubfull=§cTarget Hub is Full
 

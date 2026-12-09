@@ -173,12 +173,12 @@ kekztech.structure.glass_incompatible=§cガラスの構成に互換性なし
 
 kekztech.multiblock.LapotronicSuperCapacitor.machine_type=エネルギー貯蔵、LSC
 kekztech.multiblock.LapotronicSuperCapacitor.casing=ラポトロニック・スーパーキャパシター外装
-kekztech.multiblock.LapotronicSuperCapacitor.capacitor=ラポトロニック・キャパシター
+kekztech.multiblock.LapotronicSuperCapacitor.capacitor=ラポトロニックキャパシター
 kekztech.multiblock.LapotronicSuperCapacitor.structure_footer=空でないキャパシターは全体の50%以上あれば十分です
 
 kekztech.multiblock.SOFuelCell.machine_type=ガスタービン、SOFC
-kekztech.multiblock.SOFuelCellMK1.electrolyte_unit=YSZセラミック電解質ユニット
-kekztech.multiblock.SOFuelCellMK2.electrolyte_unit=GDCセラミック電解質ユニット
+kekztech.multiblock.SOFuelCellMK1.electrolyte_unit=YSZセラミック製電解質ユニット
+kekztech.multiblock.SOFuelCellMK2.electrolyte_unit=GDCセラミック製電解質ユニット
 
 kekztech.multiblock.TankTFFT.machine_type=液体タンク
 kekztech.multiblock.TankTFFT.multi_io_hatch=TFFTマルチ入/出力ハッチ
