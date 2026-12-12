@@ -3329,7 +3329,7 @@ botania.page.cocoon2=新たな世界、完璧な世界
 # -- MANASTORM CHARGE
 botania.entry.manaBomb=マナストームチャージ
 botania.tagline.manaBomb=マナストームチャージがどかーん！ どかーんどかーん！ どどどどどどっかーん！！！
-botania.page.manaBomb0=&1TNT&0と&7《&1ガイアスピリット&7／Gaia Spirit》&0を組み合わせると、爆発物である&7《&1マナストームチャージ&7／Manastorm Charge》&0が作成できます。これを&1マナバースト&0で点火すると、不安定な&1マナストーム源&0が生成され、時間経過とともに超強力な&1マナバースト&0が発生し、他ブロックに接触すると爆発します。<br>言うまでもありませんが、大切なものの近くで使うのは狂人だけです。
+botania.page.manaBomb0=&1TNT&0と&7《&1ガイアの魂&7／Gaia Spirit》&0を組み合わせると、爆発物である&7《&1マナストームチャージ&7／Manastorm Charge》&0が作成できます。これを&1マナバースト&0で点火すると、不安定な&1マナストームの爆心&0が生成され、時間経過とともに超強力な&1マナバースト&0が発生し、他ブロックに接触すると爆発します。<br>言うまでもありませんが、大切なものの近くで使うのは狂人だけです。
 botania.page.manaBomb1=強大な敵に立ち向かう準備を...
 
 # -- TERU TERU BOZU
@@ -3365,7 +3365,7 @@ botania.entry.grassSeeds=牧草の種
 botania.tagline.grassSeeds=草、ポドゾル、菌糸を作るための種
 botania.page.grassSeeds0=草が広がっていくのを眺めるのはあまり楽しくありません。&7《&1背の高い草&7／Tall Grass》&0に&4マナ&0を注入することで&7《&1背の高い草&7／Pasture Seeds》&0を作成できます。これを土に右クリックすることで、どんな不毛な土地でも草を生やすことができます。<br>また、&7《&1ポドゾル&7／Podzol》&0や&7《&1菌糸&7／Mycellium》&0などの植物も専用の種を使うことで生やすことができます。
 botania.page.grassSeeds1=&7《&1牧草の種&7／Pasture Seeds》&0で草を
-botania.page.grassSeeds2=&7《&1大麦の種&7／Boreal Seeds》&0でポドゾルを
+botania.page.grassSeeds2=&7《&1北方の種&7／Boreal Seeds》&0でポドゾルを
 botania.page.grassSeeds3=&7《&1感染の胞子&7／Infestation Spores》&0で菌糸を
 botania.page.grassSeeds4=さらに、&7《&1牧草の種&7／Pasture Seeds》&0は6種類あり、それぞれ見た目の異なる草が生えます。<br>これらは、通常の草と同様に土に広がり、草ブロックに生やすことができるあらゆる植物を生やせます。また、これらは&4シルクタッチ&0のついた道具でのみ回収できます。ただし、上にブロックが置かれても土に戻りません。
 botania.page.grassSeeds5=&7《&1牧草の種&7／Pasture Seeds》&0の別パターン
@@ -4080,12 +4080,12 @@ botania.page.elfMessage6=最後に、我々が取引の保証をしていない�
 # -- THE RESOURCES OF ALFHEIM
 botania.entry.elfResources=アルフヘイムの資源
 botania.tagline.elfResources=門の向こうには何がある
-botania.page.elfResources0=&4アルフヘイム&0には、非常に多種多様な精巧な素材があります。しかし、それらのほとんどは部族間の争いによって入手が困難になっています。エルフは、&7《&1ドリームウッド&7／Dreamwood》&0、&7《&1エレメンチウム&7／Elementium》&0、&7《&1ピクシーダスト&7／Pixie Dust》&0、&7《&1ドラゴンストーン&7／Dragonstone》&0といった自領の資源の取引に興味を示しています。
+botania.page.elfResources0=&4アルフヘイム&0には、非常に多種多様な精巧な素材があります。しかし、それらのほとんどは部族間の争いによって入手が困難になっています。エルフは、&7《&1ドリームウッド&7／Dreamwood》&0、&7《&1エレメンチウム&7／Elementium》&0、&7《&1妖精の粉&7／Pixie Dust》&0、&7《&1ドラゴンストーン&7／Dragonstone》&0といった自領の資源の取引に興味を示しています。
 botania.page.elfResources1=&7《&1ドリームウッド&7／Dreamwood》&0の交易
 botania.page.elfResources2=&7《&1ドリームウッド&7／Dreamwood》&0は、&7《&1リビングウッド&7／Livingwood》&0のように様々な&4装飾ブロック&0に加工できます。レシピについては、&4その他&0の&4装飾ブロック&0を参照してください。
 botania.page.elfResources10=&7《&1ドリームウッドの小枝&7／Dreamwood Twig》&0
 botania.page.elfResources3=&7《&1エレメンチウム&7／Elementium》&0の交易
-botania.page.elfResources4=&7《&1ピクシーダスト&7／Pixie Dust》&0の交易
+botania.page.elfResources4=&7《&1妖精の粉&7／Pixie Dust》&0の交易
 botania.page.elfResources5=&7《&1ドラゴンストーン&7／Dragonstone》&0の交易
 botania.page.elfResources6=&1エルフ&0は&4ネザー&0にある白くて高級そうなブロック、&1ネザークォーツ&0にも興味を示しています。彼らの世界のクォーツは緑色をしています。このクォーツは、通常の&1ネザークォーツ&0や&4その他&0の&4装飾ブロック&0に記載のある装飾用バリエーションと同様に機能します。
 botania.page.elfResources7=&7《&1エルフクォーツ&7／Elven Quartz》&0の交易
@@ -4337,7 +4337,7 @@ botania.page.bcIntegration0=配管技術の進歩によって&7《&1ゲート&7�
 # -- BANNER ADDITIONS
 botania.entry.banners=旗の追加
 botania.tagline.banners=たくさんの新しい旗の模様
-botania.page.banners0=未来の&1旗&0が存在する場合、&1Botania&0は既存のパターンやアイコンと組み合わせることができる&415&0種類の新しいアイコンを追加します。<br>&1鉄ツール&0、&7《&1スパーク強化&7／Spark Augment》&0、&1生魚&0、&7《&1リビングウッド&0やドリームウッドの小枝&7／Livingwood and Dreamwood Twigs》&0、&7《&1Botania魔法辞典&7／Lexica Botania》&0、&7《&1テラスチール&7／Terrasteel》&0、&7《&1ちいさなポテト&7／Tiny Potato》&0を染料と一緒にクラフトすると&1旗&0にアイコンを追加できます。
+botania.page.banners0=未来の&1旗&0が存在する場合、&1Botania&0は既存のパターンやアイコンと組み合わせることができる&415&0種類の新しいアイコンを追加します。<br>&1鉄ツール&0、&7《&1スパーク強化&7／Spark Augment》&0、&1生魚&0、&7《&1リビングウッド&0やドリームウッドの小枝&7／Livingwood and Dreamwood Twigs》&0、&7《&1Botania魔法辞典&7／Lexica Botania》&0、&7《&1テラスチール&7／Terrasteel》&0、&7《&1小さなポテト&7／Tiny Potato》&0を染料と一緒にクラフトすると&1旗&0にアイコンを追加できます。
 botania.page.banners1=各種旗の見た目
 
 # -- PREVENTING DECAY

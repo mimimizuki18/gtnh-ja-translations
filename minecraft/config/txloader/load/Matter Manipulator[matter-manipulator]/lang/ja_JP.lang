@@ -8,7 +8,7 @@ item.itemMatterManipulator3.name=マターマニピュレーター MKIII
 
 item.metaitem.0.name=マターマニピュレーター図面
 item.metaitem.1.name=試製マターマニピュレーターパワーコア
-item.metaitem.2.name=試製マターマニピュレーター'コンピューター'コア
+item.metaitem.2.name=試作型マターマニピュレーター'コンピューター'コア
 item.metaitem.3.name=試製マターマニピュレーターテレポーターコア
 item.metaitem.4.name=試製マターマニピュレーターフレーム
 item.metaitem.5.name=試製マターマニピュレーターレンズアセンブリー
@@ -33,7 +33,7 @@ item.metaitem.23.name=未加工のマニピュレーターアップグレード
 item.metaitem.24.name=エネルギー転送マニピュレーターアップグレード
 item.metaitem.24.desc=マターマニピュレーター MKIIIに、クアンタムアップリンク上のレーザーハッチや複数アンペアハッチから電力を供給できるようにする
 item.metaitem.25.name=掘削マニピュレーターアップグレード
-item.metaitem.25.desc=試製マターマニピュレーターがブロックを除去できるようにする
+item.metaitem.25.desc=試作型マターマニピュレーターがブロックを除去できるようにする
 item.metaitem.26.name=補助テレポーターマニピュレーターアップグレード
 item.metaitem.26.desc=マニピュレーターの設置速度を2倍にする
 item.metaitem.27.name=適応型ワイヤーハーネスマニピュレーターアップグレード

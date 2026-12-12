@@ -706,8 +706,8 @@ tile.railcraft.brick.sandy.fitted.name=砂層レンガ
 tile.railcraft.brick.sandy.ornate.name=模様入りの砂層石
 
 tile.railcraft.cube.name=ブロック
-tile.railcraft.cube.brick.infernal.name=煉獄レンガ (旧)
-tile.railcraft.cube.brick.sandy.name=砂層レンガ (旧)
+tile.railcraft.cube.brick.infernal.name=地獄のレンガ (旧)
+tile.railcraft.cube.brick.sandy.name=細かい細かい砂層レンガ (旧)
 tile.railcraft.cube.coke.name=コークスブロック
 tile.railcraft.cube.coke.tip=32,000 の燃焼時間を持ちます
 tile.railcraft.cube.concrete.name=鉄筋コンクリートブロック

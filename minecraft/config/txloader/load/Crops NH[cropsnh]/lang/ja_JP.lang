@@ -375,7 +375,7 @@ cropsnh.seedBed.13.name=苗床 (UXV)
 # OC Growth Accel Unit
 cropsnh_tooltip.overclockedGrowthAccelerationUnit.0=§8《§7工業用大型農場§8／Industrial Farm》§7の§fｵｰﾊﾞｰｸﾛｯｸ§7を可能にする
 cropsnh_tooltip.overclockedGrowthAccelerationUnit.1=ｵｰﾊﾞｰｸﾛｯｸ一段階ごとに、レシピ時間はそのまま収穫量と入力アイテム・流体の消費量が§b2倍§7になる
-cropsnh_tooltip.overclockedGrowthAccelerationUnit.2=§8《§f成長加速ﾕﾆｯﾄ§8／Growth Acceleration Unit》§7が同時に存在する場合、動作しない
+cropsnh_tooltip.overclockedGrowthAccelerationUnit.2=§8《§f成長加速ユニット§8／Growth Acceleration Unit》§7が同時に存在する場合、動作しない
 cropsnh_tooltip.overclockedGrowthAccelerationUnit.3=通常のエネルギーハッチの代わりに複数アンペアエネルギーハッチ1台が使用可能になる
 cropsnh.overclockedGrowthAccelerationUnit.7.name=オーバークロック成長加速ユニット (ZPM)
 cropsnh.overclockedGrowthAccelerationUnit.8.name=オーバークロック成長加速ユニット (UV)
@@ -391,7 +391,7 @@ cropsnh_tooltip.growthAccelerationUnit.1=成長速度を %1$s 加速
 cropsnh_tooltip.growthAccelerationUnit.1.adv=成長速度を %1$s 加速 (加算)
 cropsnh_tooltip.growthAccelerationUnit.2=電力消費量が %1$s 増加
 cropsnh_tooltip.growthAccelerationUnit.2.adv=電力消費量が %1$s 増加 (加算)
-cropsnh_tooltip.growthAccelerationUnit.3=§8《§fｵｰﾊﾞｰｸﾛｯｸ成長加速ﾕﾆｯﾄ§8／Overclocked Growth Acceleration Unit》§7が同時に存在する場合、動作しない
+cropsnh_tooltip.growthAccelerationUnit.3=§8《§fオーバークロック成長加速ユニット§8／Overclocked Growth Acceleration Unit》§7が同時に存在する場合、動作しない
 cropsnh.growthAccelerationUnit.2.name=成長加速ユニット (MV)
 cropsnh.growthAccelerationUnit.3.name=成長加速ユニット (HV)
 cropsnh.growthAccelerationUnit.4.name=成長加速ユニット (EV)

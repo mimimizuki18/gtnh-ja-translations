@@ -227,7 +227,7 @@ forbidden.research_page.ROD_soul.1=プレイヤービーコンを流れるエネ
 forbidden.research_name.ROD_blood=血の染み込んだ杖身
 forbidden.research_text.ROD_blood=錬金術のVis貯蔵庫
 forbidden.research_page.ROD_blood.1=魔導学と錬金術的魔術の橋渡しをした。血の杖身は %d Visを貯蔵することができ、1Visあたり1,000 LPを消費してゆっくりとVisを充填する。<BR><BR>杖は最初に手に取ったプレイヤーに紐付けされる。杖が満充填されていない状態で持ち歩いている限り、杖は所持者のネットワークのLPを使ってVisを満たそうとする。もし燃料となるLPが足りなければ、それを持っているプレイヤーから体力を引き出そうとするが、この変換はあまり効率的ではない。もし引き出せるLPがなく、持ち主のハートが3つ以下になると、杖はVisの充填を止める。
-forbidden.research_page.ROD_blood.2=血の杖を完成させるには、注入作業だけでは不十分だ。完成させるには、不活性な血の杖の注入が完了した後、そこに血の祭壇でライフエッセンスを染み込ませ、血への渇望を呼び覚まさなければならない。
+forbidden.research_page.ROD_blood.2=血の杖を完成させるには、注入作業だけでは不十分だ。完成させるには、不活性な血の染み込んだ杖身の注入が完了した後、そこに血の祭壇でライフエッセンスを染み込ませ、血への渇望を呼び覚まさなければならない。
 #
 forbidden.research_name.ROD_blood_staff=血の染み込んだ上級杖身
 forbidden.research_text.ROD_blood_staff=血魔術師の上級杖

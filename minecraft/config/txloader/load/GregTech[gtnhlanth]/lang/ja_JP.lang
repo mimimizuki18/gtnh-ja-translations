@@ -46,7 +46,7 @@ gtnhlanth.tt.tc.machinetype=衝突チャンバー
 gtnhlanth.tt.coolant.oxygen=§b液体酸素§f: 90 K
 gtnhlanth.tt.coolant.nitrogen=§b液体窒素§f: 77 K
 gtnhlanth.tt.coolant.coolant=§bクーラント§f: 60 K
-gtnhlanth.tt.coolant.Scoolant=§bスーパークーラント§f: 1 K
+gtnhlanth.tt.coolant.Scoolant=§b超型冷却材§f: 1 K
 
 # Beam Hatches
 gtnhlanth.tt.hatch.beaminput=ビーム入力ハッチ
@@ -235,5 +235,5 @@ item.photomask.qpic.name=マスク (QPIC)
 item.photomask.ram.name=マスク (ランダムアクセスメモリー)
 item.photomask.soc.name=マスク (SoC)
 item.photomask.ssoc.name=マスク (シンプルSoC)
-item.photomask.uhpic.name=マスク (超高電圧パワーIC)
+item.photomask.uhpic.name=マスク (超高電圧ハイパワーIC)
 item.photomask.ulpic.name=マスク (超低電圧パワーIC)

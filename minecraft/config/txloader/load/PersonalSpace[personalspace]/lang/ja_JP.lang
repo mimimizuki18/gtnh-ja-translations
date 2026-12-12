@@ -1,6 +1,6 @@
 tile.air.name=空気
 tile.personalSpacePortal.name=パーソナルディメンションポータル
-tile.personalSpacePortalLegacy.name=レガシー・パーソナルディメンションポータ (UW移行用)
+tile.personalSpacePortalLegacy.name=レガシー・パーソナルディメンションポータルル (UW移行用)
 
 chat.overworldPersonalDimension=Personal dimensions can only be created from the overworld
 chat.personalWorld.created=パーソナルディメンションの生成が完了しました！

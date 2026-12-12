@@ -15,7 +15,7 @@ tile.godforgeGlass.desc.0=文字通りの重力レンズ
 tile.godforgeGlass.desc.1=重力レンズ 9000!
 
 tile.reactorSim.name=原子炉シミュレーター
-tile.reactorSim.desc.0=核分裂反応不確定性解消装置9001
+tile.reactorSim.desc.0=核分裂反応不確定性解消器9001
 tile.reactorSim.desc.1=爆発するけど、それほどでもない...
 
 gt.spacetime_compression_field_generator.name=時空圧縮場生成器
@@ -271,7 +271,7 @@ gt.blockmachines.emout.desc=マルチブロック用の元素出力
 #TODO change tier.05 to tier.04
 
 gt.blockmachines.hatch.certain.tier.05.name=不確定性解消器
-gt.blockmachines.hatch.certain.tier.07.name=不確定性解決器
+gt.blockmachines.hatch.certain.tier.07.name=不確定性解消器
 gt.blockmachines.hatch.certain.desc.0=確信は持てる?
 gt.blockmachines.hatch.certain.desc.1=シュレディンガー方程式は箱の中に
 gt.blockmachines.hatch.certain.desc.2=非推奨！不確定性解消器Xを使ってください
@@ -402,8 +402,8 @@ gt.blockcasingsBA0.1.name=MV超伝導主要テスラ巻線
 gt.blockcasingsBA0.2.name=HV超伝導主要テスラ巻線
 gt.blockcasingsBA0.3.name=EV超伝導主要テスラ巻線
 gt.blockcasingsBA0.4.name=IV超伝導主要テスラ巻線
-gt.blockcasingsBA0.5.name=LuV超伝導主要テスラ巻線
-gt.blockcasingsBA0.9.name=ZPM超伝導主要テスラ巻線
+gt.blockcasingsBA0.5.name=LuV超伝導一次テスラ巻線
+gt.blockcasingsBA0.9.name=ZPM超伝導一次テスラ巻線
 gt.blockcasingsBA0.0.desc.0=扱える上限:
 gt.blockcasingsBA0.0.desc.1=ある者が神と呼ぶものを、別の者は物理法則と呼ぶ。
 gt.blockcasingsBA0.6.name=テスラ基部外装
@@ -602,32 +602,32 @@ gt.blockmachines.antimatterForge.name=準安定反物質安定制御装置
 gt.blockmachines.antimatterGenerator.name=遮蔽型ラグランジュ対消滅マトリクス
 
 achievement.gt.spacetime_compression_field_generator.0=粗製時空圧縮場生成器
-achievement.gt.spacetime_compression_field_generator.1=原始的な時空圧縮場生成器
-achievement.gt.spacetime_compression_field_generator.2=安定した時空圧縮場生成器
-achievement.gt.spacetime_compression_field_generator.3=高度な時空圧縮場生成器
-achievement.gt.spacetime_compression_field_generator.4=極上の時空圧縮場生成器
-achievement.gt.spacetime_compression_field_generator.5=エキゾチックな時空圧縮場生成器
-achievement.gt.spacetime_compression_field_generator.6=完璧な時空圧縮場生成器
+achievement.gt.spacetime_compression_field_generator.1=原始時空圧縮場生成器
+achievement.gt.spacetime_compression_field_generator.2=安定時空圧縮場生成器
+achievement.gt.spacetime_compression_field_generator.3=高度時空圧縮場生成器
+achievement.gt.spacetime_compression_field_generator.4=極上時空圧縮場生成器
+achievement.gt.spacetime_compression_field_generator.5=エキゾチック時空圧縮場生成器
+achievement.gt.spacetime_compression_field_generator.6=完璧時空圧縮場生成器
 achievement.gt.spacetime_compression_field_generator.7=ティプラー時空圧縮場生成器
 achievement.gt.spacetime_compression_field_generator.8=ガリフレイ時空圧縮場生成器
 
 achievement.gt.time_acceleration_field_generator.0=粗製時間遅延場生成器
-achievement.gt.time_acceleration_field_generator.1=原始的な時間遅延場生成器
-achievement.gt.time_acceleration_field_generator.2=安定した時間遅延場生成器
-achievement.gt.time_acceleration_field_generator.3=高度な時間遅延場生成器
-achievement.gt.time_acceleration_field_generator.4=極上の時間遅延場生成器
-achievement.gt.time_acceleration_field_generator.5=エキゾチックな時間遅延場生成器
-achievement.gt.time_acceleration_field_generator.6=完璧な時間遅延場生成器
+achievement.gt.time_acceleration_field_generator.1=原始時間遅延場生成器
+achievement.gt.time_acceleration_field_generator.2=安定時間遅延場生成器
+achievement.gt.time_acceleration_field_generator.3=高度時間遅延場生成器
+achievement.gt.time_acceleration_field_generator.4=極上時間遅延場生成器
+achievement.gt.time_acceleration_field_generator.5=エキゾチック時間遅延場生成器
+achievement.gt.time_acceleration_field_generator.6=完璧時間遅延場生成器
 achievement.gt.time_acceleration_field_generator.7=ティプラー時間遅延場生成器
 achievement.gt.time_acceleration_field_generator.8=ガリフレイ時間遅延場生成器
 
 achievement.gt.stabilisation_field_generator.0=粗製安定化場生成器
-achievement.gt.stabilisation_field_generator.1=原始的な安定化場生成器
-achievement.gt.stabilisation_field_generator.2=安定した安定化場生成器
-achievement.gt.stabilisation_field_generator.3=高度な安定化場生成器
-achievement.gt.stabilisation_field_generator.4=極上の安定化場生成器
-achievement.gt.stabilisation_field_generator.5=エキゾチックな安定化場生成器
-achievement.gt.stabilisation_field_generator.6=完璧な安定化場生成器
+achievement.gt.stabilisation_field_generator.1=原始安定化場生成器
+achievement.gt.stabilisation_field_generator.2=安定安定化場生成器
+achievement.gt.stabilisation_field_generator.3=高度安定化場生成器
+achievement.gt.stabilisation_field_generator.4=極上安定化場生成器
+achievement.gt.stabilisation_field_generator.5=エキゾチック安定化場生成器
+achievement.gt.stabilisation_field_generator.6=完璧安定化場生成器
 achievement.gt.stabilisation_field_generator.7=ティプラー安定化場生成器
 achievement.gt.stabilisation_field_generator.8=ガリフレイ安定化場生成器
 
@@ -763,7 +763,7 @@ fog.upgrade.text.26=2つ目のリングの建設が可能になり、モジュ�
 fog.upgrade.text.27=最大燃料消費の上限をなくしますが、ボーナス計算に使う燃料消費は次の式に従って増えます: 実際のFC = 現在の最大FC + (現在のFC - 現在の最大FC)^0.4。FCは燃料消費、最大FCはこのアップグレードなしでの最大燃料消費を指します。技術的な理由により、燃料消費は2^31を超えられないことに注意してください。
 fog.upgrade.text.28=最大処理電圧の上限をなくします。電圧は各モジュールのGUIで設定できます。
 fog.upgrade.text.29=ヘリオフュージョン・エキゾチサイザーでのマグマター生産と、ヘリオサーマル・プラズマファブリケーターでのエキゾチックなプラズマの生成を解放します。
-fog.upgrade.text.30=3つ目のリングの建設が可能になり、モジュールスロットが4つ増え、重力子の欠片の排出と注入が解放されます。
+fog.upgrade.text.30=3つ目のリングの建設が可能になり、モジュールスロットが4つ増え、重力子結晶の排出と注入が解放されます。
 
 fog.debug.resetbutton.text=リセット
 fog.debug.resetbutton.tooltip=すべてのアップグレードを0にリセット
@@ -786,7 +786,7 @@ fog.button.milestones.tooltip=マイルストーンの概要
 fog.button.materialrequirements.tooltip=アップグレードに追加の素材が必要です
 fog.button.materialrequirementsmet.tooltip=すべての素材が供給されています
 fog.button.materialrequirements.tooltip.clickhere=クリックで素材投入ウィンドウを開く
-fog.button.ejection.tooltip=重力子の欠片の排出の切り替え
+fog.button.ejection.tooltip=重力子結晶の排出の切り替え
 fog.button.formatting.tooltip=数値の書式の切り替え
 fog.button.exoticinputs.tooltip=クリックで期待される入力を表示
 fog.button.possibleexoticinputs.tooltip=クリックで可能なすべての入力を表示
@@ -840,8 +840,8 @@ gt.blockmachines.multimachine.FOG.parallel=並列
 gt.blockmachines.multimachine.FOG.batch=バッチサイズ
 gt.blockmachines.multimachine.FOG.fuelconsumption=恒星燃料消費係数
 gt.blockmachines.multimachine.FOG.fuelinfo.0=恒星燃料消費係数は、毎秒の恒星燃料の総消費量を計算するうえで主な決定要因です。燃料の種類ごとに増え方が異なり、次の通りです:
-gt.blockmachines.multimachine.FOG.fuelinfo.1=次元超越残渣: 係数*300*1.15^係数
-gt.blockmachines.multimachine.FOG.fuelinfo.2=凝縮した未加工恒星プラズマ混合物: 係数*2*1.08^係数
+gt.blockmachines.multimachine.FOG.fuelinfo.1=次元超越残留物: 係数*300*1.15^係数
+gt.blockmachines.multimachine.FOG.fuelinfo.2=凝縮された未処理の恒星プラズマ混合物: 係数*2*1.08^係数
 gt.blockmachines.multimachine.FOG.fuelinfo.3=磁気流体力学的拘束星物質: 係数/25
 gt.blockmachines.multimachine.FOG.fuelinfo.4=この係数はマルチブロックの基本の熱も決めます: 熱=log_1.5(係数)*1000+12601
 gt.blockmachines.multimachine.FOG.fuelinfo.5=アップグレードはこれらの式に影響することがあり、その変更は各アップグレードの説明に記載されています。
@@ -852,7 +852,7 @@ gt.blockmachines.multimachine.FOG.plasmarecipetier=核融合Tier: %s
 gt.blockmachines.multimachine.FOG.storedfuel=蓄えた燃料の量:
 gt.blockmachines.multimachine.FOG.storedstartupfuel=スター燃料の量:
 gt.blockmachines.multimachine.FOG.batteryinfo=バッテリー容量を設定
-gt.blockmachines.multimachine.FOG.shardcost=重力子の欠片のコスト:
+gt.blockmachines.multimachine.FOG.shardcost=重力子結晶のコスト:
 gt.blockmachines.multimachine.FOG.availableshards=使える重力子の欠片:
 gt.blockmachines.multimachine.FOG.modulestatus=状態:
 gt.blockmachines.multimachine.FOG.modulestatus.true=接続済み
@@ -899,7 +899,7 @@ gt.blockmachines.multimachine.FOG.fuelinfotext.6=§bバッテリー充電§6を�
 gt.blockmachines.multimachine.FOG.moduleinfotext.1=フォージで使えるモジュールは4種類あります。ヘリオフレア・パワーフォージ、ヘリオフラックス・メルティングコア、ヘリオサーマル・プラズマファブリケーター、ヘリオフュージョン・エキゾチサイザーです。これらのモジュールは別々のマルチブロックで、フォージの構造の指定された場所に建てる必要があります。
 gt.blockmachines.multimachine.FOG.moduleinfotext.2=建てたモジュールはフォージに接続する必要があり、各モジュールの要件がすべて満たされていれば自動的に接続されます。タイマーを待たずに状態を更新するボタンもあります。各モジュールには専用の機能と要件があり、特定のアップグレードの影響もそれぞれ異なります。
 gt.blockmachines.multimachine.FOG.moduleinfotext.forge.1=ヘリオフレア・パワーフォージ
-gt.blockmachines.multimachine.FOG.moduleinfotext.forge.2=最初に解放されるモジュールで、簡単に言えば発熱炉床よりさらに強力な溶鉱炉です。さらにこのモジュールには§bかまどモード§6があり、超強力なマルチ精錬機になります。このモジュールは初めから解放されていて、基本の並列数は§b1024§6です。
+gt.blockmachines.multimachine.FOG.moduleinfotext.forge.2=最初に解放されるモジュールで、簡単に言えば発熱炉床よりさらに強力な溶鉱炉です。さらにこのモジュールには§bかまどモード§6があり、超強力な大型製錬炉になります。このモジュールは初めから解放されていて、基本の並列数は§b1024§6です。
 gt.blockmachines.multimachine.FOG.moduleinfotext.core.1=ヘリオフラックス・メルティングコア
 gt.blockmachines.multimachine.FOG.moduleinfotext.core.2=2番目に解放されるモジュールで、これも溶鉱炉のレシピを処理しますが、一工夫あります。出力がインゴットではなく§b溶融した形§6で排出されるのです。出力に溶融した形がない場合は、通常の形で出力します。このモジュールが機能するにはアップグレードで解放する必要があり、基本の並列数は§b512§6です。
 gt.blockmachines.multimachine.FOG.moduleinfotext.fab.1=ヘリオサーマル・プラズマファブリケーター
@@ -908,7 +908,7 @@ gt.blockmachines.multimachine.FOG.moduleinfotext.exotic.1=ヘリオフュージ�
 gt.blockmachines.multimachine.FOG.moduleinfotext.exotic.2=4番目にして最後に解放されるモジュールで、§bクォークグルーオンプラズマ§6、後には§bマグマター§6を生産できます。このモジュールには両方の素材それぞれに独特な自動化の課題があり、どちらか一方の素材に固定する必要があるので、2台用意することをおすすめします。
 gt.blockmachines.multimachine.FOG.moduleinfotext.exotic.3=両モードの自動化の課題に共通するルールは次の通りです: モジュールはレシピサイクルの開始時に素材を出力し、正しい入力が届くのを待ってから、出力素材の実際の処理を始めます。
 gt.blockmachines.multimachine.FOG.moduleinfotext.exotic.4=§bクォークグルーオンプラズマ§6を生産する場合、モジュールは最大7種類の液体/粉を、それぞれ1〜64、1〜7の量で出力し、レシピを処理するには対応するプラズマとその量を返す必要があります。レシピが機能するには、液体1Lにつきバケツ1杯分のプラズマ、粉1個につきインゴット9個分のプラズマを返す必要があります。
-gt.blockmachines.multimachine.FOG.moduleinfotext.exotic.5=§bマグマターモード§6が有効な場合、自動化の課題が変わります。モジュールは1〜50Lの§bタキオン豊富な時間液§6、51〜100Lの§b空間拡張液§6、そして高Tierの素材の粉1個を出力します。課題は、タキオン豊富な液と空間拡張液の両方に加えて、空間拡張液とタキオン豊富な液の量の差と同じだけの粉の素材のプラズマ（インゴット単位）を返すことです。これらすべてが正しい量で返されると、レシピの処理が始まり、マグマターを出力します。
+gt.blockmachines.multimachine.FOG.moduleinfotext.exotic.5=§bマグマターモード§6が有効な場合、自動化の課題が変わります。モジュールは1〜50Lの§bタキオン多含有時間流体§6、51〜100Lの§b空間的に拡大された流体§6、そして高Tierの素材の粉1個を出力します。課題は、タキオン多含有時間流体と空間的に拡大された流体の両方に加えて、空間的に拡大された流体とタキオン多含有時間流体の量の差と同じだけの粉の素材のプラズマ（インゴット単位）を返すことです。これらすべてが正しい量で返されると、レシピの処理が始まり、マグマターを出力します。
 gt.blockmachines.multimachine.FOG.moduleinfotext.exotic.6=このモジュールの基本の並列数は§b64§6です。
 
 gt.blockmachines.multimachine.FOG.upgradeinfotext.1=アップグレードはフォージの心臓部であり、その機能と処理能力のほとんどを解放します。§bアップグレードツリー§6はメインGUIのボタンから開け、各アップグレードのノードをクリックすると効果と解放条件の詳細を見られます。
@@ -927,7 +927,7 @@ gt.blockmachines.multimachine.FOG.milestoneinfotext.6=最後に、§b構成§6�
 gt.blockmachines.multimachine.FOG.milestoneinfotext.7=あなたの研究によると、すべてのマイルストーンが最終Tierに達すると何か奇妙なことが起きるかもしれません...また確認してみてください！
 
 gt.blockmachines.multimachine.FOG.inversioninfotext.1=フォージのすべてのマイルストーンが§bTier 7§6に達すると、反転が有効になります。これによりすべてのマイルストーンの最大Tierの上限がなくなり、§b無限§6に増やせるようになります。
-gt.blockmachines.multimachine.FOG.inversioninfotext.2=各マイルストーンの増え方は指数関数的から線形に変わりますが、もらえる重力子の欠片の数は増え続けます。以降の各マイルストーンに必要な進行度は、各マイルストーンの§b7番目のTier§6に必要な量と同じです。
+gt.blockmachines.multimachine.FOG.inversioninfotext.2=各マイルストーンの増え方は指数関数的から線形に変わりますが、もらえる重力子結晶の数は増え続けます。以降の各マイルストーンに必要な進行度は、各マイルストーンの§b7番目のTier§6に必要な量と同じです。
 gt.blockmachines.multimachine.FOG.inversioninfotext.3=構成のマイルストーンはここでも例外で、Tierごとに1ずつ増え続け、進行度の計算には独自の式を使います。モジュールの種類ごとに、ヘリオフレア・パワーフォージの§b1§6から、マグマターモードのヘリオフュージョン・エキゾチサイザーの§b5§6までの値が与えられ、各モジュールの数から1を引いてその値を掛けます。これらの値を合計して5で割ったものが、基本の7に加わる最終的なマイルストーンのTierです。
 
 gt.blockmachines.multimachine.FOG.contributors=貢献者
@@ -1192,7 +1192,7 @@ tt.keyword.Structure.AnyHighPowerCasingFront=任意の高出力外装 (正面)
 tt.keyword.Structure.AnyTeslaBaseCasingOuter=底面の縁部分の任意の外装
 tt.keyword.Structure.AnyComputerCasingFirstOrLastSlice=最前列または最後列の任意のコンピューター用外装
 tt.keyword.Structure.AnyComputerCasingBackMain=主要部分の裏側の任意のコンピューター用外装
-tt.keyword.Structure.AnyComputerCasingsHint1or3=ヒント番号1または3の任意のコンピューター外装
+tt.keyword.Structure.AnyComputerCasingsHint1or3=ヒント番号1または3の任意のコンピューター用外装
 tt.keyword.Structure.AnyAdvComputerCasing=任意の発展型コンピューター用外装
 tt.keyword.Structure.AnyAdvComputerCasingExceptOuter=外側を除く任意の高度なコンピューター外装
 tt.keyword.Structure.AnyMolecularCasing=任意の分子外装
@@ -1226,7 +1226,7 @@ tt.keyword.Structure.DataConnector=光学送信/受信コネクター
 tt.keyword.Structure.DataInput=光学受信コネクター
 tt.keyword.Structure.DataOutput=光学送信コネクター
 tt.keyword.Structure.SuperconductingCoilBlock=超伝導体コイルブロック
-tt.keyword.Structure.StainlessSteelCasing=ステンレス鋼外装
+tt.keyword.Structure.StainlessSteelCasing=ステンレススチール外装
 tt.wirelessInputData.config.text=ワイヤレスネットワークから引き出す計算量を設定します
 
 
@@ -1708,7 +1708,7 @@ tt.eoh.fancy_names.advanced=高度
 tt.eoh.fancy_names.superb=極上
 tt.eoh.fancy_names.exotic=エキゾチック
 tt.eoh.fancy_names.perfect=完璧
-tt.eoh.fancy_names.tipler=Tipler
+tt.eoh.fancy_names.tipler=ティプラー
 tt.eoh.fancy_names.gallifreyan=ガリフレイ
 tt.eoh.fancy_names.unknown=不明
 

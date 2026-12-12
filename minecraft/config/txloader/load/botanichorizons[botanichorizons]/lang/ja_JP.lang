@@ -83,9 +83,9 @@ botanichorizons.BH_LAPUTA.body_1=浮かせたい土地の面積に応じて必�
 botanichorizons.BH_VIRUS.body=奇妙な食虫植物の領域に足を踏み入れ、より厄介なものを作り出してしまった。少なくとも、あなたにとって動物実験は道徳的な問題ではないのだろう。
 
 tile.botanichorizons.automatedAlfPortal.name=模造エルフゲート
-tile.botanichorizons.automatedAlfPortal.hud.empty=模造エルフゲート（マナが必要）
-tile.botanichorizons.automatedAlfPortal.hud.idle=模造エルフゲート（オフライン）
-tile.botanichorizons.automatedAlfPortal.hud.active=模造エルフゲート（オンライン）
+tile.botanichorizons.automatedAlfPortal.hud.empty=合成エルフの門（マナが必要）
+tile.botanichorizons.automatedAlfPortal.hud.idle=合成エルフの門（オフライン）
+tile.botanichorizons.automatedAlfPortal.hud.active=合成エルフの門（オンライン）
 tile.botanichorizons.automatedCraftingPool.name=マナの泉
 tile.botanichorizons.automatedCraftingPool.hud.empty=マナの泉（マナが必要）
 tile.botanichorizons.automatedCraftingPool.hud.idle=マナの泉（未形成）
@@ -114,7 +114,7 @@ botanichorizons.lexicon.text.multiblockInfo.1=&4Botania&0のクラフトシス�
 botanichorizons.lexicon.entry.automatedAlfPortal=模造エルフゲート
 botanichorizons.lexicon.tagline.automatedAlfPortal=送れ！
 botanichorizons.lexicon.preview.automatedAlfPortal=装置の構造
-botanichorizons.lexicon.text.automatedAlfPortal.1=&1模造エルフゲート&0は、高度な工学技術と素晴らしいエルフの素材を用いて、通常の&1エルフのゲート&0よりも&4アルフヘイム&0との繋がりを強力にできます。未だに生物が通るには弱い繋がりではありますが、一度に複数のアイテムを送れます。これは双方向に機能し、&4エルヴンガルド&0側からも毎回最大スタック分のアイテムを返送できます！
+botanichorizons.lexicon.text.automatedAlfPortal.1=&1合成エルフの門&0は、高度な工学技術と素晴らしいエルフの素材を用いて、通常の&1エルフのゲート&0よりも&4アルフヘイム&0との繋がりを強力にできます。未だに生物が通るには弱い繋がりではありますが、一度に複数のアイテムを送れます。これは双方向に機能し、&4エルヴンガルド&0側からも毎回最大スタック分のアイテムを返送できます！
 botanichorizons.lexicon.text.automatedAlfPortal.2=しかし、速度上昇には代価が必要です。繋がりを強化すると、維持にもアイテムの交換にも追加の&4マナ&0が必要になります。&4マナ&0とアイテムは直接コントローラーに供給します。
 
 botanichorizons.lexicon.entry.automatedManaPool=マナの泉

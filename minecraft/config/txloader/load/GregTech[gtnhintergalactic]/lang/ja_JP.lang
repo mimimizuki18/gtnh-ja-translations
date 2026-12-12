@@ -208,7 +208,7 @@ gt.blockmachines.multimachine.ig.siphon.lore3=その名前は定義上間違っ�
 # Dyson Swarm
 gt.blockmachines.multimachine.ig.dyson.name=ダイソンスウォーム管理ユニット
 gt.blockmachines.multimachine.ig.dyson.type=ダイソンスウォーム
-gt.blockmachines.multimachine.ig.dyson.desc1=ダイソンスウォームモジュールを入力バスに配置して次の星に送ります
+gt.blockmachines.multimachine.ig.dyson.desc1=ダイソンスウォーム・モジュールを入力バスに配置して次の星に送ります
 gt.blockmachines.multimachine.ig.dyson.desc2=最大§a10,000個§7のモジュール1個あたり§a%s*§9§lD§r §7EU/tを出力します
 gt.blockmachines.multimachine.ig.dyson.desc3=毎時§6§lI§r§a * (2 * %s) / (exp(-%s * (§6§lI§r§a - 1)) + exp(%s * §b§lC§r§a)) §7 個のモジュールが破壊されます。
 gt.blockmachines.multimachine.ig.dyson.desc4=§b§lC§r§b = 1秒毎の計算回数§r、6§lI§r§6 = 最初のモジュール量、§9§lD§r§9 = ディメンション依存の係数 §7(クエストで値を確認)

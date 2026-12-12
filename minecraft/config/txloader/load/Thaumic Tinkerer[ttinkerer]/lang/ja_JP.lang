@@ -145,7 +145,7 @@ item.skyPearl.name=天界の真珠
 item.focusRecall.name=天界の召還の杖星
 
 # BLOCK NAMES
-tile.darkQuartz.name=黒ずんだクォーツブロック
+tile.darkQuartz.name=くすんだクォーツブロック
 tile.darkQuartzChiseled.name=模様入りの黒ずんだクォーツ
 tile.darkQuartzPillar.name=黒ずんだクォーツブロックの柱
 tile.darkQuartzSlab.name=黒ずんだクォーツのハーフブロック
@@ -235,7 +235,7 @@ ttresearch.page.ASPECT_ANALYZER.0=アイテムが持つ相をコンピュータ�
 # -- SMOKEY QUARTZ
 ttresearch.name.DARK_QUARTZ=黒ずんだクォーツ
 ttresearch.lore.DARK_QUARTZ=シャドウ・オブ・ザ・デイ
-ttresearch.page.DARK_QUARTZ.0=黒ずんだクォーツはほとんどクォーツと同じだが、色が反転している。ネザークォーツで作れるブロックはすべて黒ずんだクォーツでも作ることができ、元のブロックを黒くした見た目をしている。<BR><BR>黒ずんだクォーツ自体は、色付けのための石炭または木炭ひとかけらと、いくつかのネザークォーツで作成可能である。
+ttresearch.page.DARK_QUARTZ.0=くすんだクォーツはほとんどクォーツと同じだが、色が反転している。ネザークォーツで作れるブロックはすべてくすんだクォーツでも作ることができ、元のブロックを黒くした見た目をしている。<BR><BR>くすんだクォーツ自体は、色付けのための石炭または木炭ひとかけらと、いくつかのネザークォーツで作成可能である。
 
 # -- TOME OF KNOWLEDGE SHARING
 ttresearch.name.SHARE_TOME=知識共有の書

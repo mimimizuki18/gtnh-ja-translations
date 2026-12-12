@@ -102,7 +102,7 @@ achievement.avaritia:dire_crafting.desc=普通の作業台を使用して荘厳�
 achievement.avaritia:dire_uncrafting=じゃあね！
 achievement.avaritia:dire_uncrafting.desc=エピソードを終了する
 achievement.avaritia:collector=放置ゲーの始まりだ
-achievement.avaritia:collector.desc=最初の中性子収集機を作成してチャンクロードする準備をする
+achievement.avaritia:collector.desc=最初の中性子収集器を作成してチャンクロードする準備をする
 achievement.avaritia:neutronium=放置ゲーはもうこりごり
 achievement.avaritia:neutronium.desc=これからたくさん必要になる §8《§7コズミックニュートロニウムインゴット§8／Cosmic Neutronium Ingot》§7 を入手する。
 achievement.avaritia:singularity=宇宙の果てに
@@ -203,7 +203,7 @@ avaritia.allele.lifespanArtificial=不自然
 # Research
 avaritia.research_name.BIG_PEARL=始原のクソデカ真珠
 avaritia.research_text.BIG_PEARL=なぜならいつもあなたはもっと持っているから
-avaritia.research_page.BIG_PEARL.1=もちろん、始原の真珠は非常に強力だ。しかし、もっと強力にすることも可能だろう。<BR><BR>注入の儀式でいくつかの始原の真珠を衝突させることで、ずっと強力なアイテムを生み出した。それが極めて根源的な始原の真珠だ。<BR><BR>通常の始原の真珠よりもさらに根源的であること間違いなしだ！
+avaritia.research_page.BIG_PEARL.1=もちろん、始原の真珠は非常に強力だ。しかし、もっと強力にすることも可能だろう。<BR><BR>注入の儀式でいくつかの始原の真珠を衝突させることで、ずっと強力なアイテムを生み出した。それが始原のクソデカ真珠だ。<BR><BR>通常の始原の真珠よりもさらに根源的であること間違いなしだ！
 avaritia.research_name.AKASHIC=アカシックレコード
 avaritia.research_text.AKASHIC=必要以上の知識がここに！
 avaritia.research_page.AKASHIC.1=世界の構造に亀裂を入れ外なる地へと足を踏み入れられるほどに、世界について調べてきた。しかし、さらなる研究の余地は常に、間違いなく存在するではないか。<BR><BR>アカシックレコードは、この世界中すべての研究ポイントと、ちょっとしたものを与えてくれる。

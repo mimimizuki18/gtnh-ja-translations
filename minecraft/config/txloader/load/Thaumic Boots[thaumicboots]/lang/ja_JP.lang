@@ -29,15 +29,15 @@ item.ItemArcaniumInterfacer.name=アルケニウムのレンズ
 #Items
 item.ItemElectricMeteor.name=隕石の電動ブーツ
 item.ItemNanoMeteor.name=隕石のナノブーツ
-item.ItemQuantumMeteor.name=隕石の量子ブーツ
+item.ItemQuantumMeteor.name=隕石のクアンタムブーツ
 
 item.ItemElectricComet.name=彗星の電動ブーツ
 item.ItemNanoComet.name=彗星のナノブーツ
-item.ItemQuantumComet.name=彗星の量子ブーツ
+item.ItemQuantumComet.name=彗星のクアンタムブーツ
 
 item.ItemElectricVoid.name=虚空を歩く者の電動ブーツ
 item.ItemNanoVoid.name=虚空を歩く者のナノブーツ
-item.ItemQuantumVoid.name=虚空を歩く者の量子ブーツ
+item.ItemQuantumVoid.name=虚空を歩く者のクアンタムブーツ
 
 item.ItemVoidComet.name=汚染されたエルドリッチの彗星のブーツ
 item.ItemVoidMeteor.name=虚空を歩く者の隕石のブーツ

@@ -903,7 +903,7 @@ tile.technical4.10.desc=Cinder Brick
 tile.technical4.11.desc=Cardboard Box
 tile.technical4.12.desc=Folded Cardboard
 tile.technical4.13.desc=Cardboard Scrap
-tile.technical4.16.desc=テープ駆動装置？ (子供だからわかりませーん)
+tile.technical4.16.desc=テープドライブ？ (子供だからわかりませーん)
 
 #End Stone
 tile.chisel.end_Stone.name=エンドストーン

@@ -375,7 +375,7 @@ item.ItemResource.1.name=ニトロ
 item.ItemResource.2.name=魔導金属インゴット
 item.ItemResource.3.name=水銀
 item.ItemResource.4.name=魔法の獣脂
-item.ItemResource.5.name=ゾンビの脳
+item.ItemResource.5.name=ゾンビの脳みそみそ
 item.ItemResource.6.name=琥珀
 item.ItemResource.7.name=魔力の込められた布
 item.ItemResource.8.name=Visフィルター
@@ -529,7 +529,7 @@ item.ItemAmuletVis.1.name=Vis貯蔵の魔除け
 item.ItemGirdleHover.name=魔導制御の腰帯
 item.ItemBathSalts.name=清めの入浴剤
 item.ItemBucketDeath.name=死の液体入りバケツ
-item.ItemBucketPure.name=浄化の水入りバケツ
+item.ItemBucketPure.name=浄化の液体入りバケツ
 item.ItemHelmetFortress.name=魔導金属の砦兜
 item.ItemChestplateFortress.name=魔導金属の砦鎧
 item.ItemLeggingsFortress.name=魔導金属の砦具足
@@ -1526,7 +1526,7 @@ tc.research_page.ARCANELAMP.2=           §n神秘の掘削機§r<BR>神秘の�
 #
 tc.research_name.BASICARTIFACE=魔導細工の基礎
 tc.research_text.BASICARTIFACE=必需品
-tc.research_page.BASICARTIFACE.1=§n根源の魔除け§r<BR><BR>根源の魔除けは、多くの魔導学的構造体の重要な基礎となる。それ自体に固有の力があるわけではないが、根源のエネルギーとエッセンシアを集中させ、流すことができる。<BR>この魔除けには更なる力があるという噂が絶えないが、あくまで噂の域を出ない。
+tc.research_page.BASICARTIFACE.1=§n原初のお守り§r<BR><BR>原初のお守りは、多くの魔導学的構造体の重要な基礎となる。それ自体に固有の力があるわけではないが、根源のエネルギーとエッセンシアを集中させ、流すことができる。<BR>この魔除けには更なる力があるという噂が絶えないが、あくまで噂の域を出ない。
 #
 tc.research_name.TUBES=エッセンシア管
 tc.research_text.TUBES=エッセンシアの輸送
@@ -1716,7 +1716,7 @@ tc.research_page.ARCANESPA.1=入浴剤を水に入れる作業はやや面倒だ
 #
 tc.research_name.SANESOAP=禊ぎの石鹸
 tc.research_text.SANESOAP=穢れた思考を払拭
-tc.research_page.SANESOAP.1=肉体を濯ぐのは簡単なことだが、歪みが厄介な域に達したとき、精神も清める手段が必要になる。<BR>この石鹸は肉体の汚れも落とすが、真に特筆すべき点は精神面への作用である。これを使用すると、永続的な歪みが低確率で除去され、一時的な歪みがすべて取り除かれる。<BR>歪み保護の効果中や、清めの液に浸かっている状態で使用すると、歪みが除去される確率が高まる。
+tc.research_page.SANESOAP.1=肉体を濯ぐのは簡単なことだが、歪みが厄介な域に達したとき、精神も清める手段が必要になる。<BR>この石鹸は肉体の汚れも落とすが、真に特筆すべき点は精神面への作用である。これを使用すると、永続的な歪みが低確率で除去され、一時的な歪みがすべて取り除かれる。<BR>歪み保護の効果中や、浄化の液体に浸かっている状態で使用すると、歪みが除去される確率が高まる。
 #
 tc.research_name.SANITYCHECK=正気度チェック
 tc.research_text.SANITYCHECK=勇敢なる者のための内省

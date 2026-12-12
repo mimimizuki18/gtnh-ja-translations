@@ -144,7 +144,7 @@ gui.architecturecraft.AngledRoofRidge=斜めの屋根の頂点
 
 gui.architecturecraft.SquareSE=ブロック(光源)
 gui.architecturecraft.SlabSE=ハーフブロック(光源)
-gui.architecturecraft.RoofTileSE=傾斜タイル(光源)
+gui.architecturecraft.RoofTileSE=屋根のタイル(光源)
 gui.architecturecraft.SlopeTileA1SE=スロープ(A)の始点(光源)
 gui.architecturecraft.SlopeTileA2SE=スロープ(A)の終点(光源)
 gui.architecturecraft.SlopeTileB1SE=スロープ(B)の始点(光源)
@@ -155,4 +155,4 @@ gui.architecturecraft.SlopeTileC2SE=スロープ(C)の部品2(光源)
 gui.architecturecraft.SlopeTileC3SE=スロープ(C)の部品3(光源)
 gui.architecturecraft.SlopeTileC4SE=スロープ(C)の部品4(光源)
 
-gui.architecturecraft.DoubleRoofTile=重ねた傾斜タイル
+gui.architecturecraft.DoubleRoofTile=重ねた屋根のタイル
