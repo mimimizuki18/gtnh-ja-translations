@@ -433,7 +433,6 @@ betterquesting.quest.McmojGJJS3m8fS6c4olJmQ.desc=ついに、山積みになっ�
 
 # Quest: Automated Coke Oven
 betterquesting.quest.XABK1llCToa6KKcF5Z69GA.name=§a§nコークス炉の自動化
-betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=青銅製流体パイプを作製した今なら、§7《§rコークス炉用ハッチ§7／Coke Oven Hatch》§r を作ることができます。このハッチを使えば、ついにコークス炉を自動化できるのです！%n%nハッチをドライバーで右クリックすると、アイテム入力・アイテム出力・流体出力とモードが切り替わります。そこからパイプ類を繋げば、アイテムや流体を好きなところに輸送することができます。%n%n先にクラフトした青銅製流体パイプを使ってハッチを2個作ったら、3個目は無料で貰えます。%n%n[note]このハッチには自動搬出機能があります。[/note]
 
 # Quest: The power of prospecting!
 betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.name=§a§nこれが探鉱の力だ！
@@ -798,7 +797,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHA.desc=鉄のドアは素手で開け�
 
 # Quest: How to Open Your Wooden Doors?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.name=§a§n木のドアはどうやって開ける？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木のドアは家を安全にします。ドアを開けるために感圧板とボタンを作りましょう。%n%nドアは、レッドストーン信号を受け取ると開き、信号が無くなると再び閉まります。ドアの正面に感圧板を置くことで、ドアの開閉を自動化できます。モンスターが乗っても反応するのでご注意を。ドアを2つ並べると2つのドアが同時に開閉します。%n%nクエストの完了のためにはオーク製のものを用意する必要があります。近くにオークがない場合、§7《§r自動販売機§7／Vending Machine》§r で苗木を購入できます。%n%n感圧板は上にエンティティが乗っているときにレッドストーン信号を出力します。感圧板の種類によって、アイテムに反応しなかったり、プレイヤーにのみ反応したりと、特性が異なります。%n%nボタンは右クリックすると、約2秒間レッドストーン信号を出力します。%n%nレバーは、右クリックしてレッドストーン信号の継続的な出力/停止を切り替えできます。
 
 # Quest: Tame an Ocelot to Get a Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.name=§c§nヤマネコを手懐けて友達をゲット
@@ -1548,7 +1546,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.desc=運良く醸造台を見つけ�
 
 # Quest: Fermented Biomass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.name=§6§n発酵したバイオマス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=バイオマスを発酵させることで、メタノール、エタノール、アンモニアなどのより多くの資源を生産することが可能になります。
 
 # Quest: Extrude All the Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=§6§nあらゆる部品を押出成形しよう
@@ -5543,7 +5540,6 @@ betterquesting.quest.Z4d2MWOOTyuBxdWVoaOMkQ.desc=§7《§rシーリニウム§7�
 
 # Quest: Simple Propagation
 betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.name=単純増殖
-betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.desc=植物の増殖は、成熟した植物の隣に交差した支柱を置くだけで、あとは待つだけの簡単な作業です。%n%n交差した支柱に隣接する植物が他になければ、目的の植物がそこに育つはずです。%n%n[warn]この作業を行うときには肥料値を50以上に保つようにしてください。おろそかにするとステータスが下がってしまいます。[/warn]%n%n[note]交配時と同じように、伝播には成長度が80%%に達している必要があります。[/note]
 
 # Quest: Flower Power!
 betterquesting.quest._D2Fw1VcSoqeHHMb8aK5DA.name=フラワー・パワー！
@@ -9978,7 +9974,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=For this part we will learn how
 
 # Quest: Online Shopping - Tier 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=Online Shopping - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=Hey, a use for bitcoins!
 
 # Quest: Purchase Network Card
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=Purchase Network Card
@@ -11113,7 +11108,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=§7《§r滑らかなプロポ�
 
 # Quest: Apiarist's Cloth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.name=養蜂用防護服
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.desc=絹質の織布を24枚集めれば、蜂の刺やその他の有害な効果から身を守る養蜂用防護服一式を作れます。装備の各パーツは、Ender IOのダークスチール防具を同じ効果付きにアップグレードするのにも使えます。
 
 # Quest: A Chest for Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVw.name=養蜂家のチェスト
@@ -12087,7 +12081,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLQ.desc=Once you've explored a bit, you
 
 # Quest: Welcome to the End!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.name=Welcome to the End!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=Welcome to the End! And more importantly, Hardcore Ender Expansion.%n%nIf you've already fought the Ender Dragon, you'll have noticed that the fight itself was challenging, far more than usual. Though much of the island may be destroyed, have no worry, there are plenty of End blobs out there for you to gather ore or endstone from.%n%nFirst, you will want to gather some End Powder, a key catalyst for most of HEE. Any means of flight is also highly recommended.%n%nHint: Press the P key (unless you rebound it) for a key list of information about HEE related stuff. Once you've looked through it you'll realize you need knowledge in order to unlock pages. Looking at blocks or items or certain things will also grant you knowledge. Consuming Knowledge Notes will also grant you knowledge points. Here are some for you to get started on. Good luck!%n%nYou can also search for the Adventurer's Diary for some lore if you want.%n%n[note]PS: Hold shift and whack the egg with a vanilla sword to get it to drop.[/note]%n%n[warn]The End has invisible rain, cover up your miners, and then complain on Discord.[/warn]
 
 # Quest: Dragon Essence Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLw.name=Dragon Essence Altar

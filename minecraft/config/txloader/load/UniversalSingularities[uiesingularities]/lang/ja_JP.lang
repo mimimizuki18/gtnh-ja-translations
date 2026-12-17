@@ -60,23 +60,23 @@ item.universalSingularities.rubber.elastic.name=伸縮の特異点
 item.universalSingularities.toxic.contaminated.name=汚染の特異点
 
 //Circuit
-item.universalSingularities.circuit.ulv.name=Ultra Low Computation Singularity
-item.universalSingularities.circuit.lv.name=Low Computation Singularity
-item.universalSingularities.circuit.mv.name=Medium Computation Singularity
-item.universalSingularities.circuit.hv.name=High Computation Singularity
-item.universalSingularities.circuit.ev.name=Extreme Computation Singularity
-item.universalSingularities.circuit.iv.name=Insane Computation Singularity
-item.universalSingularities.circuit.luv.name=Ludicrous Computation Singularity
-item.universalSingularities.circuit.zpm.name=ZPM Computation Singularity
-item.universalSingularities.circuit.uv.name=Ultimate Computation Singularity
-item.universalSingularities.circuit.uhv.name=Highly Ultimate Computation Singularity
-item.universalSingularities.circuit2.uev.name=Extremely Ultimate Computation Singularity
-item.universalSingularities.circuit2.uiv.name=Insanely Ultimate Computation Singularity
-item.universalSingularities.circuit2.umv.name=Mega Ultimate Computation Singularity
-item.universalSingularities.circuit2.uxv.name=Extended Mega Ultimate Computation Singularity
-item.universalSingularities.circuit2.max.name=Maximum Computation Singularity
-item.universalSingularities.circuit2.erv.name=Error Computation Singularity
-item.universalSingularities.circuit2.computronium.name=Blank Computational Singularity
+item.universalSingularities.circuit.ulv.name=ULV演算の特異点
+item.universalSingularities.circuit.lv.name=LV演算の特異点
+item.universalSingularities.circuit.mv.name=MV演算の特異点
+item.universalSingularities.circuit.hv.name=HV演算の特異点
+item.universalSingularities.circuit.ev.name=EV演算の特異点
+item.universalSingularities.circuit.iv.name=IV演算の特異点
+item.universalSingularities.circuit.luv.name=LuV演算の特異点
+item.universalSingularities.circuit.zpm.name=ZPM演算の特異点
+item.universalSingularities.circuit.uv.name=UV演算の特異点
+item.universalSingularities.circuit.uhv.name=UHV演算の特異点
+item.universalSingularities.circuit2.uev.name=UEV演算の特異点
+item.universalSingularities.circuit2.uiv.name=UIV演算の特異点
+item.universalSingularities.circuit2.umv.name=UMV演算の特異点
+item.universalSingularities.circuit2.uxv.name=UXV演算の特異点
+item.universalSingularities.circuit2.max.name=MAX演算の特異点
+item.universalSingularities.circuit2.erv.name=ERV演算の特異点
+item.universalSingularities.circuit2.computronium.name=空の演算の特異点
 
 //Big Reactors
 item.universalSingularities.bigReactors.blutonium.name=ブルトニウムの特異点
@@ -105,14 +105,14 @@ item.universalSingularities.enderIO.vibrantAlloy.name=ヴァイブラント合�
 //ExtraPlanets
 item.universalSingularities.extraPlanets.blueGem.name=ブルージェムの特異点
 item.universalSingularities.extraPlanets.carbon.name=炭素の特異点
-item.universalSingularities.extraPlanets.crystal.name=Crystal Singularity
-item.universalSingularities.extraPlanets.redGem.name=Red Gem Singularity
-item.universalSingularities.extraPlanets.whiteGem.name=White Gem Singularity
+item.universalSingularities.extraPlanets.crystal.name=クリスタルの特異点
+item.universalSingularities.extraPlanets.redGem.name=レッドジェムの特異点
+item.universalSingularities.extraPlanets.whiteGem.name=ホワイトジェムの特異点
 //ExtraPlanets
 
 //ExtraTiC
-item.universalSingularities.extraTiC.fairy.name=Fairy Singularity
-item.universalSingularities.extraTiC.pokefennium.name=Pokefennium Singularity
+item.universalSingularities.extraTiC.fairy.name=フェアリーの特異点
+item.universalSingularities.extraTiC.pokefennium.name=ポケフェニウムの特異点
 //ExtraTiC
 
 //Extra Utilities
@@ -120,7 +120,7 @@ item.universalSingularities.extraUtilities.unstable.name=不安定なインゴ�
 //Extra Utilities
 
 //Utilities in Excess
-item.universalSingularities.utilitiesinexcess.inverted.name=Inverted Iron Singularity
+item.universalSingularities.utilitiesinexcess.inverted.name=反転鉄の特異点
 //Utilities in Excess
 
 //Mekanism

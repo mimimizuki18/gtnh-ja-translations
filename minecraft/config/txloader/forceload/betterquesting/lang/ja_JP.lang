@@ -155,8 +155,8 @@ betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.name=報酬バッグのTier上げ
 betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.desc=GTNHにおける §7《§r報酬バッグ§7／Lootbag》§r は資源を増やすのにとても役立ちます。報酬バッグの種類は幅広く、すべてアップグレード可能です。アップグレードによってより良い資源を入手できるようになるのです。%n%n%n報酬バッグをアップグレードする方法は2通りあります。幸運のエンチャントを施すか、バッグ自体をアップグレードする方法です。%n%n報酬バッグを幸運でエンチャントすると、開封時に「はずれ」枠がピックされることが無くなり、また、レアなアイテムの出現確率も上昇します。%n%n一方、バッグをアップグレードすると、アイテムプール自体が変化します。%n%nバッグ自体のTierを上げる際には1段階下のTierのものが3つ必要になるため、作成前にその価値があるかをよく確認してください！%n%n§2報酬を最大限活用したい場合、報酬バッグのTier上げと幸運エンチャントの両方を行うのがおすすめです。§r%n%n[note]報酬バッグにカーソルを合わせUキーを押すと、ドロップする可能性のあるアイテム、幸運レベルに応じたドロップ確率、バッグのTierを上げるレシピを確認することができます。[/note]
 
 # Quest: Build Your Own Keep Inventory
-betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.name=§5§l自作キープインベントリ
-betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IO は、ゲーム内でも屈指の便利なエンチャント「ソウルバウンド」を追加します。このエンチャントが付いたアイテムは、死亡してもインベントリに残り、それ以外のアイテムはすべて墓に落ちます。%n%n最大の魅力は、ほぼどんなアイテムにも付けられることです。通常はエンチャントを受け付けないアイテムにも有効です:%n%n- バックパック（通常のバックパックとアドベンチャーバックパックの両方）- 中身もすべて含めて%n- ワタリガラスのマントと天空のロッド%n- 通常はバニラのエンチャントを完全に無視する Tinkers' Construct のツールにも%n%n入手方法:%n%n1. Ender IO のエンチャンターで、本と羽ペンとエンダークリスタルからソウルバウンドの本を作れます。[questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] のクエストを参照してください。%n%n2. ルートバッグからは定期的にエンチャントの本が出て、その中にはソウルバウンドも含まれます。Tierが高いほど確率が上がります。「Do You Feel Unlucky?」のクエストを参照してください。%n%n3. すでにソウルバウンドが付いたアイテムを見つけた場合は、Draconic Evolution のディスエンチャンターで剥がせば本が手に入ります。[questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] のクエストを参照してください。ディスエンチャンターの周りを本棚で囲むと、アイテムへのダメージが減ります。%n%n付与は簡単で、他のエンチャントと同じようにバニラの金床を使うだけです。%n%n[note]追伸: バックパック自体にソウルバウンドを付けておきましょう。死亡してもバックパックとその中身がすべて手元に残ります。[/note]
+betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.name=§5§nキープインベントリを自作しよう
+betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IOは、このゲームで最も便利なエンチャントの一つである §7《§rソウルバウンド§7／Soulbound》§r を追加します。これを付けたアイテムは死亡時もインベントリに残り、それ以外は墓に落ちます。%n%n一番うれしい点は、通常エンチャントを受け付けないものも含め、ほぼ何にでも効くことです:%n%n- バックパック(通常のものも冒険家のバックパックも) — 中身ごと%n- §7《§rカラスのマント§7／Mantle of the Raven》§r と §7《§r空の杖§7／Rod of the Skies》§r%n- 通常はバニラのエンチャントを完全に無視するTinkers' Constructのツールにまで%n%n入手方法:%n%n1. Ender IOの §7《§rエンチャンター§7／Enchanter》§r で、本と羽根ペンと §7《§rエンダークリスタル§7／Ender Crystal》§r からソウルバウンドの本を作ります。[questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] のクエストを参照してください。%n%n2. 報酬バッグからはエンチャント本がよく出ます。その中にソウルバウンドもあります。Tierが高いほど確率が上がります。「ツイてない気分ですか?」クエストを参照してください。%n%n3. すでにソウルバウンドが付いたアイテムを見つけましたか? Draconic Evolutionの §7《§rディスエンチャンター§7／Disenchanter》§r で剥がして本にできます。[questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] のクエストを参照してください。ディスエンチャンターの周囲を本棚で囲むと、アイテムへのダメージが減ります。%n%n付与は簡単です。他のエンチャントと同じく、バニラの金床を使ってください。%n%n[note]追記: ソウルバウンドはバックパック本体に付けてください。死亡してもバックパックとその中身が手元に残ります。[/note]
 
 
 ## Quest Line: Tier 0 - Stone Age
@@ -237,7 +237,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIA.desc=水を持ち運ぶ方法を見�
 
 # Quest: Tinker-Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.name=§a§n鋳掛けの時間
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.desc=木製の道具はブタやウシを食べたいときには便利ですが、長持ちはしないし修理もできません。%n%nそれに、インファーナルはあなたが彼らを殺そうとやってくるたびに嘲笑います。%n%nそこで、修理やアップグレードができる道具の作り方を編み出しましょう。%nしかし、これにはより高度な製造技術が要求されるようです。%n%n[note]オーク以外の木で部品作成台をクラフトした場合でも、単体クラフトで変換することでクエストを完了できます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.desc=木製の道具はブタやウシを食べたいときには便利ですが、長持ちはしないし修理もできません。%n%nそれに、インファーナルはあなたが彼らを殺そうとやってくるたびに嘲笑います。%n%nそこで、修理やアップグレードができる道具の作り方を編み出しましょう。%nしかし、これにはより高度な製造技術が要求されるようです。
 
 # Quest: Making Bronze
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIw.name=§a§n青銅を作る
@@ -433,7 +433,7 @@ betterquesting.quest.McmojGJJS3m8fS6c4olJmQ.desc=ついに、山積みになっ�
 
 # Quest: Automated Coke Oven
 betterquesting.quest.XABK1llCToa6KKcF5Z69GA.name=§a§nコークス炉の自動化
-betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=青銅製流体パイプを作製した今なら、§7《§rコークス炉用ハッチ§7／Coke Oven Hatch》§r を作ることができます。このハッチを使えば、ついにコークス炉を自動化できるのです！%n%nハッチをドライバーで右クリックすると、アイテム入力・アイテム出力・流体出力とモードが切り替わります。そこからパイプ類を繋げば、アイテムや流体を好きなところに輸送することができます。%n%n先にクラフトした青銅製流体パイプを使ってハッチを2個作ったら、3個目は無料で貰えます。%n%n[note]このハッチには自動搬出機能があります。[/note]
+betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=青銅製流体パイプを作製した今なら、§7《§rコークス炉用ハッチ§7／Coke Oven Hatch》§r を作ることができます。このハッチを使えば、ついにコークス炉を自動化できるのです！%n%nハッチをドライバーで右クリックすると、アイテム入力・アイテム出力・流体出力とモードが切り替わります。%n%nアイテム入力用のハッチに向けてアイテムを供給しましょう。アイテムを自動で集めるには、アイテム出力用のハッチを下に向け、ホッパーをその下に配置してアイテムを搬出させましょう。流体出力用のハッチは、前に接続された流体パイプにクレオソートを自動的に搬出します。%n%n先にクラフトした青銅製流体パイプを使ってハッチを2個作ったら、3個目は無料で貰えます。%n%n[warn]モードを切り替える前には、ハッチに入っている流体をすべて取り出しましょう。モード切替を行うと保持していた流体は消去されます。[/warn]
 
 # Quest: The power of prospecting!
 betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.name=§a§nこれが探鉱の力だ！
@@ -526,7 +526,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.desc=スチールを入手した今�
 
 # Quest: The Power of the Sun
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.name=§c§n太陽の力
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.desc=太陽はかなりのパワーを持っています...これを §7《§r蒸気§7／Stean》§r の生産に利用できないでしょうか？%n%n§7《§r簡易型ソーラーボイラー§7／Simple Solar Boiler》§r は太陽光を利用して熱を生み出し、水を蒸気へ変換するボイラーです。%n%n通常の単一式ボイラーとは異なり、側/上面からの蒸気の自動搬出機能を持っておらず、%n §7《§rレンチ§7／Wrench》§r で設定した特定の一側面からのみ自動搬出を行います。%n%n作成には6つの §7《§r銀§7／Silver》§r が必要です。%n§7《§r小さな鉱石§7／Small Ore》§r を根気強く探すか、あるいはLV電圧Tierで §7《§r黄昏の森§7／Twilight Forest》§r を開放し鉱脈から採掘してください。%n%n§3簡易型ソーラーボイラーは15時間稼働を続けると"石灰化"を起こし、蒸気出力が40mB/秒まで低下します。%n石灰化は、ソーラーボイラーを破壊してから再設置することで、解消が可能です。%n%nヒント:%n石灰化は水のミネラルがボイラー内に固着することによって起こります。%nしたがって、 §7《§3蒸留水§7／Distilled Water》§3 を使用することで回避が可能です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.desc=太陽はかなりのパワーを持っています...これを §7《§r蒸気§7／Steam》§r の生産に利用できないでしょうか？%n%n§7《§r簡易型ソーラーボイラー§7／Simple Solar Boiler》§r は太陽光を利用して熱を生み出し、水を蒸気へ変換するボイラーです。%n%n通常の単一式ボイラーとは異なり、側/上面からの蒸気の自動搬出機能を持っておらず、%n §7《§rレンチ§7／Wrench》§r で設定した特定の一側面からのみ自動搬出を行います。%n%n作成には §7《§r銀§7／Silver》§r が必要です。%n§7《§r小さな鉱石§7／Small Ore》§r を根気強く探すか、あるいはLV電圧Tierで §7《§r黄昏の森§7／Twilight Forest》§r を開放し鉱脈から採掘してください。%n%n§3簡易型ソーラーボイラーは15時間稼働を続けると"石灰化"を起こし、蒸気出力が40mB/秒まで低下します。%n石灰化は、ソーラーボイラーを破壊してから再設置することで、解消が可能です。%n%nヒント:%n石灰化は水のミネラルがボイラー内に固着することによって起こります。%nしたがって、 §7《§3蒸留水§7／Distilled Water》§3 を使用することで回避が可能です。
 
 # Quest: Using Steam to Cook Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPw.name=§c§n蒸気で料理する
@@ -798,7 +798,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHA.desc=鉄のドアは素手で開け�
 
 # Quest: How to Open Your Wooden Doors?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.name=§a§n木のドアはどうやって開ける？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木のドアは家を安全にします。ドアを開けるために感圧板とボタンを作りましょう。%n%nドアは、レッドストーン信号を受け取ると開き、信号が無くなると再び閉まります。ドアの正面に感圧板を置くことで、ドアの開閉を自動化できます。モンスターが乗っても反応するのでご注意を。ドアを2つ並べると2つのドアが同時に開閉します。%n%nクエストの完了のためにはオーク製のものを用意する必要があります。近くにオークがない場合、§7《§r自動販売機§7／Vending Machine》§r で苗木を購入できます。%n%n感圧板は上にエンティティが乗っているときにレッドストーン信号を出力します。感圧板の種類によって、アイテムに反応しなかったり、プレイヤーにのみ反応したりと、特性が異なります。%n%nボタンは右クリックすると、約2秒間レッドストーン信号を出力します。%n%nレバーは、右クリックしてレッドストーン信号の継続的な出力/停止を切り替えできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木のドアは家を安全にします。ドアを開けるために感圧板とボタンを作りましょう。%n%nドアは、レッドストーン信号を受け取ると開き、信号が無くなると再び閉まります。ドアの正面に感圧板を置くことで、ドアの開閉を自動化できます。モンスターが乗っても反応するのでご注意を。ドアを2つ並べると2つのドアが同時に開閉します。%n%n感圧板は上にエンティティが乗っているときにレッドストーン信号を出力します。感圧板の種類によって、アイテムに反応しなかったり、プレイヤーにのみ反応したりと、特性が異なります。%n%nボタンは右クリックすると、約2秒間レッドストーン信号を出力します。%n%nレバーは、右クリックしてレッドストーン信号の継続的な出力/停止を切り替えできます。
 
 # Quest: Tame an Ocelot to Get a Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.name=§c§nヤマネコを手懐けて友達をゲット
@@ -1014,24 +1014,24 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACIw.name=§2§n石油が粗すぎる？ 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACIw.desc=§7《§r石油§7／Oil》§r をそのまま §7《§r燃焼発電機§7／Combustion Generator》§r に入れて発電するのは非常に非効率的です。%n%nなぜなら、石油1,000mBあたり、20,000EUの電力しか生成できないからです。%n%n§l精製の時間だ。§r%n%n%n§7《§r蒸留機§7／Distillery》§r は沸点の差を利用し、混合物をより不純物の少ない化合物へと精製する機械です。どの生成物を得るかは、 §7《§rプログラム回路§7／Programmed Circuit》§r を使用して指定します。%n%n後の時代になれば、 §7《§r蒸留塔§7／Distillation Tower》§r を使用して、全ての精製物を得られるようになります。が、それはまだ先の話です。%n%n石油の他にも蒸留可能な液体は多数あります！%n%nその中でも2種類、 §7《§rクレオソート§7／Creosote Oil》§r から精製できる §7《§r潤滑油§7／Lubricant》§r と、水から精製できる §7《§r蒸留水§7／Distilled Water》§r は特に有用です。%n%nその一方、生産に時間が掛かるため、先だって生産ラインを構築しておくと後の進行が楽になるかもしれません。
 
 # Quest: Sulfuric Light Fuel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJA.name=§2§n硫化軽油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJA.desc=§7《§r硫化軽油§7／Sulfuric Light Fuel》§r は石油の精製物の一種です。%n%n1,000mB/40,000EUの燃焼効率を持ちます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJA.name=§2§n硫化軽質燃料
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJA.desc=§7《§r硫化軽質燃料§7／Sulfuric Light Fuel》§r は石油の精製物の一種です。%n%n1,000mB/40,000EUの燃焼効率を持ちます。
 
 # Quest: Light Fuel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJQ.name=§2§n軽油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJQ.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化軽油§7／Sulfuric Light Fuel》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§r軽油§7／Light Fuel》§r に精製できます。%n%n軽油は1,000mB/305,000EUという極めて高い燃焼効率を持ちます。%n%nまた、軽油は §7《§rディーゼル§7／Diesel》§r の主成分でもあり、これはMV電圧時代における主要な発電手段になり得ます。%n%n%n処理の過程で余る §7《§r硫化水素§7／Hydrogen Sulfide》§r は §7《§r硫酸§7／Sulfuric Acid》§r の原料として再利用が可能です。いくらあっても困ることはないでしょう！%n%n%nまた軽油は化学反応による分解の後、蒸留を経ることで、 §7《§rエチレン§7／Ethylene》§r にまで精製ができ、これは §7《§rポリエチレン§7／Polyethylene》§r の原料になり得ます。しかし、この用途では §7《§r精製ガス§7／Refinery Gas》§r を使用したほうが効率的です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJQ.name=§2§n軽質燃料
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJQ.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化軽質燃料§7／Sulfuric Light Fuel》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§r軽質燃料§7／Light Fuel》§r に精製できます。%n%n軽質燃料は1,000mB/305,000EUという極めて高い燃焼効率を持ちます。%n%nまた、軽質燃料は §7《§rディーゼル§7／Diesel》§r の主成分でもあり、これはMV電圧時代における主要な発電手段になり得ます。%n%n%n処理の過程で余る §7《§r硫化水素§7／Hydrogen Sulfide》§r は §7《§r硫酸§7／Sulfuric Acid》§r の原料として再利用が可能です。いくらあっても困ることはないでしょう！%n%n%nまた軽質燃料は化学反応による分解の後、蒸留を経ることで、 §7《§rエチレン§7／Ethylene》§r にまで精製ができ、これは §7《§rポリエチレン§7／Polyethylene》§r の原料になり得ます。しかし、この用途では §7《§r精製ガス§7／Refinery Gas》§r を使用したほうが効率的です。
 
 # Quest: H for Hydrogen... the Rest of the Alphabet is Too Complicated...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJg.name=§2§nHは水素...残りのアルファベットは複雑すぎる...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJg.desc=§7《§r水素§7／Hydrogen》§r は多くの使い道を持つ、最も基本的な化学物質の一種です。%n%nLV電圧時代での主な入手源は、 §7《§r茶色褐鉄鉱§7／Brown Limonite》§r または §7《§r黄色褐鉄鉱§7／Yellow Limonite》§r の遠心分離か、或いは水の電気分解が挙げられるでしょう。%n%n水素の入手源は数えきれないほど存在しており、ここでその全てを列挙するのは不可能です。中にはかなり後半の時代の段階で開放されるものもあります。%n%n以下にその一例を示します:%n-有機物由来の §7《§rメタン§7／Methane》§r の化学処理または電気分解%n-§7《§r塩水§7／Salt Water》§r の電気分解%n-§7《§rナトリウム§7／Sodium》§r と水の化学反応%n-ガス惑星からの'ポンピング'
 
 # Quest: Heavy Sulfuric Fuel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.name=§2§n硫化重油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=§7《§r硫化重油§7／Sulfuric Heavy Fuel》§r は石油の精製物の一種です。%n%n1,000mB/80,000EUの燃焼効率を持ちます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.name=§2§n硫化重質燃料
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=§7《§r硫化重質燃料§7／Sulfuric Heavy Fuel》§r は石油の精製物の一種です。%n%n1,000mB/80,000EUの燃焼効率を持ちます。
 
 # Quest: Heavy Fuel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACKA.name=§2§n重油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACKA.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化重油§7／Sulfuric Heavy Fuel》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§r重油§7／Heavy Fuel》§r に精製できます。%n%n重油は1,000mB/360,000EUという極めて高い燃焼効率を持ちます。%n%n重油はMV電圧時代における主要な発電ソースである §7《§rディーゼル§7／Diesel》§r の原料になる他、 §7《§rベンゼン§7／Benzene》§r、 §7《§rトルエン§7／Toluene》§r、 §7《§rフェノール§7／Phenol》§r とう3つの重要な化学物質へ蒸留することもできます。%n%n%n§7《§r軽油§7／Light Fuel》§r やディーゼルを燃料として用いる場合は、 §7《§r燃焼発電機§7／Comubstion Generator》§r を利用するのに対し、重油は粘性が高いため、 §7《§r半流体発電機§7／Semifluid Generator》§r という異なる発電機が必要になるという点に注意が必要です。%n%n%n通常の §7《§r石油§7／Oil》§r から重油を抽出するのはあまり効率的だとは言えません。%n%nMV電圧時代に到達すれば、 §7《§r油砂§7／Oilsands》§r から §7《§r重質石油§7／Heavy Oil》§r を抽出でき、ここから効率的に重油を精製できるため、こちらのルートを取ることをお勧めします。%n%n%n§6大量の重油を精製し、ディーゼルにまで合成しましょう！§r
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACKA.name=§2§n重質燃料
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACKA.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化重質燃料§7／Sulfuric Heavy Fuel》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§r重質燃料§7／Heavy Fuel》§r に精製できます。%n%n重質燃料は1,000mB/360,000EUという極めて高い燃焼効率を持ちます。%n%n重質燃料はMV電圧時代における主要な発電ソースである §7《§rディーゼル§7／Diesel》§r の原料になる他、 §7《§rベンゼン§7／Benzene》§r、 §7《§rトルエン§7／Toluene》§r、 §7《§rフェノール§7／Phenol》§r とう3つの重要な化学物質へ蒸留することもできます。%n%n%n§7《§r軽質燃料§7／Light Fuel》§r やディーゼルを燃料として用いる場合は、 §7《§r燃焼発電機§7／Comubstion Generator》§r を利用するのに対し、重質燃料は粘性が高いため、 §7《§r半流体発電機§7／Semifluid Generator》§r という異なる発電機が必要になるという点に注意が必要です。%n%n%n通常の §7《§r石油§7／Oil》§r から重質燃料を抽出するのはあまり効率的だとは言えません。%n%nMV電圧時代に到達すれば、 §7《§r油砂§7／Oilsands》§r から §7《§r重質石油§7／Heavy Oil》§r を抽出でき、ここから効率的に重質燃料を精製できるため、こちらのルートを取ることをお勧めします。%n%n%n§6大量の重質燃料を精製し、ディーゼルにまで合成しましょう！§r
 
 # Quest: Hey DJ, Mix it!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACKg.name=§2§nなあ、俺も混ぜてくれよ！
@@ -1075,7 +1075,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACaA.desc=§7《§r水銀§7／Mercury》
 
 # Quest: Sulfuric Acid
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACag.name=§2§n電池の選択肢 - 硫酸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACag.desc= §7《§r化学反応器§7／Chemical Reactor》§r で §7《§r三酸化硫黄§7／Sulfur Trioxide》§r と水を反応させると、 §7《§r硫酸§7／Sulfuric Acid》§r が作り出せます。%n%n硫酸は§c'使い捨て用'§r蓄電池§8(バッテリー)§rの電解質として利用可能な物質の一種です。%n%nややこしいことに、三酸化硫黄を合成するのには §7《§r二酸化硫黄§7／Sulfur Dioxide》§r が必要で、二酸化硫黄を合成するのには §7《§r硫黄§7／Sulfur》§r と §7《§r酸素§7／Oxygen》§r 、あるいは §7《§r硫化水素§7／Hydrogen Sulfide》§r と酸素が必要になります。%n%nもしあなたが既に、 §7《§r軽油§7／Light Fuel》§r の精製に挑戦している場合、硫化水素が余っているはずです。%n硫化水素の使い道はかなり限られてくるので、倉庫を逼迫する前に、硫酸へ処理しておくのは良い選択だと言えるかもしれません。%n%n後の時代では、 §7《§r大型化学反応器§7／Large Chemical Reactor》§r を用いることで、硫化水素から硫酸を直接合成できるようになります。%n%n%n...ただし、その頃には既に、硫酸を'使い捨て'蓄電池に回すようなことは、あり得ないでしょうね。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACag.desc= §7《§r化学反応器§7／Chemical Reactor》§r で §7《§r三酸化硫黄§7／Sulfur Trioxide》§r と水を反応させると、 §7《§r硫酸§7／Sulfuric Acid》§r が作り出せます。%n%n硫酸は§c'使い捨て用'§r蓄電池§8(バッテリー)§rの電解質として利用可能な物質の一種です。%n%nややこしいことに、三酸化硫黄を合成するのには §7《§r二酸化硫黄§7／Sulfur Dioxide》§r が必要で、二酸化硫黄を合成するのには §7《§r硫黄§7／Sulfur》§r と §7《§r酸素§7／Oxygen》§r 、あるいは §7《§r硫化水素§7／Hydrogen Sulfide》§r と酸素が必要になります。%n%nもしあなたが既に、 §7《§r軽質燃料§7／Light Fuel》§r の精製に挑戦している場合、硫化水素が余っているはずです。%n硫化水素の使い道はかなり限られてくるので、倉庫を逼迫する前に、硫酸へ処理しておくのは良い選択だと言えるかもしれません。%n%n後の時代では、 §7《§r大型化学反応器§7／Large Chemical Reactor》§r を用いることで、硫化水素から硫酸を直接合成できるようになります。%n%n%n...ただし、その頃には既に、硫酸を'使い捨て'蓄電池に回すようなことは、あり得ないでしょうね。
 
 # Quest: IC2 Battery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACbA.name=§2§nIC2の蓄電池
@@ -1111,7 +1111,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACgA.desc=§7《§rブタン§7／Butane�
 
 # Quest: Naphtha
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACgQ.name=§2§nナフサ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACgQ.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化ナフサ§7／Sulfuric Naphtha》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§rナフサ§7／Naphtha》§r に精製できます。%n%nナフサは1,000mB/220,000EUという極めて高い燃焼効率を持ちます。%n%nナフサは §7《§rポリエチレン§7／Polyethylene》§r 製造用の §7《§rエチレン§7／Ethylene》§r への精製に利用できますが、 §7《§r精製ガス§7／Refinery Gas》§r や §7《§r軽油§7／Light Fuel》§r と用途が重複するため、状況に応じてルートを決定づけてください。%n%n%nEV電圧時代以降の発電に、 §7《§r高オクタン価ガソリン§7／High Octane Gasoline》§r を選ぶ場合、大量のナフサを消費することになります。%n%nナフサと §7《§r硝酸カリウム§7／Saltpeter》§r を合成すると、 §7《§rポリカプロラクタム§7／Polycaprolactam》§r§8(ナイロン)§r を製造できます。合成繊維の一種で、大量のバニラ糸を効率的に製造するのに役立ちますが、大量生産とは程遠いLV電圧時代においては、あまり有用さを感じにくいかもしれません。%n%n今後のバージョンで、用途が拡張される可能性もあります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACgQ.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化ナフサ§7／Sulfuric Naphtha》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§rナフサ§7／Naphtha》§r に精製できます。%n%nナフサは1,000mB/220,000EUという極めて高い燃焼効率を持ちます。%n%nナフサは §7《§rポリエチレン§7／Polyethylene》§r 製造用の §7《§rエチレン§7／Ethylene》§r への精製に利用できますが、 §7《§r精製ガス§7／Refinery Gas》§r や §7《§r軽質燃料§7／Light Fuel》§r と用途が重複するため、状況に応じてルートを決定づけてください。%n%n%nEV電圧時代以降の発電に、 §7《§r高オクタン価ガソリン§7／High Octane Gasoline》§r を選ぶ場合、大量のナフサを消費することになります。%n%nナフサと §7《§r硝酸カリウム§7／Saltpeter》§r を合成すると、 §7《§rポリカプロラクタム§7／Polycaprolactam》§r§8(ナイロン)§r を製造できます。合成繊維の一種で、大量のバニラ糸を効率的に製造するのに役立ちますが、大量生産とは程遠いLV電圧時代においては、あまり有用さを感じにくいかもしれません。%n%n今後のバージョンで、用途が拡張される可能性もあります。
 
 # Quest: Sulfuric Gas
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACgg.name=§2§n硫化ガス
@@ -1119,7 +1119,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACgg.desc=§7《§r硫化ガス§7／Sulf
 
 # Quest: Refinery Gas
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACgw.name=§2§n精製ガス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACgw.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化ガス§7／Sulfuric Gas》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§r精製ガス§7／Refnery Gas》§r に精製できます。%n%n重油は1,000mB/160,000EUという極めて高い燃焼効率を持ちます。%n%n以前のバージョンまででは、石油分留物の中で最も価値の低い一部分でした。しかし現バージョンでは、 §7《§r蒸気§7／Steam》§r による"クラッキング"処理を経ることで、効率的に §7《§rエチレン§7／Ethylene》§r を抽出できるようになり、その価値が増しています。%n%n初期段階でのクラッキング処理は化学反応器で行う必要があり、1/5の成果物が失われる目減りが発生します。%n%n後の時代では、 §7《§r石油接触分解装置§7／Oil Cracking Unit》§r を用いることで、目減りをなしに"クラッキング"処理が可能です。%n%n最も多くのエチレンを得られるのは §7《§r十分に蒸気で分解された精製ガス§7／Severely Steam-Cracked Refinery Gas》§r を経由するルートです。この過程では、多くの §7《§rメタン§7／Methane》§r も得られるので、活用先を見つけておきましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACgw.desc=§7《§r化学反応器§7／Chemical Reactor》§r で §7《§r硫化ガス§7／Sulfuric Gas》§r に §7《§r水素§7／Hydrogen》§r を加え、脱硫処理を施すことで、 §7《§r精製ガス§7／Refnery Gas》§r に精製できます。%n%n精製ガスは1,000mB/160,000EUという極めて高い燃焼効率を持ちます。%n%n以前のバージョンまででは、石油分留物の中で最も価値の低い一部分でした。しかし現バージョンでは、 §7《§r蒸気§7／Steam》§r による"クラッキング"処理を経ることで、効率的に §7《§rエチレン§7／Ethylene》§r を抽出できるようになり、その価値が増しています。%n%n初期段階でのクラッキング処理は化学反応器で行う必要があり、1/5の成果物が失われる目減りが発生します。%n%n後の時代では、 §7《§r石油接触分解装置§7／Oil Cracking Unit》§r を用いることで、目減りをなしに"クラッキング"処理が可能です。%n%n最も多くのエチレンを得られるのは §7《§r十分に蒸気で分解された精製ガス§7／Severely Steam-Cracked Refinery Gas》§r を経由するルートです。この過程では、多くの §7《§rメタン§7／Methane》§r も得られるので、活用先を見つけておきましょう。
 
 # Quest: Methane
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAChA.name=§2§nメタン
@@ -1167,7 +1167,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADRw.desc=倉庫に溢るる§7《§r小�
 
 # Quest: Butane and Propane
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADSA.name=§2§nブタンとプロパン
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADSA.desc=石油の分留物は、前提クエストに並んでいる四つのものに限られません。%n%n更に接触分解や蒸留などの処理を経ることで、様々な石油化合物を抽出可能です。%n%n以下にその例を示します:%n%n-§7《§rブタン§7／Butane》§r%n-§7《§rブテン§7／Butene》§r%n-§7《§rブタジエン§7／Butadiene》§r%n-§7《§rベンゼン§7／Benzene》§r%n-§7《§rエタン§7／Ethane》§r%n-§7《§rエチレン§7／Ethylene》§r%n-§7《§rヘリウム§7／Helium》§r%n-§7《§r水素§7／Hydrogen》§r%n-§7《§rメタン§7／Methane》§r%n-§7《§rオクタン§7／Octane》§r%n-§7《§rプロパン§7／Propane》§r%n-§7《§rプロピレン§7／Propene》§r%n-§7《§rトルエン§7／Toluene》§r%n-余剰量の §7《§r軽油§7／Light Fuel》§r、 §7《§r重油§7／Heavy Fuel》§r、  §7《§rナフサ§7／Naphtha》§r など...%n%n%n場合によっては、それらを更に分解することも可能です。%n%nこれらの多くは化学初夏、或いは発電用途に用いられます。%n%nこのクエストで語るには情報量が多すぎるため、詳細は公式スプレッドシートや公式Wikiをご確認ください。%n%n[note]クエスト達成のためにひとまずは、ブタンとプロパンを確保しましょう。%n%nブテンやプロピレンと間違えないよう気を付けて！[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADSA.desc=石油の分留物は、前提クエストに並んでいる四つのものに限られません。%n%n更に接触分解や蒸留などの処理を経ることで、様々な石油化合物を抽出可能です。%n%n以下にその例を示します:%n%n-§7《§rブタン§7／Butane》§r%n-§7《§rブテン§7／Butene》§r%n-§7《§rブタジエン§7／Butadiene》§r%n-§7《§rベンゼン§7／Benzene》§r%n-§7《§rエタン§7／Ethane》§r%n-§7《§rエチレン§7／Ethylene》§r%n-§7《§rヘリウム§7／Helium》§r%n-§7《§r水素§7／Hydrogen》§r%n-§7《§rメタン§7／Methane》§r%n-§7《§rオクタン§7／Octane》§r%n-§7《§rプロパン§7／Propane》§r%n-§7《§rプロピレン§7／Propene》§r%n-§7《§rトルエン§7／Toluene》§r%n-余剰量の §7《§r軽質燃料§7／Light Fuel》§r、 §7《§r重質燃料§7／Heavy Fuel》§r、  §7《§rナフサ§7／Naphtha》§r など...%n%n%n場合によっては、それらを更に分解することも可能です。%n%nこれらの多くは化学初夏、或いは発電用途に用いられます。%n%nこのクエストで語るには情報量が多すぎるため、詳細は公式スプレッドシートや公式Wikiをご確認ください。%n%n[note]クエスト達成のためにひとまずは、ブタンとプロパンを確保しましょう。%n%nブテンやプロピレンと間違えないよう気を付けて！[/note]
 
 # Quest: Sifting Machine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADZQ.name=§2§n完璧を求めるなら
@@ -1299,7 +1299,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGPw.desc=ノードには多くのアッ�
 
 # Quest: Oilsand, or How You Get Heavy Oil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG_w.name=§2§n油砂、またの名を重質石油の入手方法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG_w.desc=§7《§r油砂§7／Oilsands》§r は §7《§r石油§7／Oil》§r の別の入手ルートです。%n%nこの鉱物は通常の鉱物のような処理チャートは存在しておらず、原石か鉱石ブロックを §7《§r遠心分離機§7／Centrifuge》§r で処理することで、 §7《§r重質石油§7／Heavy Oil》§r と砂を取り出せます。%n%n重質石油は §7《§r重油§7／Heavy Oil》§r を豊富に含んでいる石油で、 §7《§rディーゼル§7／Diesel》§r の精製や、 §7《§rトルエン§7／Toluene》§r や §7《§rフェノール§7／Phenol》§r の抽出で役に立ちます。%n%n%n[warn]残念なことに、MV電圧時代に到達するまでは、重質石油を蒸留処理することはできません。%n%nLV電圧段階では §7《§r潤滑油§7／Lubricant》§r の作成と、 §7《§r半流体発電機§7／Semifluid Generator》§r 用の燃料にのみ用途が限られます。%n%n使い道が産まれるまで、流体タンクに保管しておくことをお勧めします。[/warn]%n%n[note]油砂鉱脈はY50-80の間に、40の確率で生成されます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG_w.desc=§7《§r油砂§7／Oilsands》§r は §7《§r石油§7／Oil》§r の別の入手ルートです。%n%nこの鉱物は通常の鉱物のような処理チャートは存在しておらず、原石か鉱石ブロックを §7《§r遠心分離機§7／Centrifuge》§r で処理することで、 §7《§r重質石油§7／Heavy Oil》§r と砂を取り出せます。%n%n重質石油は §7《§r重質燃料§7／Heavy Oil》§r を豊富に含んでいる石油で、 §7《§rディーゼル§7／Diesel》§r の精製や、 §7《§rトルエン§7／Toluene》§r や §7《§rフェノール§7／Phenol》§r の抽出で役に立ちます。%n%n%n[warn]残念なことに、MV電圧時代に到達するまでは、重質石油を蒸留処理することはできません。%n%nLV電圧段階では §7《§r潤滑油§7／Lubricant》§r の作成と、 §7《§r半流体発電機§7／Semifluid Generator》§r 用の燃料にのみ用途が限られます。%n%n使い道が産まれるまで、流体タンクに保管しておくことをお勧めします。[/warn]%n%n[note]油砂鉱脈はY50-80の間に、40の確率で生成されます。[/note]
 
 # Quest: Akihabara
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdQ.name=§2§nアキハバラ
@@ -1351,7 +1351,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIXg.desc=§7《§r廉価型自動作業�
 
 # Quest: Choices, Choices
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIXw.name=§2§n選択と選択
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIXw.desc=燃料の選択肢に関するマップをお探しですか？残念ながらそのようなものはご用意できませんが、いくつかの提案をすることはできます。SteamエンジンはIVまで使用可能ですが、MVを超えると性能が大幅に低下します。%n%nLVでは、軽油を精製して燃焼発電機用の軽油またはガスタービン用の精製ガスを生成できます。あるいは、半流体発電機でクレオソートを使用することもできます。%n%nMVに到達すると、Steamから再生可能なベンゼン(ガス)に切り替えることができます。その他の再生可能燃料としては、魚油や種子油を原料としたバイオディーゼル(燃焼用)があります。種子油はPamのピーナッツ、CropsNHのアブラナ、またはForestryの樹木の実から入手できます。%n%nMVではさらに、軽油を重油にアップグレードしてディーゼル燃料を生成することも可能です。HVに到達すると、ディーゼル燃料またはバイオディーゼルをセタン価ブーストディーゼルに変換できます。EVでは高オクタン価ガソリン(HOG)の製造が可能ですが、これは複雑な工程であり、セタン燃料とは異なる流体を使用するため、油の蒸留設備全体の調整が必要になります。%n%nEVでは大型ガスタービン、大型蒸気タービン、大型高圧蒸気タービン、大型内燃エンジンが新たに利用可能になります。これらは従来のものよりも高効率なバージョンです。最初の3つはタービンを必要とします。%n%nまた、核燃料や風力・水力キネティクスの生成も可能です。%n%n低電力運用や、自動クラフトシステムの設置を厭わない熱心なプレイヤーの方であれば、MVからソーラーパネルの使用を開始できます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIXw.desc=燃料の選択肢に関するマップをお探しですか？残念ながらそのようなものはご用意できませんが、いくつかの提案をすることはできます。蒸気はIVまで使用可能ですが、MVを超えると性能が大幅に低下します。%n%nLVでは、石油を精製して燃焼発電機用の軽質燃料またはガスタービン用の精製ガスを生成できます。あるいは、半流体発電機でクレオソートを使用することもできます。%n%nMVに到達すると、蒸気から再生可能なベンゼン(ガス)に切り替えることができます。その他の再生可能燃料としては、魚油や種子油を原料としたバイオディーゼル(燃焼用)があります。種子油はPam'sのピーナッツ、CropsNHのアブラナ、またはForestryの樹木の実から入手できます。%n%nMVではさらに、軽質燃料を重質燃料でアップグレードしてディーゼル燃料を生成することも可能です。HVに到達すると、ディーゼル燃料またはバイオディーゼルをセタン価ブーストディーゼルに変換できます。EVでは高オクタン価ガソリン(HOG)の製造が可能ですが、これは複雑な工程であり、セタン燃料とは異なる流体を使用するため、石油の蒸留設備全体の調整が必要になります。%n%nEVでは大型ガスタービン、大型蒸気タービン、大型高圧蒸気タービン、大型燃焼エンジンが新たに利用可能になります。これらは従来のものよりも高効率なバージョンです。最初の3つはタービンを必要とします。%n%nまた、核燃料や風力・水力の生成も可能です。%n%n低電力運用や、自動クラフトシステムの設置を厭わない熱心なプレイヤーの方であれば、MVからソーラーパネルの使用を開始できます。
 
 # Quest: Fertilized Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJWQ.name=§2§n肥沃な土
@@ -1399,11 +1399,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=§7《§r二重アルミニウ�
 
 # Quest: Mica Ore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§n雲母鉱脈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=§7《§r雲母§7／Mica》§r は非常に希少であり、そしてそれと同じくらいに重要な鉱物です。%n%nこのケイ酸塩鉱物は優れた絶縁性を持つため、 §7《§r電気高炉§7／Electric Blast Furnace》§r の §7《§rコイルブロック§7／Coil Block》§r の作成に必要となる絶縁体として利用できます。%n%n§7《§rキュプロニッケルコイルブロック§7／Cupronickel Coil Block》§r のみ、 §7《§rアルミノケイ酸塩ウール§7／Alumino Silicate Wool》§r を用いるアナザーレシピでも作成することができるため、雲母の入手をスキップできます。どうしても見つからない場合、使用を検討しましょう。%n%n雲母鉱脈は §7《§r錫鉱脈§7／Tin Vein》§r から採掘できる §7《§r錫石§7／Cassiterite》§r を §7《§rダウジングロッド§7／Ore Finder Wand》§r に配置することで、探知が可能です。%n%n[note]雲母鉱脈はY20-40の間に、20の確率で生成されます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=§7《§r雲母§7／Mica》§r は非常に希少であり、そしてそれと同じくらいに重要な鉱物です。%n%nこのケイ酸塩鉱物は優れた絶縁性を持つため、 §7《§r電気高炉§7／Electric Blast Furnace》§r の §7《§rコイルブロック§7／Coil Block》§r の作成に必要となる絶縁体として利用できます。%n%n§7《§rキュプロニッケルコイルブロック§7／Cupronickel Coil Block》§r のみ、 §7《§rアルミノケイ酸塩ウール§7／Alumino Silicate Wool》§r を用いるアナザーレシピでも作成することができるため、雲母の入手をスキップできます。どうしても見つからない場合、使用を検討しましょう。%n%n雲母鉱脈の探査には §7《§r地質解析スキャナー§7／Prospector's Scanner》§rが役立ちます。%n%n黄昏の森を解放すれば、Y座標20-32に存在する§7《§r錫鉱脈§7／Tin Vein》§rが探しやすくなります。そこから §7《§r錫石§7／Cassiterite》§rを持ち帰り、§7《§rダウンジングロッド§7／Ore Finder Wand》§r に配置することで、探知が可能になります。%n%n[note]雲母鉱脈はY20-40の間に、20の確率で生成されます。[/note]
 
 # Quest: Steam Regulator
-betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.name=§2§lスチームレギュレーター
-betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.desc=2倍の流量で蒸気を送れるのは素晴らしいことですが、同じ32倍の範囲で流量を調整したい場合は？それならスチームレギュレーターの出番です。%n%nこれを使うと、転送レートを L/t 単位で正確に設定できます。%n%n[note]バルブと同様に、スチームレギュレーターにも MV、HV、EV、IV 版があります。[/note]
+betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.name=§2§n蒸気調節器
+betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.desc=蒸気を2倍の流量で送れるのは素晴らしいことですが、同じ32倍の範囲で流量を調節もしたいとしたらどうでしょう？そんなときは、§7《§r蒸気調節器§7／Steam Regulator》§rの出番です。%n%nこれを使うと、調節器の転送速度をL/t単位で正確に設定できます。%n%n[note]バルブと同様に、蒸気調節器にもMV、HV、EV、IVバージョンがあります。[/note]
 
 # Quest: Handle Resources Like a Bo$$ #2
 betterquesting.quest.JRrD8MoLRuCHCD-fFpeNvQ.name=§2§nリソースをBo$$のように扱う パート2
@@ -1414,12 +1414,12 @@ betterquesting.quest.b47jlBoHTFGGB3j7nq60Zw.name=§2§n整理整頓の極意
 betterquesting.quest.b47jlBoHTFGGB3j7nq60Zw.desc=§7《§r押出機§7／Extruder》§r や §7《§r液体成型機§7／Fluid Solidifier》§r の周りが、  §7《§r押出型§7／Extruder Shape》§r や§7《§r型§7／Mold》§r 保管用のチェストでぐちゃぐちゃなのに、もう耐えられないって？%n%n今日はきっとラッキーデーです。%nこの §7《§rアイテムホルダー§7／Item Holder》§r があなたの整理整頓の一助となるからです！%n%n%nアイテムホルダーはGregTechタイルに拡張インベントリを追加できるカバーです。%n%n電動ポンプやコンベヤーモジュールのような他のカバーと同様に、殆どのGregTechタイルにShift+右クリックで貼り付けることができます。%nアイテムホルダーを貼り付けた面にShfift+右クリックするか、或いは取付先機械GUIから、アイテムホルダーのインベントリへアクセスできます。%n%nLV~HVの3段階のグレードが存在し、収納容量が異なります:%n%n§7《§r基本型アイテムホルダー§7／Basic Item Holder》§r: 9スロット%n§7《§r改良型アイテムホルダー§7／Good Item Holder》§r: 12スロット%n§7《§r発展型アイテムホルダー§7／Advanced Item Holder》§r: 15スロット%n%n%n最上位グレードのものでも物足りないとお思いの場合... 複数面に貼り付けて、収納数を更に拡張することもできます。
 
 # Quest: Reading the Grid
-betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.name=§2§l電力網を読み解く
-betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.desc=GT EUメーターは一度にケーブルや機械を1つずつしか調べられないため、大規模な電力網のトラブルシューティングをこの方法で行うのはすぐに面倒になります。専用のツールがあればいいのですが...%n%nネットワークアナライザーは、接続されたEUネットワーク全体をワールド内に直接表示します。発電機から機械までの電力の流れを追い、危険な箇所がクレーターになる前に特定できます。%n%nGTケーブルを右クリックするとアナライザーがそのネットワークに紐付けられ、手に持っている間オーバーレイが表示されます。マルチブロックのコントローラーに使えば、そのエネルギーハッチとダイナモハッチすべてに接続されたネットワークを調べることもできます。%n%nShift+右クリックで5つのモードを切り替えられます:%n- §9トポロジー§r: ネットワーク全体と、その最悪の状態を表示します。%n- §cクリティカル§r: 過負荷やその他の危険な箇所のみを表示します。%n- §2アクティブ§r: 現在アンペアが流れているケーブルを表示します。%n- §6アンペア§r: 想定負荷と各ケーブルの許容量を比較します。%n- §5電圧§r: 想定されるケーブルロスを表示し、過電圧を受けているケーブルや機械を警告します。%n%nオレンジのノードは電源、シアンのノードは消費側、緑のノードはネットワークの分岐点です。灰色は待機中または不明な区間、緑は安全、黄色は大きな電圧ロスの警告、赤は過負荷・焼損の恐れがあるケーブル・爆発の恐れがある機械を示します。%n%nノードを直接見ると、アンペア、電圧ロス、検出された問題についての詳細情報が表示されます。%n%n[note]アンペアモードは接続された機械の潜在的な負荷を表示し、アクティブモードはその瞬間に実際に電力を運んでいる箇所を表示します。[/note]%n%n[warn]他のModの機械は、実際の必要アンペアを常に報告できるとは限りません。アナライザーはその消費量を推定するため、IC2の機械、原子炉、その他GT以外の消費機器の測定値は不正確な場合があります。[/warn]
+betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.name=§2§n電力網を読み解く
+betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.desc=§7《§rGT-EU計測器§7／GT EU Meter》§rでは一度に1本のケーブルや1台の機械しか調べられないので、大きな電力網の不具合をその方法で探すのは、すぐにかなり面倒になります。そのための専用の道具があればいいのですが...%n%n§7《§rネットワーク分析器§7／Network Analyzer》§rは、つながっているEUネットワーク全体をワールド内に直接表示します。発電機から機械までの電力の流れをたどり、危険な区間がクレーターになる前に見つけられます。%n%nGTのケーブルを右クリックすると分析器がそのネットワークに紐付き、手に持っているあいだオーバーレイが表示されます。マルチブロックのコントローラーに使うと、そのエネルギーハッチとダイナモハッチすべてにつながったネットワークを調べられます。%n%nシフト右クリックで5つのモードを切り替えられます:%n- §9Topology§r: ネットワーク全体と、その中で最も悪い状態を表示します。%n- §cCritical§r: 過負荷の区間や、そのほかの危険な区間だけを表示します。%n- §2Active§r: 今まさに電流が流れているケーブルを表示します。%n- §6Amperage§r: 想定される負荷と、各ケーブルの許容量を比べます。%n- §5Voltage§r: 想定されるケーブルの損失を表示し、過電圧を受けるケーブルや機械を警告します。%n%nオレンジのノードは電源、シアンのノードは消費側、緑のノードはネットワークの分岐点です。灰色は動いていないか不明な区間、緑は安全、黄色は大きな電圧損失の警告、赤は過負荷、焼き切れるおそれのあるケーブル、爆発するおそれのある機械を表します。%n%nノードを直接見ると、アンペア数、電圧損失、見つかった問題について詳しい情報が表示されます。%n%n[note]Amperageモードはつながっている機械の潜在的な負荷を表示し、Activeモードはその瞬間に実際に電力を運んでいるものを表示します。[/note]%n%n[warn]ほかのMODの機械は、実際に必要なアンペア数を常に報告できるとは限りません。分析器はその消費量を推定するしかないため、IC2の機械や原子炉、そのほかGT以外の消費側の表示は不正確なことがあります。[/warn]
 
 # Quest: Void Buses
-betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.name=§2§lボイドバス
-betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.desc=ゴミ箱のもう1つの良い使い道は、組立機で出力バスまたは出力ハッチと組み合わせて、消去バスや消去ハッチを作ることです。これらの便利なバスを使えば、マルチブロックから出力される任意のアイテムや液体を即座に消去できます。%n%n蒸気マルチブロックを活用しているかどうかによって、今役に立つかは分かりませんが、電気マルチブロックを作り始めたら間違いなく役に立つでしょう。
+betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.name=§2§n消去バス
+betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.desc=ゴミ箱のもう一つの便利な使い道は、組立機で出力バスか出力ハッチと組み合わせて、§7《§r消去バス§7／Void Bus》§rや§7《§r消去ハッチ§7／Void Hatch》§rを作ることです。これらの便利なバスを使うと、マルチブロックから出る好きなアイテムや流体を、すぐに消去できます。%n%n蒸気式マルチブロックを活用しているかどうかによって、今は役に立つかどうか分かりませんが、あとで電動式のマルチブロックを作り始めたら、間違いなく役に立つはずです。
 
 # Quest: Refined Firestone
 betterquesting.quest.njE33db1TxaiJhEBA16E4A.name=§2§l精製したファイヤーストーン
@@ -1548,7 +1548,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.desc=運良く醸造台を見つけ�
 
 # Quest: Fermented Biomass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.name=§6§n発酵したバイオマス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=バイオマスを発酵させることで、メタノール、エタノール、アンモニアなどのより多くの資源を生産することが可能になります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=MV発酵槽を使ってバイオマスを発酵させることで、メタノール、エタノール、アンモニアなどの資源を生産することが可能になります。%n%nHV時代では蒸留塔が登場し、発酵バイオマスをより効率的に処理できるようになります。
 
 # Quest: Extrude All the Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=§6§nあらゆる部品を押出成形しよう
@@ -1592,7 +1592,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.desc=ポリエチレンは化学反�
 
 # Quest: Diesel Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.name=§6§nディーゼル燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.desc=MVミキサーを入手すれば、軽油と重油を混合してディーゼル燃料を製造できます。セル1個あたり480,000EUのコストで、1,885,000EUを2,880,000EUに変換できます。取得コストを考慮しない場合、これは間違いなく費用対効果の高い方法です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.desc=MVミキサーを入手すれば、軽質燃料と重質燃料を混合してディーゼル燃料を製造できます。セル1個あたり480,000EUのコストで、1,885,000EUを2,880,000EUに変換できます。取得コストを考慮しない場合、これは間違いなく費用対効果の高い方法です。
 
 # Quest: RF Batteries
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACXA.name=§6§nRFバッテリー
@@ -1800,7 +1800,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLA.desc=MVの液体抽出機はLVの二
 
 # Quest: MV Superconductors (128 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.name=§6§nMV超伝導(128EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.desc=損失ゼロの128EU配線はいかがですか？ペンタカドミウムマグネシウムヘキサオキサイドは超伝導体であり、エネルギー損失なく電力を伝送します。この先のすべての電圧ポイントには損失ゼロの超伝導体が作成可能です。%n%nMVミキサーでカドミウム、マグネシウム、酸素を混合してください。次に、ベースの粉をEBF(カンタルコイル)で精錬する必要があります。超伝導体ベースMVワイヤーを製造したら、アセンブラを使用してこれらの線材とヘリウム、ステンレスパイプ、MVポンプを組み合わせて、128EU/tのMV超伝導体ワイヤーを完成させましょう。%n%n[warn]これらの線材がわずかな電力節約に見合うかどうかは、もちろんあなた次第です。また、これらは被覆していないワイヤーではありますが、接触しても人体に害はありませんのでご注意ください。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.desc=損失ゼロの128EU配線はいかがですか？五カドミウムマグネシウム六酸化物は超伝導体であり、エネルギー損失なく電力を伝送します。この先のすべての電圧ポイントには損失ゼロの超伝導体が作成可能です。%n%nMVミキサーでカドミウム、マグネシウム、酸素を混合してください。次に、ベースの粉をEBF(カンタルコイル)で精錬する必要があります。超伝導体ベースMVワイヤーを製造したら、アセンブラを使用してこれらの線材とヘリウム、ステンレスパイプ、MVポンプを組み合わせて、128EU/tのMV超伝導体ワイヤーを完成させましょう。%n%n[warn]これらの線材がわずかな電力節約に見合うかどうかは、もちろんあなた次第です。また、これらは被覆していないワイヤーではありますが、接触しても人体に害はありませんのでご注意ください。[/warn]
 
 # Quest: Cough Cough - Something Needs to Be Done About the Smell
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiQ.name=§6§nゴホッゴホッ！ - この臭いをどうにかするために動きましょう
@@ -1928,7 +1928,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIPg.desc=多くのMODでは、低速マ�
 
 # Quest: Welcome to the Church of Benzene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIXQ.name=§6§nベンゼン教会へようこそ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIXQ.desc=蒸気機関を使ってMVまで到達したあなたなら、さらに先へ進むための生存方法が気になることでしょう。一つの選択肢はLVで解説されている軽油発電に切り替えることです。もう一つの選択肢はベンゼンを使用することです。ベンゼンは木タールから製造されます。このプロセスには2つの主要な経路があります。どちらもまず樹木から得られる原木を使用します。%n%n一つ目の経路は、コークス炉または発展型コークス炉で木炭を製造し、その木炭から液体抽出機で木タールを抽出する方法です。抽出した木タールを蒸留することでベンゼンを製造します。この方法は汚染物質の発生量が少ない反面、得られるベンゼンの量も少なくなります。%n%n二つ目の経路は、熱分解炉のマルチブロック構造と窒素ガスを使用して木タールと木炭を抽出する方法です。抽出した木炭からさらに流体抽出法で木タールを得ます。その後は前述の手順に従ってください。この方法では熱分解炉から汚染物質が発生しますが、原木1個あたりのベンゼン生産量は多くなります。%n%n余剰の木タールはトルエンに変換することも可能です。トルエンは後にロケット燃料を製造するために必要な爆発物の主要原料となります。%n%n「木炭副産物」レシピを使用すると、有用な副産物を多数入手できますが、この場合は4つの蒸留塔が必要になります。%n%n[note]将来的には、産業用コークス炉というさらに優れた選択肢が登場します。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIXQ.desc=蒸気機関を使ってMVまで到達したあなたなら、さらに先へ進むための生存方法が気になることでしょう。一つの選択肢はLVで解説されている軽質燃料発電に切り替えることです。もう一つの選択肢はベンゼンを使用することです。ベンゼンは木タールから製造されます。このプロセスには2つの主要な経路があります。どちらもまず樹木から得られる原木を使用します。%n%n一つ目の経路は、コークス炉または発展型コークス炉で木炭を製造し、その木炭から液体抽出機で木タールを抽出する方法です。抽出した木タールを蒸留することでベンゼンを製造します。この方法は汚染物質の発生量が少ない反面、得られるベンゼンの量も少なくなります。%n%n二つ目の経路は、熱分解炉のマルチブロック構造と窒素ガスを使用して木タールと木炭を抽出する方法です。抽出した木炭からさらに流体抽出法で木タールを得ます。その後は前述の手順に従ってください。この方法では熱分解炉から汚染物質が発生しますが、原木1個あたりのベンゼン生産量は多くなります。%n%n余剰の木タールはトルエンに変換することも可能です。トルエンは後にロケット燃料を製造するために必要な爆発物の主要原料となります。%n%n「木炭副産物」レシピを使用すると、有用な副産物を多数入手できますが、この場合は4つの蒸留塔が必要になります。%n%n[note]将来的には、産業用コークス炉というさらに優れた選択肢が登場します。[/note]
 
 # Quest: Even Rarer Earths
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJaQ.name=§6§nさらに希少なレアアース
@@ -1980,23 +1980,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMjg.desc=もし、ケイ素精製に必�
 
 # Quest: MV Wiremill
 betterquesting.quest.Bgu0MatiTJae3tNwj5FS1w.name=§6§nMVワイヤーミル
-betterquesting.quest.Bgu0MatiTJae3tNwj5FS1w.desc=MVワイヤーミルはLV版の2倍の速度ですが、電力は4倍消費します。
+betterquesting.quest.Bgu0MatiTJae3tNwj5FS1w.desc=MVワイヤーミルはLVワイヤーミルと比べて2倍の処理速度を誇りますが、その分、消費電力は4倍になります。
 
 # Quest: MV Cutting Machine
-betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.name=§6§lMV切断機
-betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.desc=もうお気づきだと思いますが、切断機のレシピの中には完了までかなり時間がかかるものがあります。幸い、MV切断機ならLV版よりもその工程を大きく速めてくれるはずです。%n%n[note]これはクエストラインの後半でULPICを切り出す際にも必要になります！[/note]
+betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.name=§6§nMV切断機
+betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.desc=もうお気づきだと思いますが、§7《§r切断機§7／Cutting Machine》§rのレシピの中には、完了までにかなり時間がかかるものがあります。幸い、MV切断機ならLV版と比べてその工程をしっかり速めてくれるはずです。%n%n[note]これはクエストラインの後半で、ULPICを切り出すのにも必要になります！[/note]
 
 # Quest: Dislocator Inhibitor
 betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.name=§6§nディスロケーター抑制器
-betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.desc=マグネットが何でも拾ってしまうのにうんざりしていませんか？幸い、ダークスチールの登場でこの問題はもう解決できます。%n%nディスロケーター抑制器は、Draconic Evolution のアイテムディスロケーターの機能を、最大16ブロックまで設定可能な範囲内で制限します。アイテムの回収を完全に止めたり、好みのホワイトリストやブラックリストを設定したりできます。さらに、常時有効にするか、レッドストーン信号があるときだけ有効にするかも選べます。
+betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.desc=磁石が何でもかんでも拾ってしまうのにうんざりしていませんか？幸い、ダークスチールの登場で、もうその心配はいりません。%n%n§7《§rディスロケーター抑制器§7／Dislocator Inhibitor》§rは、Draconic Evolutionのアイテムディスロケーターの働きを、最大16ブロックまで調整できる範囲内で制限します。アイテムを一切拾わないようにすることも、好きなホワイトリストやブラックリストを設定することもできます。さらに、常に有効にするか、レッドストーン信号を受けたときだけ有効にするかも選べます。
 
 # Quest: String Theory?
-betterquesting.quest.kz0dyVKfTm6PuIWsz3CYvQ.name=§6§l弦（ひも）理論？
-betterquesting.quest.kz0dyVKfTm6PuIWsz3CYvQ.desc=綿花の栽培に疲れましたか？%n%n化学反応器でナフサと硝石を組み合わせると、ポリカプロラクタム（PCL）を作れます。%n%nこれをインゴットに固めて伸線機に通すと、糸が手に入ります。
+betterquesting.quest.kz0dyVKfTm6PuIWsz3CYvQ.name=§6§nひも理論？
+betterquesting.quest.kz0dyVKfTm6PuIWsz3CYvQ.desc=綿花の栽培にうんざりしていませんか？%n%n化学反応器で§7《§rナフサ§7／Naphtha》§rと§7《§r硝酸カリウム§7／Saltpeter》§rを一緒にすると、§7《§rポリカプロラクタム§7／Polycaprolactam》§r(PCL)になります。%n%nこれをバーにしてワイヤーミルで加工すれば糸が入手できます。
 
 # Quest: Still No Filing in MV
-betterquesting.quest.tXEXFIIvR42ZHpo6XIABkg.name=§6§lMVでもまだヤスリ不要
-betterquesting.quest.tXEXFIIvR42ZHpo6XIABkg.desc=MV旋盤は必須のアップグレードではありません（完璧なグリーンサファイアを入手できるなら）。それでも、投資すれば生産性を高めてくれるでしょう。
+betterquesting.quest.tXEXFIIvR42ZHpo6XIABkg.name=§6§nMVでもやすりがけは不要
+betterquesting.quest.tXEXFIIvR42ZHpo6XIABkg.desc=完璧なグリーンサファイアを入手できると仮定すれば、MV旋盤は必ずしも必要なアップグレードというわけではありませんが、導入すれば生産性が向上するため、投資する価値は十分にあります。
 
 # Quest: Conduit Probe
 betterquesting.quest.uNAVBi_eSNy8pRBGcjgHkg.name=§6§lコンジットプローブ
@@ -2245,7 +2245,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFCQ.desc=HV圧延機はLV圧延機の4�
 
 # Quest: HV Superconductors (512 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfQ.name=§5§nHV超伝導(512EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfQ.desc=損失ゼロの512 EU配線はいかがですか？チタンバナジウムデカ銅二酸化物は超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nこの製作にはニクロムコイルとHV組立機が必要です。%n%n[note]多少の電力節約のためにこれらを作る価値があるかどうかは、もちろんあなた次第です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfQ.desc=損失ゼロの512 EU配線はいかがですか？チタン九バリウム十銅二十酸化物は超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nこの製作にはニクロムコイルとHV組立機が必要です。%n%n[note]多少の電力節約のためにこれらを作る価値があるかどうかは、もちろんあなた次第です。[/note]
 
 # Quest: Some Rare High Tier Metals
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgw.name=§5§n希少な高位金属
@@ -2562,19 +2562,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4g.desc=ナノプロセッサーアセ�
 
 # Quest: Nano Supercomputer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4w.name=§8§nナノスーパーコンピューター
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4w.desc=ナノスーパーコンピューターはIV回路です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4w.desc=ナノスーパーコンピューターはIVの回路です。
 
 # Quest: EV Chemical Bath
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5A.name=§8§n化学槽 EV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5A.desc=量子の目を作るにはHV以上の化学浴槽が必要です。EV版を作れば、イルメナイトもより効率的に処理できます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5A.desc=クアンタムアイの作成にはHV以上の化学槽が必要です。もしEVのものを作れば、より良いイルメナイトの処理ができます。
 
 # Quest: Nano Mainframe
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7Q.name=§8§nナノメインフレーム
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7Q.desc=ナノメインフレームは最初のLuV回路であり、EVで作るこの回路系統の最後です。Tier 2ロケットを作って火星・フォボス・ダイモスに行くには、この回路まで到達して8個作る必要があります。%n%nその後はIVへの進行がずっと楽になりますが、IV回路組立機を作るにはさらに2種類の回路が必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7Q.desc=ナノメインフレームは最初のLuV回路で、EVでの回路ラインの終点です。火星、フォボス、ダイモスに行くためのTier2ロケットに、8個使用します。%n%nこの後はIVに進むことでより簡単に作れるようになりますが、IV回路組立機にはこの回路がさらに2つ必要です。
 
 # Quest: Blue Steel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.name=§8§nブルースチール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.desc=サナリウムバッテリーはブルースチールで作られます。ブルースチールは鋼、ブラックスチール、真鍮、ローズゴールドの混合物です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.desc=§7《§rサナリウム蓄電池§7／Sunnarium Batterie》§rは、スチール、ブラックスチール、真鍮、ローズゴールドを混ぜた§7《§rブルースチール§7／Blue Steel》§rから作れます。
 
 # Quest: EV Circuit Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAExw.name=§8§n回路組立機 EV
@@ -2590,11 +2590,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzA.desc=エピクロロヒドリンは�
 
 # Quest: Phenol
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzQ.name=§8§nフェノール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzQ.desc=次の回路系統にはエポキシドが必要です。まずはフェノールを手に入れましょう。%n%n最も簡単なのは重質燃料からフェノールを得る方法です。他にも、熱分解炉から得られる木タールから取り出す方法、イソプロピルベンゼンと酸素から作る方法、クロロベンゼンと水から作る方法などがあります。%n%n§3エポキシドをすでに自動化済みですか？シートを128枚持っていれば、このクエストラインをスキップできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzQ.desc=次の回路ラインにはエポキシを使います。では早速、フェノールの入手に入りましょう。%n%nフェノールを入手する最も簡単な方法は、重質燃料を蒸留することです。他には、熱分解炉で作れる木タールから、イソプロピルベンゼンと酸素から、クロロベンゼンと水からなどの手段があります。%n%nすでに自動化されたエポキシをお持ちですか？128枚のシートを保持していれば、このクエストラインをスキップできます。
 
 # Quest: Bisphenol A
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzg.name=§8§nビスフェノールA
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzg.desc=エポキシドへの次のステップはビスフェノールAの入手です。化学反応器でフェノール、アセトン、塩酸を組み合わせる必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzg.desc=エポキシ作成の次のステップは、ビスフェノールAの作成です。フェノール、アセトン、塩酸を化学反応器で反応させましょう。
 
 # Quest: HSS-G
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0w.name=§8§nHSS-G
@@ -2606,27 +2606,27 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfg.desc=EV組立機はラポトロン�
 
 # Quest: EV Laser Engraver
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfw.name=§8§n精密レーザー刻印機 EV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfw.desc=量子クリスタルを作るにはEV精密レーザー彫刻機が必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfw.desc=EVのレーザー刻印機は、§7《§rクアンタムクリスタル§7／Quantum Crystal》§rの作成に必要です。
 
 # Quest: EV Superconductors (2048 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgA.name=§8§nEV超伝導(2,048EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgA.desc=ロスのない2048 EUワイヤーはいかがですか？ウラン三白金は超伝導ワイヤーで、エネルギーを一切ロスなく送れます。%n%nTPVコイルが必要になります。%n%n[note]わずかな電力を節約するためにこれを作る価値があるかどうかは、もちろんあなた次第です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgA.desc=損失ゼロの2048 EU配線はいかがですか？白金-ウラン化合物は超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nこの製作にはTPV合金コイルが必要です。%n%n[note]多少の電力節約のためにこれらを作る価値があるかどうかは、もちろんあなた次第です。[/note]
 
 # Quest: Pure Uranium Ores
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFhw.name=§8§n純粋なウラン鉱石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFhw.desc=核兵器用の純粋なウラン鉱石が欲しいなら、ダイモスかフォボスに取りに行く必要があります。Y 20-30にあります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFhw.desc=原子力のために純粋なウラン鉱石が欲しいなら、§7《§rダイモス§7／Deimos》§rか§7《§rフォボス§7／Phobos》§rに行きましょう。Y20~30に生成されます。
 
 # Quest: Want to Join a Band?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.name=§8§lバンドに入らない？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.desc=せめてドラムで遊んでみませんか？ロケットを作ってサーマルパッドを作った後に隕鉄が余ったら、隕石鋼にしてドラムを作りましょう。このドラムは壊しても256バケツ分の中身を保持できます。%n%nそれに、セルとしても使えることを知っていましたか？スーパータンクへの搬入や搬出に試してみてください！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.name=§8§lバンドに入りたい？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.desc=せめてドラムを叩きたい？ロケットと§7《§r熱調整§7／Thermal Padding》§r装備を作っても§7《§r隕鉄§7／Meteoric Iron》§rが余っているのなら、§7《§r隕石鋼§7／Meteoric Steel》§rにしてドラム缶を作りましょう。このドラムは256バケツ分の容量があり、破壊しても中身が維持されます。%n%n実は、これらはセルのように使えるということは知っていましたか？スーパータンクでの流体出し入れを試してみましょう！
 
 # Quest: Radon Decay
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.name=§8§lラドンの崩壊
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.desc=ラドンはEV発信器とセンサーに必要です。%n%nラジウム226はトリウム、ピッチブレンド、閃ウラン鉱、ウラン238をふるいにかけることで得られます。崩壊には4500秒（75分）かかり、完全な防護服を着ていないとデバフを受けます。鉛張りの箱を作って、その中でラジウムを崩壊させるのがよいでしょう。%n%nトリウムはネザーで入手できますが、他の3つの鉱石はTier 2ロケット以降でないと手に入りません。ただし、トリウムはラジウムが出る確率がずっと低いので、先に進むにはかなりの量が必要です。%n%n崩壊したら、電気分解でラドンを取り出して次の回路系統に進めます。ただし、ここではラドンループはできません。それはプルトニウム239でしか行えません。%n%n[note]リストにある素材の要件のうち、1つを満たせばOKです。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.name=§8§lラドンへの崩壊
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.desc=EVのエミッターとセンサーには§7《§rラドン§7／Radon》§rが必要です。%n%n§7《§rトリウム§7／Thorium》§r、§7《§r瀝青ウラン鉱§7／Pitchblende》§r、§7《§r閃ウラン鉱§7／Uraninite》§r、§7《§rウラン238§7／Uranium 238》§rをふるいにかけると、§7《§rラジウム226§7／Radium-226》§rを入手できます。崩壊には4500秒(75分)かかり、有害物質耐性が無い状態では悪い効果を受けます。§7《§r鉛の格納容器§7／Lead Lined Box》§rの中でラジウムを崩壊させるのが良いでしょう。%n%nトリウムはネザーにありますが、他の3つの鉱石はTier2ロケットの先にあります。しかし、トリウムはラジウムの入手確率が低く、かなりの量が必要です。%n%n崩壊した後は、電気分解をすることでラドンを手に入れ、次の回路ラインに進むことができます。しかし、ラドンループを行うには§7《§rプルトニウム239§7／Plutonium 239》§rが必要で、こちらの方法では利用できません。%n%n[note]どれかの素材を手に入れれば大丈夫です。[/note]
 
 # Quest: Sodium Sulfide
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdA.name=§8§n硫化ナトリウム
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdA.desc=ナトリウムと硫黄を組み合わせて硫化ナトリウムを作りましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdA.desc=ナトリウムと硫黄を合わせて§7《§r硫化ナトリウム§7／Sodium Sulfide》§rを作りましょう。
 
 # Quest: One Dragon Egg is Not Enough Mr Bond
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdw.name=§8§lドラゴンの卵は1つじゃ足りないぞ、ミスター・ボンド
@@ -2690,31 +2690,31 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhQ.desc=ラジウムを崩壊させる�
 
 # Quest: Platinum Processing, Step 4
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-A.name=§8§nプラチナ処理、ステップ4
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-A.desc=塩化白金？ただ精錬するよりもずっと高い効率で純粋な白金が手に入ると約束されていたはずです！ご心配なく、塩化白金をカルシウムと反応させれば完成です。カルシウムと塩素もリサイクルできます！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-A.desc=塩化プラチナって？ 単に精錬するよりもはるかに高い効率で純粋なプラチナを入手できるという約束だったはずなのに！ 心配無用です。塩化プラチナをカルシウムと反応させるだけでプラチナが入手できます。カルシウムと塩素もリサイクル可能です！
 
 # Quest: Platinum Processing, Step 3
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-Q.name=§8§nプラチナ処理、ステップ3
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-Q.desc=やった！白金金属がすべて液体になりました....次は2つ目の薬品を加えて、粉を再結晶させましょう。%n%n得られたものはそれぞれ別の扱いをします:%n%n再沈殿白金: 最後のステップであるステップ4へ。%n白金塩: リサイクルのステップへ。%nパラジウム富化アンモニア: IVまでプラチナ残留物と同じく保管しておきます。今すぐ処理してもよいですが、§o必要§rになるのはもっと後です。%nその他: 再利用できます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-Q.desc=ばんざい！プラチナは液体になりましたが...粉を再結晶させるために、2つ目の化学物質を加える時が来ました。%n%n成果物として出てきた物質にはそれぞれ異なる処理を施します。%n%n再沈殿プラチナ: 最後のステップであるステップ4に行きましょう。%nプラチナ塩: リサイクルのステップへ行きましょう。%nパラジウム濃縮アンモニア: プラチナ残留物と同様、IV時代まで保管しておきましょう。今から処理をしても構いませんが、その時になるまでは§o必要ありません§r。%nその他: 再使用できます。
 
 # Quest: Platinum Salt Recycling
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.name=§8§nプラチナ塩リサイクル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.desc=「え、リサイクル？面倒くさい。こんなの捨てたい！」と今思ったかもしれませんが、白金塩にはまだ高濃度の白金が含まれています。リサイクルすれば、さらに多くの白金を取り出せます！%n%nふるいにかけて精製プラチナ塩を得る必要があります。粉が得られる確率は95%%しかありません。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.desc=なに、リサイクル？ダサいなぁ。こんなものさっさと捨てたいのに！ - そんなことを考えたかもしれませんが、§7《§rプラチナ塩§7／Platinum Salt》§rにはまだ高濃度のプラチナが含まれています。これをリサイクルすればさらに多くのプラチナを入手できますよ！%n%nふるいにかけて§7《§r精製プラチナ塩§7／Refined Platinum Salt》§rを入手する必要があります。粉の入手確率は95%%です。
 
 # Quest: Platinum Processing, Step 2b
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-w.name=§8§nプラチナ処理、ステップ2-b
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-w.desc=まずは、すべてのPMP（白金族金属粉）を王水に溶かすところから始めましょう。プラチナ残留物の粉も得られます。この高濃度の粉には、ロジウム、ルテニウム、オスミウム、イリジウムといった、さらに希少な金属が大量に含まれています。IV以降で必要になるので、溜めておきましょう！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-w.desc=では、プラチナ金属粉末を王水に溶かし、処理を始めましょう。プラチナ残留物の粉もいくらか入手できます。この高濃縮された粉にはロジウムやルテニウム、オスミウム、イリジウムといった、より貴重なレアメタルが含まれています。これはIV以降の時代で必要になるため、しっかり貯蔵しておいてください。
 
 # Quest: Platinum Processing, Step 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_A.name=§8§nプラチナ処理、ステップ1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_A.desc=王水（Aqua Regia、「王の水」）は白金を溶かす薬品で、白金処理に最適な溶媒です。セル数個分を用意しましょう。%n%n§6すでに自動化しているので、これらのセルのクエストをいちいちやりたくない？白金ラインの粉をどれか1スタック持てば、この連鎖の最後までスキップできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_A.desc=§7《§r王水§7／Aqua Regia》§rは「王の水」と書く通り、プラチナをも溶かす化学物質です。プラチナ処理用の溶媒としてぴったりですね。何セル分か入手しましょう。%n%n§6自動化済みなのでセルを要求するクエストをいちいちクリアしたくない？それなら、プラチナ処理で出てくる任意の粉をインベントリに1スタック入れれば、その粉までのクエスト群をスキップすることができます。
 
 # Quest: Platinum Processing, Step 2a
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_Q.name=§8§nプラチナ処理、ステップ2-a
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_Q.desc=塩化アンモニウムは、溶解した白金をより純粋な形で沈殿させるのに使います。これが少し必要になります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_Q.desc=§7《§r塩化アンモニウム§7／Ammonium Chloride》§rは、溶解したプラチナをより純粋な形に沈殿させるのに使います。いくらか必要になるので作っておきましょう。
 
 # Quest: Back to Step 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.name=§8§lステップ1に戻る
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.desc=精製プラチナ塩を加熱すると、残った最後の不純物を蒸発させられます。するとまたPMPが残るので、最初のステップで再び使えます。%n%n[note]EBFの最下層に出力ハッチを付けて、塩素を回収して再利用しましょう。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.name=§8§nステップ1へ戻る
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.desc=精製プラチナ塩を加熱すると、最後に残った不純物を蒸発させることができます。さて、またプラチナ金属粉末に戻ってきました。これで最初のステップに戻って処理できます。%n%n[note]EBFの最下段または最上段に出力ハッチを組み込むと塩素が回収され、再使用できるようになります。[/note]
 
 # Quest: Dealing with Radiation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIog.name=§8§n放射能への対処
@@ -2730,15 +2730,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVw.desc=ドラムを手に入れたの�
 
 # Quest: Dichlorobenzene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.name=§8§nジクロロベンゼン
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.desc=上位のケーブルを作るには、ポリフェニレンサルファイドで被覆する必要があります。まずはジクロロベンゼンから始めましょう。%n%n§6ポリフェニレンサルファイドをすでに自動化済みですか？シートを128枚持てば、このクエストラインをスキップできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.desc=より高い電圧のケーブルを作るには、被覆用に§7《§rポリフェニレンサルファイド§7／Polyphenylene Sulfide》§rを使わなければいけません。まずは§7《§rジクロロベンゼン§7／Dichlorobenzene》§rから始めましょう。%n%n§6すでにポリフェニレンサルファイドの自動生産がお済みですか？シート128個をインベントリに入れるとこのクエストラインをスキップできます。
 
 # Quest: Polyphenylene Sulfide
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.name=§8§nポリフェニレンサルファイド
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.desc=ジクロロベンゼンを硫化ナトリウムと酸素と組み合わせて、ポリフェニレンサルファイドを作りましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.desc=ジクロロベンゼンと硫化ナトリウム、それと酸素を合わせてポリフェニレンサルファイドを入手しましょう。
 
 # Quest: Higher Tier Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.name=§8§l上位のケーブル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.desc=ポリフェニレンサルファイド箔と、シリコーンゴムまたはスチレンブタジエンゴムを使って、上位のケーブルを被覆できるようになりました。%nIV Tierではタングステンと白金の両方が必要になります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.name=§8§n高電圧のケーブル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.desc=薄いポリフェニレンサルファイドのシートとシリコーンゴム、またはスチレンブタジエンゴムを使うことで高電圧のケーブルを被覆できるようになりました。%nIV時代ではタングステンとプラチナのケーブルに必要になります。
 
 # Quest: Advanced Ilmenite Processing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAg.name=§8§l高度なイルメナイト処理
@@ -2750,15 +2750,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKog.desc=Remote IO の水生成器（Wat
 
 # Quest: Tungstate Processing - Step 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSQ.name=§8§nタングステン酸塩処理、ステップ1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALSQ.desc=まずはタングステン酸塩を灰重石に変えましょう。灰重石の鉱石が手に入るなら、このステップは飛ばして構いません。%n%nなお、ross128b や 128ba のヒューブナー石や鉄マンガン重石を処理する場合は、最初のステップが少し異なります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALSQ.desc=最初に、§7《§rタングステン酸塩§7／Tungstate》§rを§7《§r灰重石§7／Scheelite》§rへと変換しましょう。灰重石鉱石を入手可能な場合、この過程はスキップできます。%n%nもしロス128bまたは128baにある§7《§rマンガン重石§7／Huebnerite》§rや§7《§r鉄重石§7／Ferberite》§rを処理する場合、最初のステップが若干異なります。
 
 # Quest: Tungstate Processing - Step 2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSg.name=§8§nタングステン酸塩処理、ステップ2
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALSg.desc=次は三酸化タングステンです。塩化カルシウムはすべて戻ってきたことに注目してください。灰重石の鉱石を処理するなら、電解槽を用意しておくとよいでしょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALSg.desc=次は§7《§r三酸化タングステン§7／Tungsten Trioxide》§rです。このステップで塩化カルシウムがすべて戻ってくることに注意してください。灰重石鉱石から処理を始める場合は、電解槽を用意したほうがいいでしょう。
 
 # Quest: Playing With Dust in EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpA.name=§8§nEVでも粉と遊ぼう！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpA.desc=タングステンやその他の上位素材を処理するには、EVオートクレーブが必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpA.desc=EVオートクレーブはタングステンやその他の高Tier素材の加工に要求されます。
 
 # Quest: Power of the Sun from Nuclear
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAg.name=§8§nパワー・オブ・サン - 原子力編
@@ -2781,8 +2781,8 @@ betterquesting.quest.R1fjb3jrS1-qPPNcQrRJBg.name=§8§lHV空間発生器
 betterquesting.quest.R1fjb3jrS1-qPPNcQrRJBg.desc=HV空間発生器はあまり頻繁には使いませんが、アップグレードしたスーパーチェストやスーパータンクを好む人にとっては役立ちます。Thaumcraft を十分に進めていれば、大魔導士の魔力エネルギー吸収器を作るのにも使えます。%n%n[note]レシピを選ぶ際は、NEIをよく確認するのを忘れずに。[/note]
 
 # Quest: EXTREME MIXING
-betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.name=§8§lエクストリーム・ミキシング
-betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.desc=まあ、クエスト名ほどエクストリームではないかもしれませんが、仕事はきっちりこなします。%n%nどのみち1台は必要になるので、今作って混合の時間を節約してはどうでしょう？
+betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.name=§8§n究極の混合
+betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.desc=まあ、究極というほどではないかもしれませんが、仕事はきっちりこなします。%n%nいずれにせよ必要にはなるので、今すぐクラフトしてミキサーの処理時間を短縮しましょう。
 
 
 ## Quest Line: Tier 5 - IV
@@ -2811,7 +2811,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_g.desc=レドックスはTier 4ロケ�
 
 # Quest: IV Superconductors (8192 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgQ.name=§9§nIV超伝導(8,192EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgQ.desc=ロスのない8192 EUワイヤーはいかがですか？バナジウム三インジウムは超伝導ワイヤーで、エネルギーを一切ロスなく送れます。%n%nここから先、超伝導体（SC）は任意ではありません。クラフトに必要なので作る必要があります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgQ.desc=損失ゼロの8192 EU配線はいかがですか？三インジウム化バナジウムは超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nここからは超伝導体の作成はオプションではなく、苦難を受け入れる必要があります。
 
 # Quest: IV Mixer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgg.name=§9§nミキサー IV
@@ -3416,7 +3416,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrg.desc=クリスタルメインフレ�
 
 # Quest: LuV Superconductors (32,768 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrw.name=§d§nLuV超伝導(32,768EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrw.desc=ロスのない32768 EUワイヤーはいかがですか？テトラインジウムジチンジバリウムチタニウムヘプタカッパーテトラカイデカオキサイドは超伝導ワイヤーで、エネルギーを一切ロスなく送れます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrw.desc=損失ゼロの32768 EU配線はいかがですか？四インジウム二錫二バリウムチタン七銅十四酸化物は超伝導配線で、エネルギー損失なく電力を伝達できます。
 
 # Quest: LuV Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGug.name=§d§n組立機 LuV
@@ -3562,7 +3562,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALfw.desc=インゴットが欲しいな�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.name=§d§nシリコンブール
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.desc=ナクアダイン（Naquadahine）の粉を直接使って、EBFでシリコンブールを作ることもできます。ナクアダインゴットを使うより時間がかかりません。
 
-# Quest: Molecular Transformer, finally!
+# Quest: Molecular Transformer, Finally!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.name=§d§lついに、分子変換機！
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.desc=LuVより前にこれを読んでいて、サナリウムの作り方を知りたいなら、EVかIVのクエストを確認してください。%n%n[note]はい、このマルチブロックは少しバグっぽいです。[/note]
 
@@ -5401,9 +5401,9 @@ betterquesting.quest.If475S_dQ5y_f8KcSRHeXQ.desc=確かに §7《§rケルタス
 
 # Quest: A Summary of Crossbreeding
 betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.name=交配の概要
-betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.desc=交配に際して覚えておかなければならないことが2つあります。%n%n- その作物がそれ以上成長するかしないかに関わらず、交配時には[note]親株の成長度が最低80%%必要です[/note]。%n- [note]子株は成長条件をすべて満たしていないと現れません。.[/note]%n%n交配時、子株のステータスは§o交配に参加した§r親株の平均値を切り下げた値をもとに、プラスまたはマイナスにランダムに振れます。%n%nこのランダムな値は2つの因子によって決まります。親株の数と親株の支柱に蓄積した肥料の量です。%n%n- 初期段階では、複数の親株を交配させることがステータスを向上させる唯一の方法です。ただしこの工程は非常に遅いものです。%n- 肥料を与えると、複数の親株による交配での変動幅は広がり、伝播時のステータスは安定します。%n- §7《§r作物管理機§7／Crop Manager》§rを使うと作物のステータスを素早く向上させることができます。%n%n親株複数:%n- 肥料値 0-49: -1 -> +1 (-1と1が高確率)%n- 肥料値 50-100: -2 -> +2%n- 肥料値 101+: 0 -> +4 (0の確率は40%%)%n%n親株単一:%n-肥料値  0-49 : -1 -> 0 (0が高確率)%n- 肥料値 50-100: 変動なし%n- 肥料値 100+: 0 -> +4 (0の確率は40%%)%n%n交配時、子株が親株の片方と同じ種になる確率は50％％です。このとき、子株と同一種の親株のステータスが、ステータスの平均を切り下げた値の計算に使用されます。%n%n新たな種を入手する方法は2つあります。ランダム変異と決定論的変異です。%n%nほとんどの作物は変異プールと呼ばれるものに属しています。このプールはそれぞれの種に関連付けられたタグのようなものです。交配をするとき、親のうち何株かが1つ以上の変異プールを共有している場合、ランダムな突然変異が生じる可能性があります。結果生まれた子株は必ず、その共有しているプールでタグ付けされた別の種になります。
+betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.desc=交配に際して覚えておかなければならないことが2つあります。%n%n- その作物がそれ以上成長するかしないかに関わらず、交配時には[note]親株の成長度が最低80%%に達している必要があります。[/note]%n- [note]子株は成長条件をすべて満たしていないと現れません。[/note]%n%n交配時、子株のステータスは§o交配に参加した§r親株の平均値を切り下げた値をもとに、プラスまたはマイナスにランダムに振れます。%n%nこのランダムな値は、親株の数と親株の支柱に蓄積した肥料の最低量という2つの因子によって決まります。。%n%n- 初期段階では、複数の親株を交配させることがステータスを向上させる唯一の方法です。ただしこの工程は非常に遅いものです。%n- 肥料を与えると、複数の親株による交配での変動幅は広がり、伝播時のステータスは安定します。%n- §7《§r作物管理機§7／Crop Manager》§rを使うと作物のステータスを素早く向上させることができます。%n%n親株複数:%n- 肥料値 0-49: -1 -> +1 (-1と1が高確率)%n- 肥料値 50-100: -2 -> +2%n- 肥料値 101+: 0 -> +4 (0の確率は40%%)%n%n親株単一:%n-肥料値  0-49 : -1 -> 0 (0が高確率)%n- 肥料値 50-100: 変動なし%n- 肥料値 101+: 0 -> +4 (0の確率は約43%%)%n%n交配時、子株が親株の片方と同じ種になる確率は50%%です。このとき、子株と同一種の親株のステータスが、ステータスの平均を切り下げた値の計算に使用されます。%n%n新たな種を入手する方法は2つあります。ランダム変異と決定論的変異です。%n%nほとんどの作物は変異プールと呼ばれるものに属しています。このプールはそれぞれの種に関連付けられたタグのようなものです。交配をするとき、親のうち何株かが1つ以上の変異プールを共有している場合、ランダムな突然変異が生じる可能性があります。結果生まれた子株は必ず、その共有しているプールでタグ付けされた別の種になります。
 %n
-%n[note]Once you've obtained your first 31/31/31 seed, it can be helpful to use these random pool mutations to collect many different types of crops.[/note]%n%nDeterministic breeding is similar to how bees work, where you must bring the right species together. Some situations require more than two parents, and all parents must be adjacent to the double crop stick. During the early stages, you can often emulate deterministic breeding by tailoring the soil, sub-soil and environment of a double cropstick to control the outcome of a random mutation. This process is usually much slower than deterministic mutations, and might require a lot of baby sitting if the crop you wan\u0027t can be singled out/%n%n[note]Deterministic Mutations always take priority over Random Mutations.§r[/note]%n%n[note]Advanced crops (§5MV§r and above materials) will require the breeding machine.[/note]%n%n
+%n[note]Once you've obtained your first 31/31/31 seed, it can be helpful to use these random pool mutations to collect many different types of crops.[/note]%n%nDeterministic breeding is similar to how bees work, where you must bring the right species together. Some situations require more than two parents, and all parents must be adjacent to the double crop stick. During the early stages, you can often emulate deterministic breeding by tailoring the soil, sub-soil and environment of a double cropstick to control the outcome of a random mutation. Even if you can narrow the pool to the crop you want, this approach is usually much slower than deterministic breeding and can require more babysitting.%n%n[note]Deterministic Mutations always take priority over Random Mutations.§r[/note]%n%n[note]Advanced crops (§5MV§r and above materials) will require the breeding machine.[/note]%n%n
 
 # Quest: Thauminite Berries
 betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.name=魔導鋼の鉱石ベリー
@@ -5543,7 +5543,7 @@ betterquesting.quest.Z4d2MWOOTyuBxdWVoaOMkQ.desc=§7《§rシーリニウム§7�
 
 # Quest: Simple Propagation
 betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.name=単純増殖
-betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.desc=植物の増殖は、成熟した植物の隣に交差した支柱を置くだけで、あとは待つだけの簡単な作業です。%n%n交差した支柱に隣接する植物が他になければ、目的の植物がそこに育つはずです。%n%n[warn]この作業を行うときには肥料値を50以上に保つようにしてください。おろそかにするとステータスが下がってしまいます。[/warn]%n%n[note]交配時と同じように、伝播には成長度が80%%に達している必要があります。[/note]
+betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.desc=植物の増殖は、成熟した植物の隣に交差した支柱を置くだけで、あとは待つだけの簡単な作業です。%n%n交差した支柱に隣接する植物が他になければ、目的の植物がそこに育つはずです。%n%n作物のステータスが変わらないように増やすには、親株に与える肥料を50-100の範囲で維持しましょう。50を下回ると子株のステータスが下がる可能性があります。%n%nLV時代より前では、作物のステータスを上げたい場合、2つ以上の親株を交配させる必要があります。これは手動で与えられる肥料の上限が100ポイントまでであるためです。LVの§7《§r作物管理機§7／Crop Manager》§rを作ることができれば、親株の肥料を101ポイント以上にすることができます。そこまで到達すれば、単一の親株から子株が生まれた場合でもステータスが向上するようになります。%n%n[note]交配時と同じように、伝播には成長度が80%%に達している必要があります。[/note]
 
 # Quest: Flower Power!
 betterquesting.quest._D2Fw1VcSoqeHHMb8aK5DA.name=フラワー・パワー！
@@ -6380,16 +6380,16 @@ betterquesting.quest.CQnbvvAiRY2e7CsShsCe1A.name=モジュールいじり
 betterquesting.quest.CQnbvvAiRY2e7CsShsCe1A.desc=強力で、カスタマイズ性に優れ、ゲームの進行に伴ってさらなる改造を施せる、そんな防具に興味はありませんか？それなら§7《§6§r§l&z&zメカニカルアーマー§r§7／Mechanical Armor》§rに決まりですね！%n%n防具の改造を始めるには、メカニカルアーマー一式にモジュールを装着できる§7《§r改造用作業台§7／Modification Table》§rが必要です。アーマーそれ自体は何の役にも立ちませんが、改造によって追加の機能を獲得します。アーマーの各部位はすべて3つの部品から構成されます。%n%nオーグメント:§r オーグメントは幅広い便利機能をアーマーに追加します。分類は§6防御機能§r、§a移動機能§r、§d便利機能§rの3種類です。オーグメントは対応する分類のスロットにしか適用できません。%n%n§nフレーム:§r フレームによって防御力とオーグメント用スロットの数が決定します。%n%n§nエネルギーコア:§r アーマーの充電量、充電時の電圧、装着可能なオーグメントを決定します。
 
 # Quest: Eldritch Striders
-betterquesting.quest.DroLGkR9Qe26BJFBcUHLig.name=エルドリッチ・ストライダー
-betterquesting.quest.DroLGkR9Qe26BJFBcUHLig.desc=もう少し速くても困らないでしょう？これがストライダー強化の最終版です。
+betterquesting.quest.DroLGkR9Qe26BJFBcUHLig.name=エルドリッチの闊歩
+betterquesting.quest.DroLGkR9Qe26BJFBcUHLig.desc=もう少し速くても問題ありませんよね？これが「闊歩」のオーグメントの最終バージョンです。
 
 # Quest: Even More Augmentation
 betterquesting.quest.HrZv5S5MRLS38lNV93yEnQ.name=オーグメントをもっともっと
 betterquesting.quest.HrZv5S5MRLS38lNV93yEnQ.desc=Tier 3で利用可能になるオーグメントは数少ないですが、どれも非常に強力です。%n%n-電力グリッド防御装置 (Energy Grid Defense、§6防御機能§r、チェストプレート): 莫大なEUを消費してほとんどのダメージを無効化するフォースフィールドを展開します。%n-重力制御モジュール (Gravitational Control Module、§a移動機能§r、チェストプレート): クリエイティブ飛行です。
 
 # Quest: Apprentice Striders
-betterquesting.quest.RfnfUKHhQkK5225EbXV6bA.name=見習いのストライダー
-betterquesting.quest.RfnfUKHhQkK5225EbXV6bA.desc=この非常に強力な魔術の複合強化は、移動速度上昇、跳躍力上昇、そして通常はIVでしか得られない内蔵のステップアシストを与えてくれます。技術魔術師を目指す人なら必携です。
+betterquesting.quest.RfnfUKHhQkK5225EbXV6bA.name=未熟者の闊歩
+betterquesting.quest.RfnfUKHhQkK5225EbXV6bA.desc=この極めて強力な魔法を組み合わせたオーグメントにより、移動速度の向上、ジャンプ力の強化、そして通常はIV時代でやっと利用可能になるステップアシスト機能が標準搭載されます。野心のあるテクノマンサーには必須のアイテムです。
 
 # Quest: Basic Mechanical Armor
 betterquesting.quest.Ta-VKcQFSpejtRIkB650qg.name=基本のメカニカルアーマー
@@ -6400,8 +6400,8 @@ betterquesting.quest.YXYbS-DuTuK7ISAjGV874A.name=完璧なエネルギーコア
 betterquesting.quest.YXYbS-DuTuK7ISAjGV874A.desc=メカニカルアーマーの充電切れにうんざりしていませんか？ミニチュアの特異点を胸に埋め込んでみましょう！安全は保障しますよ。%n%nこの最後のエネルギーコアはメカニカルアーマーに無限のエネルギーを供給し、あらゆるオーグメントの導入を可能にします。
 
 # Quest: Archmage Striders
-betterquesting.quest._it_6peTRhOMCDaua_QQ1g.name=大魔導師のストライダー
-betterquesting.quest._it_6peTRhOMCDaua_QQ1g.desc=見習いのストライダーも良いですが、名前が示す通り、もっと良くできます...
+betterquesting.quest._it_6peTRhOMCDaua_QQ1g.name=大魔導士の闊歩
+betterquesting.quest._it_6peTRhOMCDaua_QQ1g.desc=未熟者の闊歩のオーグメントは素晴らしいものでしたが、名前が示している通り、もっとよいものがあります...
 
 # Quest: Augmentation
 betterquesting.quest.hwvNowyHS7WJOK4xDcUw0A.name=オーグメント
@@ -6757,8 +6757,8 @@ betterquesting.quest.wRh-bN4UTemsx4Wskrrb6w.name=§2§lGregの意図した方法
 betterquesting.quest.wRh-bN4UTemsx4Wskrrb6w.desc=心ゆくまでブロックを自動でノミ加工するもう1つの方法です。今回はGregoriousT本人の提供です！
 
 # Quest: The Beginnings of a Humble Chest Monster
-betterquesting.quest.zOwLuytjTFS18_K1we6TOw.name=§9§l慎ましきチェストモンスターの始まり
-betterquesting.quest.zOwLuytjTFS18_K1we6TOw.desc=まさかチェスト1つで保存の需要が満たせると本気で思っていましたか？少なくとも何個か作ってから戻ってきてください。%n%n[note]チェストを1つおきにノミでトラップチェストに加工すれば、チェストを隣同士に置けます！[/note]
+betterquesting.quest.zOwLuytjTFS18_K1we6TOw.name=§9§nささやかなチェストモンスターの始まり
+betterquesting.quest.zOwLuytjTFS18_K1we6TOw.desc=チェスト1つで収納が足りると本気で思いましたか？少なくともいくつか作ってから、また来てください。%n%n[note]1つおきにチェストをノミでトラップチェストに変えれば、チェストを隣り合わせに置けます！[/note]
 
 
 ## Quest Line: Forestry and Multifarms
@@ -6793,7 +6793,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACRg.desc=建設できる最小のファ�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.name=ファームロジック
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.desc=このチップを使うと（適切な電子管と組み合わせて）ファームの種類を選べるようになり、デフォルトの木の栽培以外にできます。木の栽培が目的なら、これは不要です。%n%n回路のTierごとに、ファームの1/4ずつ多くの範囲を設定できます。
 
-# Quest: Changing Your Foresty Circuit Configuration
+# Quest: Changing Your Forestry Circuit Configuration
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.name=Forestryの回路構成を変更する
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.desc=（Forestryの）はんだごては、電気エンジンの動作を操作したり、マルチファームをプログラムしたりするために電子管を回路基板に取り付けるツールで、圧搾機や遠心分離機のアップグレードにも使います。正直なところ、マルチファームにしか使わないでしょうが。%n%n電子管を回路基板に取り付けると、取り外すことはできず、置き換えることしかできません。回路基板は基本レシピの要件が満たされるとすぐに自動的にクラフトされるので、まず電子管を置いてから回路基板を追加するのがベストです。%n%nはんだごては、電気エンジン、マルチファーム、圧搾機、遠心分離機から回路基板を取り外すのにも使えます。機械のGUIを開き、回路基板のスロットをはんだごてで左クリックしてください。
 
@@ -7918,7 +7918,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTQ.desc=ベンゼンが作れるよう�
 
 # Quest: Diesel Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.name=§6§nディーゼル発電
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV燃焼発電機は、LV版より速く軽油を燃やしますが、より強力な§7《§rディーゼル§7／Diesel》§rを自動化して燃やすこともできます。この段階では、自動化向けの大量発電としておそらく最も簡単で効率的な手段であり、進めるにつれて上位機に載せ替えれば、さらに数Tierは持たせられます。%n%nまた、ディーゼルは§7《§rコプターパック§7／Copterpack》§rの燃料にもなります。拠点の内外を動きやすくする、優れたジェットパックです。ディーゼルがあるなら、作っておくことを強くおすすめします。%n%n[note]これにより、§7《§r防具とジェットパック§7／Armors and Jetpacks》§rタブに新しいクエストも解錠されます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTg.desc=MV燃焼発電機は、LV版より速く軽質燃料を燃やしますが、より強力な§7《§rディーゼル§7／Diesel》§rを自動化して燃やすこともできます。この段階では、自動化向けの大量発電としておそらく最も簡単で効率的な手段であり、進めるにつれて上位機に載せ替えれば、さらに数Tierは持たせられます。%n%nまた、ディーゼルは§7《§rコプターパック§7／Copterpack》§rの燃料にもなります。拠点の内外を動きやすくする、優れたジェットパックです。ディーゼルがあるなら、作っておくことを強くおすすめします。%n%n[note]これにより、§7《§r防具とジェットパック§7／Armors and Jetpacks》§rタブに新しいクエストも解錠されます。[/note]
 
 # Quest: Fluid Regulator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHZQ.name=§6§n流体調節器
@@ -8022,11 +8022,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5A.desc=§7《§rコークス炉§7／C
 
 # Quest: Putting the 'Semi' Back Into Generators MV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5Q.name=§6§n発電機に '半' を取り戻せ MV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5Q.desc=もし今でも発電用にクレオソートを使用しているのであれば、これらの機械を使えばMVアンペアの電力を得ることができます。持続時間は長くなく、メインの電源としては全く適していませんが、手間をかけた分だけEUを得ることができます。%n%nあるいは、重油はいかがでしょうか？これはベンゼン1バケツあたりと同じ量のEUを生成し、36万EUの出力があります。また、1バケツあたり10万EUを超える唯一の半流体燃料でもあります。もし重油燃料を保有しており、ディーゼル燃料の消費量に対して余剰があるのであれば、この方法で活用できます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5Q.desc=もし今でも発電用にクレオソートを使用しているのであれば、これらの機械を使えばMVアンペアの電力を得ることができます。持続時間は長くなく、メインの電源としては全く適していませんが、手間をかけた分だけEUを得ることができます。%n%nあるいは、重質燃料はいかがでしょうか？これはベンゼン1バケツあたりと同じ量のEUを生成し、36万EUの出力があります。また、1バケツあたり10万EUを超える唯一の半流体燃料でもあります。もし重質燃料を保有しており、ディーゼル燃料の消費量に対して余剰があるのであれば、この方法で活用できます。
 
 # Quest: Putting the 'Semi' Back Into Generators HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5g.name=§5§n発電機に '半' を取り戻せ HV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5g.desc=石油やベンゼンの精製ラインを改善するために蒸留塔を建設した場合、重油燃料やクレオソートなどの余剰半流体燃料が余っているかもしれません。これらが大量に蓄積して無駄になっている場合は、高速型半流体発電機を建設することで、無料で電力を得ることが可能です！%n%n木タールを処理している1台の蒸留塔から得られるクレオソートだけで、その蒸留塔自体を稼働させるのに十分な電力を供給できます。HV発電機1台だけで、蒸留塔を稼働させるのにちょうど十分な電力を得られます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5g.desc=石油やベンゼンの精製ラインを改善するために蒸留塔を建設した場合、重質燃料やクレオソートなどの余剰半流体燃料が余っているかもしれません。これらが大量に蓄積して無駄になっている場合は、高速型半流体発電機を建設することで、無料で電力を得ることが可能です！%n%n木タールを処理している1台の蒸留塔から得られるクレオソートだけで、その蒸留塔自体を稼働させるのに十分な電力を供給できます。HV発電機1台だけで、蒸留塔を稼働させるのにちょうど十分な電力を得られます。
 
 # Quest: You Haven't Learned How to Separate Fluids Yet? Seriously?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAK5w.name=§8§lまだ液体の分離を覚えてないの？本当に？
@@ -8433,37 +8433,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFig.desc=...夢の中で。すべての�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiw.name=ちょっとくらいガンになっても...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiw.desc=...ナノスーツを充電するのに裸にならなくて済むなら、気にしない？%n無線充電機は、バッテリーバッファに入れなくても防具やツールを充電し続けてくれます。%n%nそのTier以下の防具とツールを充電します。%n%nどうせ子どもなんて欲しくなかったでしょう...
 
-# Quest: Lapotronic Energy Storage Unit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.name=ラポトロニック・エネルギー貯蔵ユニット
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.desc=L.E.S.U.はGregTechで今でも利用可能な最古の機械の1つです。起源はMinecraft 1.3.Xですが、このModpackに合うよう作り直されています。LESUケーシングをほぼ無限に追加でき、巨大なエネルギー貯蔵になります。バッテリーの中に住むこともできるかもしれません。%n%n[note]追伸: ひどい性能なので作らないでください。いつか誰かが作り直すか強化してくれるかもしれません。[/note]
-
 # Quest: Manual Transformer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHg.name=マニュアル変圧器
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHg.desc=変圧器を何段も連ねるのにうんざりしていませんか？拠点に爆発のリスクを抱えたくない？TecTechのしゃれた64Aのハッチとダイナモを使って電力を変換したい？手動ダイナモを作って、全部変換しましょう！%n%n設置するハッチは変圧巻線ブロックに接している必要があり、ダイナモハッチは上に、エネルギーハッチは下に置きます。変圧巻線ブロックの高さは任意で最大8ブロックまで伸ばせます。%n%n[note]マフラー、エネルギーハッチ、ダイナモも必要です。動作は保証されませんが、うまくいくことを祈っています。[/note]
-
-# Quest: L.E.S.U. Upgrade - LV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.name=L.E.S.U.アップグレード - LV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.desc=LESUのどこかにこれだけのセルを追加すると、ULVからLVにアップグレードされます。
-
-# Quest: L.E.S.U. Upgrade - MV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.name=L.E.S.U.アップグレード - MV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.desc=さらにセルを追加すると、貯蔵容量が増えるだけでなく、MV電圧も使えるようになります。
-
-# Quest: L.E.S.U. Upgrade - HV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.name=L.E.S.U.アップグレード - HV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.desc=HV Tierへのアップグレードには、まず1スタックを超えるケーシングが必要です。ケーシングが増えれば、エネルギーも容量も増えます。
-
-# Quest: L.E.S.U. Upgrade - EV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.name=L.E.S.U.アップグレード - EV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.desc=LESUケーシング約8スタックで、このアップグレードによりLESUでEV電圧が使えるようになります。ここまでは簡単です。
-
-# Quest: L.E.S.U. Upgrade - IV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.name=L.E.S.U.アップグレード - IV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.desc=LESUケーシング24スタック。インベントリには収まりますが、作るのはまた別の問題です。%n%n[note]インベントリを空けたくなければ、十分な数が揃ったらチェックボックスにチェックを入れてください。[/note]
-
-# Quest: L.E.S.U. Upgrade - LuV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.name=L.E.S.U.アップグレード - LuV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.desc=LESUが提供できる最高の電圧Tierに到達するには、さらにLESUケーシングを追加する必要があります。合計8193個のケーシング（以下のすべてのアップグレードとこの追加分）で、LuVの入力電圧が使えるようになります。%n%n[note]そうしてもいいのですが、自動クラフトが終わったらチェックボックスにチェックを入れるだけでいいかもしれません。[/note]
 
 # Quest: Transformers, Roll Out!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgg.name=トランスフォーマー、出撃！
@@ -8605,7 +8577,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAL1Q.desc=これはこれまでに作ら�
 
 # Quest: Simple Distillation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALqA.name=簡易的な蒸留工程
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALqA.desc=この世界には多くの §7《§r石油§7／Oil》§r が埋蔵しています。%nしかし、そのままの状態では殆ど使い道がなく、殆ど役に立たないと言っても差し支えありません。%n%nそこで、石油中に混合する有用な資源同士を分離していく、精製という工程が重要となる訳です。%n%n石油処理チャートにおいて、最も重要な工程の一つが、'分留'です。これは混合物の沸点の差を利用し、石油内の成分同士を分離させる工程です。%nしかし、LV電圧時代段階では、この高度な'分留'工程には手を出すことができず、 §7《§r蒸留機§7／Distillery》§r を用いた簡易的な'蒸留'工程にのみアクセス可能です。%n%n'分留'はHV電圧時代で開放される §7《§r蒸留塔§7／Distillation Tower》§r によって行える精製過程で、特定一種類の流体から、複数種類の流体を選り分ける処理を行えます。%n蒸留機は蒸留塔の劣化版であり、蒸留塔による分離レシピの完成品のうち、僅か一種類を §7《§rプログラム回路§7／Programmed Circuit》§r で指定し抽出、それ以外の出力物は実質廃棄されます。%n%n石油化合物は'軽い成分'と'重い成分'の2つに大別されます。どちらにも固有の使い道がありますが... 少なくともLV電圧時点では、'軽い成分'の方が有用性が高いでしょう。%n%nこのうち、 §7《§r硫化軽油§7／Sulfuric Light Fuel》§r は特に有用性が高く、優秀な液体燃料になり得ます。%nLV電圧時代段階での石油処理を行う場合、蒸留機での生産物にこれを設定することを強くお勧めします。必要な回路番号は'2'です。%n%n未処理の石油を直接 §7《§r燃焼発電機§7／Combustion Engine》§r の燃料にくべるのは、あまり良い選択だとは言えません。%n§7《§r蒸気§7／Steam》§r で §7《§r蒸気タービン§7／Steam Turbine》§r を回すか、 §7《§rクレオソート§7／Creosote Oil》§r で §7《§r半流体発電機§7／Semifluid Generator》§r を動かしましょう。%n%nこのクエストチャートは、「LV電圧時代時点における、石油を用いた効率的な発電方法」に焦点を当てています。%n各石油分留物の詳細については、 §7《§rTier 1 - LV 時代§7／Tier 1 - LV》§r のクエストチャートを参照してください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALqA.desc=この世界には多くの §7《§r石油§7／Oil》§r が埋蔵しています。%nしかし、そのままの状態では殆ど使い道がなく、殆ど役に立たないと言っても差し支えありません。%n%nそこで、石油中に混合する有用な資源同士を分離していく、精製という工程が重要となる訳です。%n%n石油処理チャートにおいて、最も重要な工程の一つが、'分留'です。これは混合物の沸点の差を利用し、石油内の成分同士を分離させる工程です。%nしかし、LV電圧時代段階では、この高度な'分留'工程には手を出すことができず、 §7《§r蒸留機§7／Distillery》§r を用いた簡易的な'蒸留'工程にのみアクセス可能です。%n%n'分留'はHV電圧時代で開放される §7《§r蒸留塔§7／Distillation Tower》§r によって行える精製過程で、特定一種類の流体から、複数種類の流体を選り分ける処理を行えます。%n蒸留機は蒸留塔の劣化版であり、蒸留塔による分離レシピの完成品のうち、僅か一種類を §7《§rプログラム回路§7／Programmed Circuit》§r で指定し抽出、それ以外の出力物は実質廃棄されます。%n%n石油化合物は'軽い成分'と'重い成分'の2つに大別されます。どちらにも固有の使い道がありますが... 少なくともLV電圧時点では、'軽い成分'の方が有用性が高いでしょう。%n%nこのうち、 §7《§r硫化軽質燃料§7／Sulfuric Light Fuel》§r は特に有用性が高く、優秀な液体燃料になり得ます。%nLV電圧時代段階での石油処理を行う場合、蒸留機での生産物にこれを設定することを強くお勧めします。必要な回路番号は'2'です。%n%n未処理の石油を直接 §7《§r燃焼発電機§7／Combustion Engine》§r の燃料にくべるのは、あまり良い選択だとは言えません。%n§7《§r蒸気§7／Steam》§r で §7《§r蒸気タービン§7／Steam Turbine》§r を回すか、 §7《§rクレオソート§7／Creosote Oil》§r で §7《§r半流体発電機§7／Semifluid Generator》§r を動かしましょう。%n%nこのクエストチャートは、「LV電圧時代時点における、石油を用いた効率的な発電方法」に焦点を当てています。%n各石油分留物の詳細については、 §7《§rTier 1 - LV 時代§7／Tier 1 - LV》§r のクエストチャートを参照してください。
 
 # Quest: Here's Some Oil
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALqg.name=§2§n足元に広がるのは
@@ -8613,7 +8585,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALqg.desc=...採り切れないほどの�
 
 # Quest: Oil Drilling Rig
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALqw.name=石油掘削リグ
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALqw.desc=MVでは、石油の効率が大幅に向上し、蒸気を動力源として使用していた方にとっても、これを切り替える魅力的な選択肢となります。この段階では、蒸気のみを動力源として使用するのは困難になるため、より信頼性の高い電力供給方法を見つける必要があります。%n%nもちろん、すでに軽油を主要な動力源として使用している方もいると思いますが、その場合でも、石油の供給が不足しており、新たに石油をより効率的に入手する方法はないかと疑問を抱いている方もいるかもしれません。%n%nいずれにせよ、この段階で利用できるマルチブロックが1つあり、これは蒸留機への石油供給を大幅に自動化するのに役立ちます。%n%nそのマルチブロックとは§7《§r石油掘削リグ§7／Oil Drilling Rig》§rです。%nこの機械は地表の岩盤下から石油を汲み上げることができます。ただし、石油を汲み上げるには、設置したチャンク内に石油が存在する必要があります。つまり、石油を見つけるために、周囲のチャンクを調査§7(スキャン)§rする必要があるのです。%n%nこのリグに関するクエストは§7《§rマルチブロックの旅§7／Multiblock Goals》§rタブに用意されています。ぜひ確認してみてください！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALqw.desc=MVでは、石油の効率が大幅に向上し、蒸気を動力源として使用していた方にとっても、これを切り替える魅力的な選択肢となります。この段階では、蒸気のみを動力源として使用するのは困難になるため、より信頼性の高い電力供給方法を見つける必要があります。%n%nもちろん、すでに軽質燃料を主要な動力源として使用している方もいると思いますが、その場合でも、石油の供給が不足しており、新たに石油をより効率的に入手する方法はないかと疑問を抱いている方もいるかもしれません。%n%nいずれにせよ、この段階で利用できるマルチブロックが1つあり、これは蒸留機への石油供給を大幅に自動化するのに役立ちます。%n%nそのマルチブロックとは§7《§r石油掘削リグ§7／Oil Drilling Rig》§rです。%nこの機械は地表の岩盤下から石油を汲み上げることができます。ただし、石油を汲み上げるには、設置したチャンク内に石油が存在する必要があります。つまり、石油を見つけるために、周囲のチャンクを調査§7(スキャン)§rする必要があるのです。%n%nこのリグに関するクエストは§7《§rマルチブロックの旅§7／Multiblock Goals》§rタブに用意されています。ぜひ確認してみてください！
 
 # Quest: Distillation Tower
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALrA.name=蒸留塔
@@ -8629,15 +8601,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALrg.desc=EVへようこそ！前のTier�
 
 # Quest: Desulfurizing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALrw.name=脱硫処理
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALrw.desc=蒸留、あるいは分留で §7《§r石油§7／Oil》§r 中に混合する化合物同士を選り分けましたが、これだけではまだ精製が完了したとは言えません。%n%n石油中には沸点の差だけでは取り除けない不純物が豊富に存在しています。%nその一つが §7《§r硫黄§7／Sulfur》§r 分です。この成分は石油化合物の燃焼を阻害§8(現実的な説明ではありませんが...)§rし、燃料効率を大幅に低下させます。%n%n硫黄が結びついた状態の物質を §7《§r硫化§7／Sulfuric》§r 物と呼びます。%n硫化物から、化学反応で硫黄分を取り除く工程を'脱硫'と呼びます。ここではその脱硫処理の方法について、詳細を追っていきましょう。%n%n化学反応という言葉からも分かる通り、脱硫工程に必要となる機械は、 §7《§r化学反応器§7／Chemical Reactor》§r です。%nそして硫黄分を取り除くために §7《§r水素§7／Hydrogen》§r を要します。これは水素脱硫、または水素化脱硫と呼ばれます。%n%n水素は様々な物質中に含まれる、非常に一般的な気体元素です。しかし、殆どの水素製造レシピはMV~電圧を要求するため、現段階での入手手段は限られてきます。%n最も一般的な入手方法は §7《§r電解槽§7／Electrolyzer》§r による水の電気分解処理ですが、LV電圧時代時点では、この工程はいささか時間が掛かり過ぎるように感じるかもしれません。%n§7《§r褐鉄鉱§7／Limonite》§r のような特定の鉱物を処理すると、水の電解よりも高速な水素生産が実現できますが、こちらは安定性に欠けるというデメリットがあります。NEIを参考にし、状況に応じて最適だと思われる手段を選んでください。%n%n化学反応器で硫化した石油化合物 §7(今回の場合は§8《§7硫化軽油§8／Sulfuric Light Fuel》§7)§r と水素を反応させることで、純粋な §7《§r軽油§7／Light Fuel》§r と副産物である §7《§r硫化水素§7／Hydrogen Sulfide》§r が排出されます。%n石油処理ではこのように、必然的に複数種類の流体を扱うこととなるため、自動化の腕が試されます。後の時代では、 Ender IO の §7《§r流体コンジット§7／Fluid Conduit》§r 等を使うこともできます。%n%n精製が完了した軽油は §7《§r燃焼発電機§7／Comubstion Generator》§r の燃料とした場合、1,000mB/305,000EUの効率を誇ります。%nまた、ここから更に精製を重ね、有用な資源や、より強力な燃料への精製を行うこともできます。お好きなルートを選んでください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALrw.desc=蒸留、あるいは分留で §7《§r石油§7／Oil》§r 中に混合する化合物同士を選り分けましたが、これだけではまだ精製が完了したとは言えません。%n%n石油中には沸点の差だけでは取り除けない不純物が豊富に存在しています。%nその一つが §7《§r硫黄§7／Sulfur》§r 分です。この成分は石油化合物の燃焼を阻害§8(現実的な説明ではありませんが...)§rし、燃料効率を大幅に低下させます。%n%n硫黄が結びついた状態の物質を §7《§r硫化§7／Sulfuric》§r 物と呼びます。%n硫化物から、化学反応で硫黄分を取り除く工程を'脱硫'と呼びます。ここではその脱硫処理の方法について、詳細を追っていきましょう。%n%n化学反応という言葉からも分かる通り、脱硫工程に必要となる機械は、 §7《§r化学反応器§7／Chemical Reactor》§r です。%nそして硫黄分を取り除くために §7《§r水素§7／Hydrogen》§r を要します。これは水素脱硫、または水素化脱硫と呼ばれます。%n%n水素は様々な物質中に含まれる、非常に一般的な気体元素です。しかし、殆どの水素製造レシピはMV~電圧を要求するため、現段階での入手手段は限られてきます。%n最も一般的な入手方法は §7《§r電解槽§7／Electrolyzer》§r による水の電気分解処理ですが、LV電圧時代時点では、この工程はいささか時間が掛かり過ぎるように感じるかもしれません。%n§7《§r褐鉄鉱§7／Limonite》§r のような特定の鉱物を処理すると、水の電解よりも高速な水素生産が実現できますが、こちらは安定性に欠けるというデメリットがあります。NEIを参考にし、状況に応じて最適だと思われる手段を選んでください。%n%n化学反応器で硫化した石油化合物 §7(今回の場合は§8《§7硫化軽質燃料§8／Sulfuric Light Fuel》§7)§r と水素を反応させることで、純粋な §7《§r軽質燃料§7／Light Fuel》§r と副産物である §7《§r硫化水素§7／Hydrogen Sulfide》§r が排出されます。%n石油処理ではこのように、必然的に複数種類の流体を扱うこととなるため、自動化の腕が試されます。後の時代では、 Ender IO の §7《§r流体コンジット§7／Fluid Conduit》§r 等を使うこともできます。%n%n精製が完了した軽質燃料は §7《§r燃焼発電機§7／Comubstion Generator》§r の燃料とした場合、1,000mB/305,000EUの効率を誇ります。%nまた、ここから更に精製を重ね、有用な資源や、より強力な燃料への精製を行うこともできます。お好きなルートを選んでください。
 
 # Quest: Light Fuel Power
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALsA.name=軽油発電
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALsA.desc=§7《§r軽油§7／Light Fuel》§r はLV電圧時代時点において、最も爆発的な力を秘めている液体燃料だと言えます。%n%n理由はいくつか挙げられます。%n%n同時代の主要なエネルギー源である §7《§r蒸気§7／Steam》§r と比較した場合...%n蒸気は1,000mB/500EUのエネルギー効率であるのに対し、軽油は1,000mB/305,000EUの効率を持ちます。つまり軽油の方が圧倒的にエネルギー密度が高いため、同じ量のEU電力を得るのに必要となる流体量が少なく済みます。%nこれは流体タンクなどによる貯蓄を視野に入れた場合、実質的な電力貯蓄量が跳ね上がることを意味するため、有用です%nまた、蒸気とは異なり、木製の §7《§r流体パイプ§7／Fluid Pipe》§r で輸送できるというメリットもあります。%n%n当たり前ですが、 §7《§r蒸気タービン§7／Steam Turbine》§r では軽油を処理できないという点に注意が必要です。だって、名前の'蒸気'と付いていますからね。蒸気専用です。%n%n軽油をエネルギー源とする場合、 §7《§r燃焼発電機§7／Combustion Generator》§r を用いる必要があります。%nこれは軽油や石油を含む、可燃性の液体を燃料として消費し、EU電力を生成する発電機です。使用感は蒸気タービンと同等です。%n%n単一式の発電機は、1アンペアの電力のみを発電する、という点に注意が必要です。燃焼発電機1台では基本的に、2台以上の単一式機械の稼働を賄いきれません。%n対策として、発電機と送電網との間に §7《§r蓄電器§7／Battery Buffer》§r を挟み、電力のバッファを構築するか、あるいは単純に、発電機の設置台数を増やしてください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALsA.name=軽質燃料発電
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALsA.desc=§7《§r軽質燃料§7／Light Fuel》§r はLV電圧時代時点において、最も爆発的な力を秘めている液体燃料だと言えます。%n%n理由はいくつか挙げられます。%n%n同時代の主要なエネルギー源である §7《§r蒸気§7／Steam》§r と比較した場合...%n蒸気は1,000mB/500EUのエネルギー効率であるのに対し、軽質燃料は1,000mB/305,000EUの効率を持ちます。つまり軽質燃料の方が圧倒的にエネルギー密度が高いため、同じ量のEU電力を得るのに必要となる流体量が少なく済みます。%nこれは流体タンクなどによる貯蓄を視野に入れた場合、実質的な電力貯蓄量が跳ね上がることを意味するため、有用です%nまた、蒸気とは異なり、木製の §7《§r流体パイプ§7／Fluid Pipe》§r で輸送できるというメリットもあります。%n%n当たり前ですが、 §7《§r蒸気タービン§7／Steam Turbine》§r では軽質燃料を処理できないという点に注意が必要です。だって、名前の'蒸気'と付いていますからね。蒸気専用です。%n%n軽質燃料をエネルギー源とする場合、 §7《§r燃焼発電機§7／Combustion Generator》§r を用いる必要があります。%nこれは軽質燃料や石油を含む、可燃性の液体を燃料として消費し、EU電力を生成する発電機です。使用感は蒸気タービンと同等です。%n%n単一式の発電機は、1アンペアの電力のみを発電する、という点に注意が必要です。燃焼発電機1台では基本的に、2台以上の単一式機械の稼働を賄いきれません。%n対策として、発電機と送電網との間に §7《§r蓄電器§7／Battery Buffer》§r を挟み、電力のバッファーを構築するか、あるいは単純に、発電機の設置台数を増やしてください。
 
 # Quest: Basic Cracking
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALsQ.name=初歩的なクラッキング
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALsQ.desc=NEIで §7《§r蒸留塔§7／Distillation Tower》§r や §7《§r蒸留機§7／Distillery》§r のレシピを見たあなたは、こういった勘違いを抱いているかもしれません。%n%n§7《§r石油§7／Oil》§r から抽出できる成分は4種類のみである、と。%n%n実際のところ、分留によって得られる成分は4種類 §8(アップデートによって5種類に増えました！ が、話の流れがあるのでスルーさせてください)§r のみです。%n§7《§r軽油§7／Light Fuel》§r、 §7《§r重油§7／Heavy Fuel》§r、 §7《§r精製ガス§7／Refinery Gas》§r、 §7《§rナフサ§7／Naphtha》§r... §8(以降'分留物'と呼ぶ)§r%n%nツールチップに化学式が書かれていないことから気付いた方もいるかもしれませんが、これらの分留物は化合物ではなく、混合物です。%nつまり、ここから更に精製処理を経ることで、より詳細な分画へと分離していくことが可能となっています。%n%n石油化合物同士への更なる精製には、 §7《§r水素§7／Hydrogen》§r または §7《§r蒸気§7／Steam》§r と、分留物とを摂食させる、'クラッキング'という工程を経る必要があります。%n'クラッキング'を経た分留物は §7《§rXXXで分解されたXXX§7／XXX-Cracked XXX》§r となり、その後通常の石油のように、蒸留塔による分留を経ることで、各種の石油化合物へと選り分けることが可能です。%n%nこの'クラッキング'には分留物毎に6種類のルートが存在しています。%nまず、分解の触媒を、水素とするか蒸気とするかで、ルートが分岐します。%n'クラッキング'工程には3段階の'強度'が存在し、これは §7《§rプログラム回路§7／Programmed Circuit》§r の値で操作できます。 §7《§r軽く§7／Lightly》§r、 §7《§r適度に§7／Moderately》§r、 §7《§r十分に§7／Severely》§r の3段階が存在します。%nルートによって、分留で得られる物質の種類、その比率が変化します。全てのルートをクエスト上で追跡するのは不可能なので、NEI、公式Wiki、公式スプレッドシートの何れかを参照し、最適だと思われるルートを自分で決定してください。%n%nLV電圧時代段階での'クラッキング'は §7《§r化学反応器§7／Chemical Reactor》§r で行います。%n脱硫が済んだ状態の分留物と、水素または蒸気のどちらか、この2つをスロットに配置し、プログラム回路を正しい値に設定して、処理を開始します。%n%n化学反応器による'クラッキング'は効率が悪く、完成品の1/5が失われてしまいます。%n後の時代では、 §7《§r石油接触分解装置§7／Oil Cracking Unit》§r で処理を互換できます。%n%nLV電圧時代時点での'クラッキング'処理は、資源の生産目的で行われるべきです。%n重要な資源である §7《§rエチレン§7／Ethylene》§r を早期段階で入手するために、精製ガスに蒸気クラッキングを施し、 §7《§r十分に蒸気で分解された精製ガス§7／Severely Steam-Cracked Refinery Gas》§r を生産してください。%n%n端数の流体が産まれるのが気になる場合...%n予め大量の §7《§rセル§7／Cell》§r を用意して、常に5の倍数回の処理を行うようにすると、余りが発生しません。%nまた、 §7《§r万能型流体セル§7／Universal Fluid Cell》§r や §7《§r大型流体セル§7／Large Fluid Cell》§r は1,000mB以下の、端数の流体を保持できる流体コンテナです。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALsQ.desc=NEIで §7《§r蒸留塔§7／Distillation Tower》§r や §7《§r蒸留機§7／Distillery》§r のレシピを見たあなたは、こういった勘違いを抱いているかもしれません。%n%n§7《§r石油§7／Oil》§r から抽出できる成分は4種類のみである、と。%n%n実際のところ、分留によって得られる成分は4種類 §8(アップデートによって5種類に増えました！ が、話の流れがあるのでスルーさせてください)§r のみです。%n§7《§r軽質燃料§7／Light Fuel》§r、 §7《§r重質燃料§7／Heavy Fuel》§r、 §7《§r精製ガス§7／Refinery Gas》§r、 §7《§rナフサ§7／Naphtha》§r... §8(以降'分留物'と呼ぶ)§r%n%nツールチップに化学式が書かれていないことから気付いた方もいるかもしれませんが、これらの分留物は化合物ではなく、混合物です。%nつまり、ここから更に精製処理を経ることで、より詳細な分画へと分離していくことが可能となっています。%n%n石油化合物同士への更なる精製には、 §7《§r水素§7／Hydrogen》§r または §7《§r蒸気§7／Steam》§r と、分留物とを摂食させる、'クラッキング'という工程を経る必要があります。%n'クラッキング'を経た分留物は §7《§rXXXで分解されたXXX§7／XXX-Cracked XXX》§r となり、その後通常の石油のように、蒸留塔による分留を経ることで、各種の石油化合物へと選り分けることが可能です。%n%nこの'クラッキング'には分留物毎に6種類のルートが存在しています。%nまず、分解の触媒を、水素とするか蒸気とするかで、ルートが分岐します。%n'クラッキング'工程には3段階の'強度'が存在し、これは §7《§rプログラム回路§7／Programmed Circuit》§r の値で操作できます。 §7《§r軽く§7／Lightly》§r、 §7《§r適度に§7／Moderately》§r、 §7《§r十分に§7／Severely》§r の3段階が存在します。%nルートによって、分留で得られる物質の種類、その比率が変化します。全てのルートをクエスト上で追跡するのは不可能なので、NEI、公式Wiki、公式スプレッドシートの何れかを参照し、最適だと思われるルートを自分で決定してください。%n%nLV電圧時代段階での'クラッキング'は §7《§r化学反応器§7／Chemical Reactor》§r で行います。%n脱硫が済んだ状態の分留物と、水素または蒸気のどちらか、この2つをスロットに配置し、プログラム回路を正しい値に設定して、処理を開始します。%n%n化学反応器による'クラッキング'は効率が悪く、完成品の1/5が失われてしまいます。%n後の時代では、 §7《§r石油接触分解装置§7／Oil Cracking Unit》§r で処理を互換できます。%n%nLV電圧時代時点での'クラッキング'処理は、資源の生産目的で行われるべきです。%n重要な資源である §7《§rエチレン§7／Ethylene》§r を早期段階で入手するために、精製ガスに蒸気クラッキングを施し、 §7《§r十分に蒸気で分解された精製ガス§7／Severely Steam-Cracked Refinery Gas》§r を生産してください。%n%n端数の流体が産まれるのが気になる場合...%n予め大量の §7《§rセル§7／Cell》§r を用意して、常に5の倍数回の処理を行うようにすると、余りが発生しません。%nまた、 §7《§r万能型流体セル§7／Universal Fluid Cell》§r や §7《§r大型流体セル§7／Large Fluid Cell》§r は1,000mB以下の、端数の流体を保持できる流体コンテナーです。
 
 # Quest: Early Ethylene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALsg.name=早期エチレン生産
@@ -8656,8 +8628,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALtQ.name=さらなる水素
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALtQ.desc=石油の入手量が増えるにつれ、他の原料の確保にも問題が生じるでしょう。あらゆる種類のクリーンな副産物を得るには§7《§r水素§7／Hydrogen》§rが不可欠であり、その必要量は§7《§r化学反応器§7／Chemical Reactor》§rの処理速度に比例して増加します。鉱石から大量に入手することも可能ですが、鉄鉱脈に含まれる§7《§r褐鉄鉱§7／Limonite》§rを採掘すれば長期間にわたって十分な量を確保できます。ただし、いずれは枯渇する時が来ます。どのような自動供給源を選択すべきでしょうか？%n%n最も単純な方法は水の電気分解です。無料で水を供給し続けることはできますが、効率が悪く時間がかかります。ただし、同時に酸素も生成されます。安定した供給を維持するには、複数の電解機を稼働させる必要があります。%n%n別の選択肢として、作物の栽培を進めている場合、§7《§rソルティルート§7／Salty Root》§rを加工して得られる§7《§r塩水§7／Salt Water》§rを電気分解する方法もあります。この場合、次の2段階の電圧時代で頻繁に必要となる§7《§r塩素§7／塩素》§rも生成されます。%n%n最後に、多くの石油副産物が有機化合物であり、主に炭素と水素から構成されていることをご存知ですか？これらの化合物の多くを電気分解することでこれらの元素を抽出できますが、これは水を電気分解するよりも速い速度で行えます。ただし、余剰原料がある場合に限ります。§7《§rメタン§7／Methane》§rも利用可能な選択肢の一つです。ただし、これらの副産物には燃料としての価値があることが多く、その場合はまず燃料として使用した後、塩水を電気分解する方が望ましい場合もあります。%n%nいずれの方法を選択するにせよ、§7《§r電解槽§7／Electrolyzer》§rは必須です。MV電解槽を少なくとも1台は設置して、さらなる開発を進めてください！
 
 # Quest: Heavy Fuel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALtg.name=重油
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALtg.desc=MV級で石油から燃料を得るより効率的な方法がありますが、軽油だけを使用するのではなく、他の分留物にも手を広げる必要があります。次の段階はディーゼル燃料で、軽油5バケツと重油1バケツを混合することで6バケツのディーゼル燃料が得られます。このディーゼル燃料は、LV級で使用する燃料よりも高い燃料価値を持っています。%n%n通常の石油からこれを自動化するには、さらに蒸留装置と化学反応炉、そして燃料を混合するためのミキサーが必要です。このチェーンの別のクエストで言及されている他の重油供給源も利用可能で、石油供給量が多くない場合に役立ちます。さらに多くの水素も必要となるため、速やかに準備を進めてください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALtg.name=重質燃料
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALtg.desc=MV級で石油から燃料を得るより効率的な方法がありますが、軽質燃料だけを使用するのではなく、他の分留物にも手を広げる必要があります。次の段階はディーゼル燃料で、軽質燃料5バケツと重質燃料1バケツを混合することで6バケツのディーゼル燃料が得られます。このディーゼル燃料は、LV級で使用する燃料よりも高い燃料価値を持っています。%n%n通常の石油からこれを自動化するには、さらに蒸留装置と化学反応炉、そして燃料を混合するためのミキサーが必要です。このチェーンの別のクエストで言及されている他の重質燃料供給源も利用可能で、石油供給量が多くない場合に役立ちます。さらに多くの水素も必要となるため、速やかに準備を進めてください。
 
 # Quest: Diesel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALtw.name=ディーゼル
@@ -8665,43 +8637,43 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALtw.desc=ついに、神々の油とも�
 
 # Quest: More Oil Options
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALuA.name=石油の多様な利用法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALuA.desc=石油掘削リグ以外にも、探索可能な石油の供給源が存在します。重質石油については、高地の希少な鉱脈から採取できるオイルサンド鉱石が有望な資源です。これを加工すれば、ディーゼル燃料の原料となる重油燃料を大量に得ることができます。%n%nまた、作物やミツバチからも再生可能な石油を生産可能です。オイルベリー作物は無限に生産可能です。精製蜂もありますが、入手はより困難です。%n%nさらに、特定の方法で石油を分解することで、より多くの価値を引き出すことも可能です。例えば、軽水素化処理を施した重油燃料からは、原料の60%%に相当する軽油燃料が得られます。重質燃料が過剰で軽油燃料が不足している場合、これはディーゼル燃料の製造において非常に有用です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALuA.desc=石油掘削施設以外にも、探索可能な石油の供給源が存在します。重質燃料については、高地の希少な鉱脈から採取できるオイルサンド鉱石が有望な資源です。これを加工すれば、ディーゼル燃料の原料となる重質燃料を大量に得ることができます。%n%nまた、作物やミツバチからも再生可能な石油を生産可能です。オイルベリー作物は無限に生産可能です。精製蜂もありますが、入手はより困難です。%n%nさらに、特定の方法で石油を分解することで、より多くの価値を引き出すことも可能です。例えば、軽水素化処理を施した重質燃料からは、原料の60%%に相当する軽質燃料が得られます。重質燃料が過剰で軽質燃料が不足している場合、これはディーゼル燃料の製造において非常に有用です。
 
 # Quest: Using All the Fractions
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALuQ.name=各分留物の有効活用
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALuQ.desc=石油のすべての留分を大量に得たら、それらで何ができるでしょう？タンクや出力ハッチに溜まっていき、コントローラーで液体の消去を有効にしない限り、蒸留塔はいっぱいになると止まります。消去を有効にすると、出力できないものはすべて消去されてしまうので、この無駄は避けるのが最善です。では、どうしましょう？%n%nまず重要なのは、石油から得られるほぼすべてのものが、さらに多くのものに処理できるということです。そのステップに価値があるかどうかはまったく別の話ですが。とはいえ、NEIや下のwikiページを見て、何をどうしたいか自由に決めてください。このような処理チェーンの魅力は、自分の道を選ばせてくれて、それを最大限に活用する方法を知るための情報を与えてくれることです。%n%n[url]https://wiki.gtnewhorizons.com/wiki/Oil_Cracking_Unit[/url]%n%n次に、石油は副産物の主要な供給源であり、その多くはさまざまな重要な素材を作るのに必要です。ただし、それらのほとんどを得る方法はこれだけではなく、特にベンゼンやバイオマスのチェーンに手を出したなら、すでに他の供給源を見つけているかもしれません。どの道を進むかはあなた次第です。%n%nさて、通常の石油から得られる4つの留分についてです。これまで、発電には軽質燃料と重質燃料の両方の処理が必要で、精製ガスはエチレンの良い供給源であることがすでに証明されていました。分解した液体を処理するためにDTをもっと作れるなら、これらは何に使えるでしょう？大まかに言うと、次のような可能性があります:%n%n軽質燃料: ほとんど、あるいはすべてをディーゼル作りに使うことになるでしょう。余りがあれば、中程度に水素化分解するとプロペンの良い供給源になり、軽度に水素化分解するとオクタンの最良の供給源になります。この2つは重要ですが、特にEVのエポキシと発電用に限られます。%n%n重質燃料: 通常の石油だけを扱う場合、これもかなりの量がディーゼル作りに消費されます。ただし、直接蒸留してトルエン、フェノール、ベンゼンという3つの素晴らしい副産物を作れるので、もっと自動化しておくことが重要です。どれも進行に重要なので、このレシピには注意を払いましょう。トルエンは特にHVで役立ち、EVに入るための最初のロケットを作るときに何バケツも必要になります。%n%nナフサ: 蒸留塔で蒸留できますが、レシピ全体をカバーするには最大の高さの塔を作る必要があることを覚えておいてください。ただし、それをやれば石油の副産物のほとんどを自動化できるので、ステンレス鋼を大量に作るのに慣れてきたらこの挑戦に取り組む価値があります。また燃焼値も良いので、これらの副産物が不要なら、発電に使うのが最善です。%n%n精製ガス: おそらくすでにエチレン用に蒸留しているでしょう。このレシピを蒸留塔と石油分解装置（次のクエストを参照）に切り替えれば、より多くの出力と役立つ副産物が得られます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALuQ.desc=石油のすべての分画を大量に得たら、それで何ができるでしょうか？それらはタンクや出力ハッチに溜まり、ハッチが満杯になった蒸留塔は停止してしまいます。本体から超過消去を有効にすれば話は別ですが、この機能を有効にすると出力できないものはすべて消去されてしまうため、このような無駄は避けるのが賢明です。では、どうすればよいのでしょうか？%n%nまず最初に、石油から得られるもののほとんどは、さらに多くのものへと加工できるという点に留意することが重要です。その加工に価値があるかどうかはまた別の話ですが。とはいえ、NEIや下のWikiページを参照して、何をどう進めるか自由に決めることができます。このような加工チェーンの魅力は、自分なりの道を選択できるだけでなく、それを最大限に活用するための情報を得られる点にあります。%n%n[url]https://wiki.gtnewhorizons.com/wiki/Oil_Cracking_Unit[/url]%n%n次に、石油は副産物の主要な供給源であり、その多くは様々な重要な素材の製造に必要とされます。しかし、それらを入手する方法はこれだけではなく、特にベンゼンやバイオマスの生産チェーンに手を出したことがあるなら、すでに他の供給源を見つけているかもしれません。どちらの道を選ぶかはあなた次第です。%n%nさて、通常の石油から得られる4つの分画についてです。これまで、発電には軽質燃料と重質燃料の両方の処理が必要でしたが、精製ガスはすでにエチレンの優れた供給源であることが証明されています。もし、分解された流体を処理するためのDTをさらに建設できるとしたら、これらを何に活用できるでしょうか？大まかに言えば、次のような可能性があります:%n%n軽質燃料: この燃料の大部分、もしくはすべてはディーゼル燃料の製造に使うことになるでしょう。もし余った場合は、適度な水素化分解を行うと§7《§rプロピレン§7／Propene》§rの良好な供給源となり、軽度の水素化分解を行うと§7《§rオクタン§7／Octane》§rの最良の供給源となります。この2つの産物は重要ですが、その用途はEV時代のもの、具体的にはエポキシ樹脂や発電用途に限られます。%n%n重質燃料: 通常の石油のみを扱う場合、その多くはディーゼル燃料の製造に消費されます。しかし、これをさらに自動化することが重要です。なぜなら、直接蒸留することで、§7《§rトルエン§7／Toluene》§r、§7《§rフェノール§7／Phenol》§r、§7《§rベンゼン§7／Benzene》§rという3つの素晴らしい副産物が得られるからです。これらはいずれもゲーム進行において重要ですので、このレシピにはぜひ注目してください。特にトルエンはHV時代において有用で、EV時代に進むために最初のロケットを製作する際には、バケツ何杯分ものトルエンが必要になります。%n%nナフサ: 蒸留塔で蒸留することもできますが、レシピ全体をカバーするには高さ最大の蒸留塔を建設する必要がある点に注意してください。とはいえ、そうすれば石油からとれる副産物の大部分が自動で得られるため、ステンレススチールを大量に作れるようになってきたら、この課題に取り組む価値は十分にあります。また、燃焼価値も高いため、これらの副産物が必要ない場合は、単に発電に利用するのが最善です。%n%n精製ガス: おそらく、すでにエチレンへの蒸留を行っていることでしょう。このレシピを蒸留塔と石油分解装置を使うもの(次のクエストを参照)に変更すれば、生産量が増え、有用な副産物も得られるようになります。
 
 # Quest: Oil Cracker
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALug.name=石油接触分解装置
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALug.desc=またHVのマルチブロックで、またステンレス鋼を大量に食うものです。それだけでなく、動作には16個のコイルが必要です！いつも通り、このマルチブロックのクエストは「マルチブロックの旅」タブにあります。%n%n高価ですが、これは建設すべき重要なマルチブロックです。化学反応器と同じように分解のレシピを行います。安くて多くのレシピを同時に実行できるLCRをこの目的で作りたくなるかもしれませんが、石油接触分解装置の方がずっと効率的で、使用時にいくつかのボーナスがあります（詳しくはツールチップを確認してください）。つまり、初期投資は高いですが長期的には何倍にもなって返ってきます。このModpackではすべてに長い時間がかかるので、早速取りかかりましょう！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALug.desc=ここで登場するのがもうひとつのHVマルチブロックであり、そしてまたステンレススチールの塊である§7《§r石油接触分解装置§7／Oil Cracker》§rです。それだけでなく、動作させるには16個のコイルが必要です！ いつものように、「マルチブロックの旅」タブに、このマルチブロックに関するクエストがあります。%n%n高価ではありますが、これは構築すべき重要なマルチブロックです。これは化学反応器と同様に分解レシピを実行できます。安価で一度に多くのレシピを処理できるLCRを作りたいと思うかもしれませんが、石油接触分解装置の方がはるかに効率的で、使用時にいくつかのボーナスも得られます(詳細はツールチップをご確認ください)。現状では初期投資はかかりますが、長期的にはその何倍もの見返りがあります。このパックでは何をするにも時間がかかるため、早めに着手しましょう！
 
 # Quest: Boosting the Diesel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALuw.name=ディーゼルのブースト
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALuw.desc=お察しの通り、HVで石油についてできるのは追加の副産物だけではありません。さらに、発電に使う主な燃料をさらに改良でき、これはディーゼルが軽質燃料からそうしたように、前のTierを土台にします。以前と同様、手持ちの燃料を何かと混ぜて改良する必要がありますが、今回は直接の副産物ではありません。代わりに、生産するのに複雑な処理チェーンが必要な化学物質で、EUコストはずっと高いですが、次の燃料であるセタンブースト・ディーゼルを作るのに必要なのはほんのわずかな量だけです。%n%nこの添加剤、テトラニトロメタン（TNM）を作るには、まだ使ったことのないかもしれないいくつかの化学物質を調達する必要があります。蒸留塔をいくつか用意しているといいのですが。これにとても役立ちます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALuw.desc=お察しの通り、HVで石油から生み出せるようになるのは副産物だけではありません。さらに、発電に使用する主燃料をさらに改良することも可能で、これは前のTier(軽質燃料からディーゼルへの変換)を基盤としています。以前と同様に、燃料を改良するには手持ちの燃料を他の物質と混合する必要がありますが、今回は直接的な副産物ではありません。その代わりに、次の燃料である§7《§rセタン価ブーストディーゼル§7／Cetane-Boosted Diesel》§rを生成するには、ごく微量しか必要とされないものの、はるかに高いEU消費量を要し、複雑な加工工程を経て生産される化学物質が必要となります。%n%nこの添加物、§7《§rテトラニトロメタン§7／Tetranitromethane》§r(TNM)を作るには、これまで使ったことがないかもしれないいくつかの化学物質を用意する必要があります。蒸留塔があれば、今回の作業で大いに役立つでしょう。
 
 # Quest: Special Rubber from Oil
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALvA.name=石油からの特殊ゴム
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALvA.desc=石油の「特別品」のもう1つはブタジエンです。発電を含むいくつかの用途がありますが、真価を発揮するのは高度なゴム、具体的にはスチレンブタジエンゴムを作るときです。HVで作れますが、改良したゴムが必要になるのはIVの初めからです。HVタブにこれのクエストラインがあるので、確認してください。%n%n他の入力から作る、同等の代替品であるシリコーンゴムもあります。ほとんどの場合互換性がありますが、それぞれ固有の用途があるので、両方を十分に供給できるようにしておくべきです。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALvA.name=石油からできる特別なゴム
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALvA.desc=石油の「特別」のもうひとつが§7《§rブタジエン§7／Butadiene》§rです。発電などいくつかの用途がありますが、その真価が発揮されるのは、高度なゴム、具体的には§7《§rスチレンブタジエンゴム§7／Styrene-Butadiene Rubber》§rの製造においてです。HVでも製造可能ですが、IVが始まるまでは改良されたゴムを用意する必要はありません。HVタブにこれに関するクエストラインがありますので、ぜひ確認してみてください。%n%nこれと同等の代替品として、別の原料から作られる§7《§rシリコーンゴム§7／Silicone Rubber》§rがあります。これらは概ね互換性がありますが、それぞれに特有の用途があるため、両方を十分に備えておくべきです。
 
 # Quest: Distilled Heavy Fuel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALvQ.name=蒸留した重質燃料
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALvQ.desc=基本燃料から役立つ化学物質を得るのに、常に分解する必要があるわけではありません。その最良の例が重質燃料で、レシピの出力は3つだけですが、どれも優れています。これは蒸留塔での自動化に最適な形なので、できるだけ早く取りかかりましょう。後悔はしません！%n%n補足として、これらはすべてエネルギー密度が高く、大量に備蓄すれば発電に使えます。そうしたいなら、この目的にはまずベンゼンを使うべきです。他の2つはHVとEVで必要な進行の中核となる化学物質だからです。ただし、ベンゼンもいくつかの役立つ化学物質に変えられるので、すべてを発電で燃やさないようにしましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALvQ.name=重質燃料の蒸留
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALvQ.desc=ベースとなる燃料から有用な化学物質を取り出すために、必ずしもそれを分解(クラッキング)する必要はありません。その最たる例が重質燃料で、レシピの生成物はたった3種類ですが、どれも非常に優れたものです。これは蒸留塔の自動化に最適な形式ですので、できるだけ早く取り組んでみてください。絶対に後悔しませんよ！%n%nちなみに、これらはすべてエネルギー密度が高く、大量に備蓄しておけば電力源として利用できます。もしこの目的で利用したいのであれば、まずベンゼンを使うべきです。他2つはHVやEVの進行に不可欠なコアとなる化学物質だからです。ただし、ベンゼンもいくつかの有用な化学物質に変換できるため、すべてを電力として燃やしてしまわないようにしてください。
 
 # Quest: Acetone and Ethenone
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALvg.name=アセトンとエテノン
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALvg.desc=TNMを作るためのもう1つの材料はエテノンで、アセトンから直接作れます。これは少し有機的で、つまりベンゼンかバイオマスを選んでいたらずっと自動化しやすいということです。それらのルートでは、木酢液のDTから得るか、発酵したバイオマスのDTから得た酢酸を方解石の粉（肥料を電気分解して得る）と反応させて得られます。アンモニアを得るのにバイオマスを使っていたなら、この方法でできます。%n%nただし、植物を使わない場合でも、これを自動化する方法は他にもあります。エテノンは酢酸と硫酸から直接作れ、後者は石油の留分から硫黄分を除去する工程ですでに自動化されているはずです。一方、酢酸は酸素とエチレンの混合物で、ポリエチレンを作るためにすでに自動化しているかもしれない組み合わせです。まだなら、今が良いタイミングです。%n%n大量のセタンブースト・ディーゼルを作るのに必要なエテノンの量は少ないので、これで硫酸が足りなくなることはまずないでしょう。ただし、すべて自動化するようにしてください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALvg.desc=TNMの製造におけるもう一つの原料は§7《§rエテノン§7／Ethenone》§rで、これはアセトンから直接製造することができます。こちらは少し有機的な手法であり、ベンゼンやバイオマスの生産を選んでいた場合、自動化がはるかに容易になります。これらの経路から、木酢液の蒸留レシピで入手するか、発酵バイオマスの蒸留レシピから得られる方解石の粉と酢酸を反応させることで得ることができます(方解石は肥料の電気分解から入手します)。バイオマスを使ってアンモニアを入手した場合は、この方法で製造できます。%n%nただし、植物を使用しない場合でも、これを自動化する方法は他にもあります。エテノンは酢酸と硫酸から直接製造することができ、硫酸についてはすでに石油からの硫化成分の除去工程で自動化されているはずです。一方、酢酸は酸素とエチレンの反応生成物であり、この組み合わせは、ポリエチレンの製造のためにすでに自動化されているかもしれません。もしそうでないなら、今が自動化を行う良い機会です。%n%nセタン価ブーストディーゼルを大量に製造するのに必要なエテノンの量はごくわずかであるため、この工程で硫酸が不足することはまずないでしょう。ただし、すべての工程を自動化するようにしてください。
 
 # Quest: Ammonia Source
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALvw.name=アンモニアの供給源
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALvw.desc=テトラニトロメタンの成分の1つは硝酸で、これは二酸化窒素から作られ、二酸化窒素は一酸化窒素から作られ、それは最終的にアンモニアから作られます。この一連のレシピは小さな化学反応器のチェーンで行えますが、より良い選択肢はLCRを作り、回路24のレシピを使ってアンモニアと酸素から直接硝酸にすることです。%n%nそれでもアンモニアは自動化する必要があり、主に2つの方法があります。1つは窒素と水素から直接作る方法ですが、このレシピは大量のEUを消費します。もう1つは生物の側に切り替えて、発酵したバイオマスのDTのレシピから得る方法ですが、これには苗木の自動化、熱分解炉、その他いくつかの機械を含むまったく別の設備が必要なので、そのレシピの他の出力に興味がない限りやめておきましょう。ただし、それらをまだ持っていないなら良い選択肢かもしれません。いずれにせよ、アンモニアを自動化しましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALvw.desc=テトラニトロメタンの材料の一つに硝酸がありますが、これは二酸化窒素から作られ、二酸化窒素は一酸化窒素から作られ、一酸化窒素は最終的にアンモニアから生成されます。この一連のレシピを実行するには、小規模な化学反応器ラインを組むこともできますが、より良い方法はLCRを作成し、24番回路のレシピを使ってアンモニアと酸素を直接硝酸に変換することです。%n%nとはいえ、アンモニアの自動化は依然として必要であり、これには主に2つの方法があります。1つは窒素と水素から直接生成する方法ですが、このレシピでは大量のEUを消費してしまいます。もう一つの選択肢は、生物的アプローチに切り替えて、発酵バイオマスの蒸留レシピからアンモニアを得る方法です。しかし、これには苗木の自動化システムや熱分解炉、その他の機械など、まったく別の設備が必要となります。そのため、このレシピから得られる他の産物に興味がない限り、この方法は避けたほうがよいでしょう。ただし、それらの設備をまだ持っていない場合は、良い選択肢となるかもしれません。いずれにせよ、アンモニアの生成は自動化してください。
 
 # Quest: Tetranitromethane as Additive
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALwA.name=添加剤としてのテトラニトロメタン
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALwA.desc=硝酸とエテノンの両方が自動化されていれば、TNMを楽に得られます！%n%nレシピを見ると、他のどれよりもはるかに多くの硝酸が必要なことが分かります。アンモニアが最も電力を食うレシピなので、最終的な燃料効率を削るのはこれですが、CBDの作成と使用をためらわせるほどではまったくありません。それだけでなく、TNMの使い道を確認すると、バイオディーゼルを持っていれば、同じように処理できることが分かります。ただし燃料値が低いため、コストは高くなります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALwA.desc=硝酸とエテノンの両方が自動化されれば、TNMを簡単に手に入れることができるようになります！%n%nレシピを見てみると、他のどの成分よりも硝酸をはるかに多く必要とすることがわかります。アンモニアの製造が最も多くのエネルギーを消費する工程であるため、これが最終的な燃料効率を低下させる要因となりますが、CBDの製造や使用をためらうほどのものではありません。それだけでなく、TNMの用途を確認すると、もし手元にバイオディーゼルがあれば、それについても同様の処理が可能であることがわかります。ただし、バイオディーゼルは燃料性能が低いため、コストは高くなります。
 
 # Quest: Cetane-Boosted Diesel
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALwQ.name=セタンブースト・ディーゼル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALwQ.desc=ここまでたどり着いたなら、セタンブースト・ディーゼルが自動で発電機に流れ込むようにする準備ができているはずです。おめでとうございます！%n%nLVで使っていたものを土台にして、石油は今でもHVで最良の電力の選択肢です。作ったこのCBDは、EBFの燃料となり、宇宙に行き、そしてEVが突きつけてくる増大した電力需要、特にクイックな自動化のためにAE2ネットワークを作りたい場合の需要に対応するのに役立ちます。シングルブロックの発電機の効率はこれまでで最低の85%%ですが、今使っている燃料の燃料値は1バケツあたり100万EUで、この時点で作れる他のどの液体と比べても非常に強力です。%n%nEVでお会いしましょう。たどり着いたら幸運を祈ります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALwQ.name=セタン価ブーストディーゼル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALwQ.desc=ここまでたどり着いたなら、セタン価ブーストディーゼルを発電機へ自動的に供給する準備は整ったはずです。おめでとうございます！%n%nLVで使用していたものを基にしてはいますが、HVにおいても石油は依然として最良の電力源です。このCBDは、EBFへの電力供給、宇宙への進出、そしてEVにおける電力需要の増加に対応するのに役立ちます。特に、迅速な自動化のためにAE2ネットワークを構築したい場合には有効です。シングルブロック発電機の効率は85%%と、現時点で最も低い水準ですが、現在使用している燃料は1バケツあたり100万EUの燃料価値があり、現時点で製造可能な他のどの液体燃料と比較しても非常に高効率な液体です。%n%nEVでまたお会いしましょう。幸運を。
 
 # Quest: Superpowered Fuel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALwg.name=超強力な燃料
@@ -8814,7 +8786,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMHw.desc=前の電圧Tierから電力需
 
 # Quest: Pyrolyse Oven
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIA.name=熱分解炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIA.desc=一部の設備は、正しく動かすために拠点内にスペースを本当に必要とします。コークス炉の自動化を終えたときにそう思ったかもしれませんが、このTierには、巨大なマルチブロックであることで速さの需要に応える選択肢もあります。熱分解炉です。%n%n本質的には、元祖GregTechの大規模な木材処理機です。巨大な構造物で、おそらくこれまでに作った他のどのマルチブロックより大きいでしょうが、青銅や鋼のような単純な素材を使います。それらを何スタックもコントローラーに投げつけられるなら、この巨獣を組み立てて、いくつか追加の利点がある発展型コークス炉の代替品を楽しめます。他のどの炉とも違い、これはEUで動くので、与える木材を処理するために電力をここに引き戻す必要があります。%n%n熱分解炉の価値は何でしょう？木炭と一緒に液体を出力し、それを処理して追加の電力や副産物を得られることです。利用可能なすべての選択肢はNEIで確認してください。このマルチブロックは通常いくつかの異なる液体を出力できますが、一度に1つだけで、中の回路によって決まります。この時点で選ぶべきは、木炭から抽出しているのと同じ液体、木タールです。熱分解炉を作ったことで小さな一定のボーナスが得られ、とても良いです。%n%nただし、熱分解炉はEBFと同様にコイルを使い、そのコイルが各レシピにかかる時間に影響します。白銅コイルを使っていると、レシピ時間は実際にはNEIの表示の2倍になります！これでは必要な速度に足りないかもしれないので、ここからどれだけ木炭を得ているか確認しましょう。カンタルコイルはMVで、真空冷却機の代わりにIC2の冷却剤を使って作れます。%n%n窒素を供給して熱分解炉をブーストすることもできます。NEIにそのための別のレシピがあります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIA.desc=一部の設備は、正常に機能させるために拠点内に十分なスペースを必要とします。コークス炉の自動化を完了した際にはそう感じたかもしれませんが、この電圧時代では、巨大なマルチブロックであるだけで速度への要求を満たしてくれる選択肢もあります。それが§7《§r熱分解炉§7／Pyrolyse Oven》§rです。%n%n要するに、これはGregTechオリジナルの大規模原木加工装置です。その構造は巨大で、おそらくこれまでにあなたが作ったどのマルチブロックよりも大きいでしょうが、使用される素材は青銅やスチールといったシンプルなものです。これらの素材を何スタックか投入できれば、このベヒーモスのごとく巨大な装置を組み立てることができ、発展型コークス炉に代わる選択肢として、いくつかの追加メリットを享受できます。他のどの炉とも異なり、この装置の稼動にはEU電力が必要になるため、原木を処理するにはここに電力を引き込む必要があります。%n%n熱分解炉の価値はどこにあるのでしょうか？それは、木炭とともに流体を出力し、それを処理することで追加の電力や副産物を得られる点にあります。NEIを確認すれば、利用可能なすべての選択肢を確認できます。このマルチは通常、いくつかの異なる流体を出力できますが、得られる流体は内部の回路によって決定される1種類のみです。現時点で選ぶべきは§7《§r木タール§7／Wood Tar》§rで、これは木炭から抽出できるのと同じ流体です。熱分解炉を建造しているだけで、常にわずかなボーナスが得られるため、非常に便利です。%n%nただし、熱分解炉はEBFと似た方法でコイルを使用しており、組み込んだコイルによって各レシピの所要時間が左右されます。例えば、キュプロニッケルコイルを使用する場合、レシピの所要時間はNEIに表示されている時間の2倍にもなります！これは用途によっては遅すぎる可能性があるので、ここから得られる木炭の量を必ず確認してください。カンタルコイルはMVで入手可能で、真空冷却機の代わりにIC2の冷却剤を使用できます。%n%nまた、§7《§r窒素§7／Nitrogen》§rを供給することで熱分解炉の性能を高めることもできます。NEIには別のレシピとして表示されています。
 
 # Quest: Large Steel Boiler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIQ.name=スチール製大型ボイラー
@@ -8822,11 +8794,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIQ.desc=その方向に進みたいな�
 
 # Quest: Wood Tar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIg.name=木タール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIg.desc=ベンゼンは木炭から直接抽出できません。得るには、抽出した液体である木タールを処理する必要があります。以前はこれが非常に遅いステップで、プレイヤーはベンゼンラインの他の部分に追いつくために液体抽出機を大量に並べる必要がありましたが、今ではずっと速くなっています。いずれにせよ、ここでLVの機械を使うなら、この次のステップで使う機械1台につき液体抽出機が複数必要です。%n%nLVのレシピなのでMVの機械でオーバークロックできますが、その方法ではEUを少し無駄にします（各レシピのEUコストが2倍になります）。先に進むには、LVの液体抽出機を2台か、MVのものを1台作りましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIg.desc=ベンゼンは木炭から直接抽出することはできません。ベンゼンを得るには、木タールと呼ばれる抽出液を加工する必要があります。以前は、この工程に非常に時間がかかったため、プレイヤーはベンゼン生産ラインの他の工程に遅れをとらないよう、液体抽出機を大量稼働させざるを得ませんでしたが、現在は大幅に高速化されています。とはいえ、この工程にLV機械を使用する場合、その工程で使用する機械1台につき、液体抽出機を1台以上用意する必要があります。%n%nこれはLVのレシピなので、MV機械を使ってオーバークロックすることもできますが、その場合はEUを多少無駄にしてしまいます(EUの消費量が2倍になります)。次に進むには、LVの液体抽出機を2つ、またはMVの液体抽出機を1つクラフトしてください。
 
 # Quest: The Most Powerful Biodiesel 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.name=最も強力なバイオディーゼル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.desc=これまで再生可能なディーゼルを扱ってきたなら、さらにアップグレードしたくなるかもしれません。既存の設備を単に複製する代わりに、テトラニトロメタン（TNM）という特定の添加剤を使って、バイオディーゼルをセタンブースト・ディーゼル（CBD）にアップグレードできます。この燃料は1バケツあたりのEUが3倍で、TNMは少量しか必要ないので、単にバイオディーゼルを増やすより、この燃料にアップグレードした方がコストに見合った効果が得られます。ただし、新しい設備に取りかかる前に、作っている種子油／魚油の量、ひいてはそれらの油になるアイテムの量を増やすことが重要です。%n%n以前と同様、作物、通常の作物／木、または釣りを使えます。作物なら、MVで解放される工業用大型農場のマルチブロック、IC2作物モードに設定したマルチファーム（HVで解放されるウラン電子管が必要ですが、電力と肥料を非常に節約しながら1000以上の作物を自動化します）、またはHVの作物マネージャーを使えます。通常の作物／木なら、同じくHVで解放されるEnderIOの農業ステーションを使いましょう。釣りの場合は新しい道具はなく、魚捕り器を追加するか、その方向に進んでいるなら金魚の作物を使うしかありません。%n%nこのクエストを完了するには、HVの液体抽出機と、工業用大型農場、マルチファーム、農業ステーション、または魚捕り器のいずれかを作りましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.name=最強のバイオディーゼル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.desc=これまで再生可能なディーゼルを扱ってきたなら、さらにアップグレードしたくなるかもしれません。既存の設備をそのまま増やす代わりに、§7《§rテトラニトロメタン§7／Tetranitromethane》§r(TNM)という特定の添加剤を使って、バイオディーゼルを§7《§rセタン価ブーストディーゼル§7／Cetane-Boosted Diesel》§r(CBD)にアップグレードできます。この燃料はバケツあたりのEUが3倍で、TNMも少量で済むので、ただバイオディーゼルを増産するよりも、こちらにアップグレードしたほうがずっとお得です。ただし新しい設備に取りかかる前に、種油や魚油の生産量と、その元になるアイテムの生産量を増やしておくことが大切です。%n%nこれまでと同様に、作物、通常の作物や木、または釣りが使えます。作物には、MVで解放されるマルチブロックの§7《§r工業用大型農場§7／Industrial Farm》§r、IC2の作物モードにした§7《§rマルチファーム§7／Multifarm》§r、またはHVの作物管理機が使えます。マルチファームにはHVで解禁されるウラン238の電子管が必要ですが、電力と肥料をとても節約しながら1000個以上の作物を自動化できます。通常の作物や木には、同じくHVで解放されるEnderIOの§7《§r農業ステーション§7／Farming Station》§rを使いましょう。釣りについては新しい手段はなく、§7《§r補強型魚用かご網§7／Fish Catcher》§rを増やすか、そちらの方面に進んでいるならキンギョソウの作物を使うしかありません。%n%nこのクエストをクリアするには、HVの液体抽出機と、工業用大型農場、マルチファーム、農業ステーション、補強型魚用かご網のいずれかを作ってください。
 
 # Quest: Trees Growing Faster
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMJA.name=木がより速く育つ
@@ -9976,53 +9948,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG4w.desc=さて、コンピューター�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=基本的な電力表示
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=この部分では、アダプターの使い方を学びます。例えばEBFのバッテリーバッファの隣に置き、ケーブルでコンピューターに接続します。%n次に、コンピューター上でluaと入力してLUA環境を開きます。ここでは保存やプログラムの試行を気にせずにいろいろ試せます。%n%n「component.list()」と入力すると、componentの.listのすべてのテーブルが表示されます。探しているのはgt_batterybufferです。%n近くにものが多すぎると表示されないことがあり、コンポーネントのリスト全体を検索する方法は初心者には高度すぎます。%n%nでは、それに変数を割り当てましょう。例えば「a = component.gt_batterybuffer」。これで「a」を呼び出して、batteryBufferがどんなメソッドを持っているか確認できます。%nこの例で使うのは「getBatteryCharge」メソッドです。「a.getBatteryCharge(1)」と入力すると、component内のgt_batterybufferの最初のインベントリスロットからgetBatteryChargeメソッドを呼び出します。%n%n2x2のバッテリーバッファを使っているなら、「for i=1, 4 do print(a.getBatteryCharge(i)) end」のように入力できます。%nほら、これですべてのバッテリーのEUの値が見えます。では、これで何ができるでしょう？%n%n「batteryCharge = 0」という変数を作り、「for i=1, 4 do batteryCharge = batteryCharge + a.getBatteryCharge(i) end」としてみてください。%n%nこれでprint(batteryCharge)で合計の充電量が表示されます。これを使ったプログラムの例がこちらです。%n%nテープドライブを入れて「install」と入力し、指示に従ってCにインストールします。それから編集して、テストして、どう動くか理解しましょう。%n%n今のところはこれくらいでいいでしょう。おめでとうございます！実験して学び、できるだけGoogleで調べるのを忘れずに！%nこのクエストラインは将来また更新されますが、今のところはここが良い区切りだと思います。
 
-# Quest: Online Shopping - Tier 1
+# Quest: Online Shopping?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=オンラインショッピング - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=おお、ビットコインの使い道が！
-
-# Quest: Purchase Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=ネットワークカードを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=ビットコイン6枚でネットワークカードを売ってあげましょう。
-
-# Quest: Purchase Tier 1 Wireless Network Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=Tier 1ワイヤレスネットワークカードを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=ビットコイン12枚でTier 1ワイヤレスネットワークカードを売ってあげましょう。
-
-# Quest: Purchase Tier 1 Memory
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=Tier 1メモリーを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=ビットコイン4枚でTier 1メモリチップ2枚を売ってあげましょう。
-
-# Quest: Purchase Tier 1 Graphics Card
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=Tier 1グラフィックカードを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=ビットコイン4枚でTier 1グラフィックカードを売ってあげましょう。
-
-# Quest: Purchase Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=ケーブルを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=ビットコイン2枚でケーブル16本を売ってあげましょう。
-
-# Quest: Purchase Tier 1 Screen
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=Tier 1スクリーンを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=ビットコイン3枚でTier 1スクリーンを売ってあげましょう。
-
-# Quest: Purchase Tier 1 Hard Drive
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=Tier 1ハードドライブを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=ビットコイン8枚でTier 1ハードドライブを売ってあげましょう。
-
-# Quest: Purchase Floppy Disk
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=フロッピーディスクを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=ビットコイン1枚でフロッピーディスクを売ってあげましょう。
-
-# Quest: Purchase Keyboard
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=キーボードを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=ビットコイン2枚でキーボードを売ってあげましょう。
-
-# Quest: Purchase Tier 1 Microchip
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=Tier 1マイクロチップを購入
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=ビットコイン2枚でTier 1マイクロチップを売ってあげましょう。
-
-# Quest: Coin Conversion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=コインの両替
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=ドージコイン32枚をビットコイン1枚に換えましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=What do I use all of these bitcoins for??%n%nComplete this quest to unlock OpenComputers trades in the Vending Machine. %n%nPut Bitcoins in the machine input to buy parts, or trade 32 Dogecoins for 1 Bitcoin if you run out.
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=ケーブルの迷彩
@@ -10166,8 +10094,8 @@ betterquesting.quest.Ix6qrScZQPGnl3jEm9P2Ag.name=余分なものがある...
 betterquesting.quest.Ix6qrScZQPGnl3jEm9P2Ag.desc=レシピに追加の出力があるのに、クラフトモジュールには出力スロットが1つしかないことがあります。%n%nそこでクラフト副産物抽出アップグレードの出番です。レシピの副産物を割り当てると、このアップグレードによってモジュールが副産物も抽出するようになります。これで出力バッファが詰まらなくなります。
 
 # Quest: Remote requests
-betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.name=遠隔リクエスト
-betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.desc=遠隔でのリクエストはいつも便利とは限りません。リクエストパイプの範囲内にいれば、遠隔注文器が注文を受け、注文器が紐付けられたリクエストパイプに送れます。%n%nエンダーチェストとエンダーポーチがあればかなり便利です...%n%n[note]作者の注記: 残念ながらエンダーチェストとポーチはIVとThaumcraftの後に解放されます...そしてその時点でなぜLPシステムを使う人がいるのか、本当に理解できません...[/note]
+betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.name=離れた場所からの要求
+betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.desc=§7《§r要求パイプ§7／Request Logistics Pipe》§rの前まで行って注文するのは、いつも都合がいいとは限りません。要求パイプの範囲内にいれば、§7《§rリモートオーダー§7／Remote Orderer》§rで注文を受け付け、リモートオーダーに紐付けた要求パイプへ送れます。%n%nエンダーチェストとエンダーポーチがあれば、かなり便利です...%n%n[note]作者のメモ: エンダーチェストとエンダーポーチがIVとThaumcraftの先にあるのは残念です...それに、その段階でなぜLPのシステムを使うのか、正直さっぱりわかりません...[/note]
 
 # Quest: Get Those Machines to Work
 betterquesting.quest.N8isBrjBRNe-3f-IHVymDg.name=機械を働かせよう
@@ -11113,7 +11041,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=§7《§r滑らかなプロポ�
 
 # Quest: Apiarist's Cloth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.name=養蜂用防護服
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.desc=絹質の織布を24枚集めれば、蜂の刺やその他の有害な効果から身を守る養蜂用防護服一式を作れます。装備の各パーツは、Ender IOのダークスチール防具を同じ効果付きにアップグレードするのにも使えます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.desc=絹質の織布を24枚集めれば、蜂の刺やその他の有害な効果から身を守る養蜂用防護服一式を作れます。%n%n装備の各パーツは、モジュラーアーマーやEnder IOのダークスチール防具を同じ効果付きにアップグレードするのにも使えます。
 
 # Quest: A Chest for Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVw.name=養蜂家のチェスト
@@ -11184,8 +11112,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKQ.name=数百万匹の蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKQ.desc=エンドゲームの高速生産が必要なら、§7《§r産業用養蜂箱§7／Industrial Apiary》§r一択です。産業用養蜂箱は壊れないアップグレードを受け付けます。生産アップグレードは最大8個まで重ねられます。環境模倣、花粉回収量増加など、多くの選択肢もあります。%n%n産業用養蜂箱は現在GregTechマシンです。UVまで、最大4Aまで受け付けますが、基本消費電力は37 EU/tだけです。世界加速器はもう使えず、マシンは1種類のみなのでGregTechのオーバークロックもありません。代わりに、§o加速アップグレード§rが新登場し、世界加速器と同様に動作しますがマシンに直接組み込まれます。使う価値は十分あり、速度と消費電力を大幅に上げます。最終Tierは生産性も上げます。%n%nあまり雄蜂のように喋りすぎないでおきましょう。作って自分で確かめてください。
 
 # Quest: Fastest Way to Get There
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.name=そこに到達する最速の方法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.desc=GT++の突然変異誘発フレームを使えば、まばたきするより速くミツバチを最終目的地に到達させられます。作るときはゴムのスーツを着るのを忘れずに！%n%n[note]耐久値が6未満なので、アルベアリーでは効果が出る前に壊れてしまいます。なので125倍までしか到達できませんが、それで十分だと思いませんか？[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.name=最速の到達方法
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.desc=GT++の§7《§r変異誘発の巣枠§7／Mutagenic Frame》§rを使えば、まばたきするより速く蜂を最終目的地へ連れて行けます。作るときはゴムのスーツを着るのを忘れないでください！%n%n[note]耐久値が6未満なので、大型養蜂箱では効果が出る前に壊れてしまいます。そのため125倍までしか上げられませんが、それで十分ですよね？[/note]
 
 # Quest: Upgrading the Alveary
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.name=大型養蜂箱のアップグレード
@@ -11292,8 +11220,8 @@ betterquesting.quest.FLhv4l1HSSmaLiwukzMVSg.name=花粉採取キット
 betterquesting.quest.FLhv4l1HSSmaLiwukzMVSg.desc=花粉を手に入れる簡単な方法で、葉を右クリックするだけです。ただし花粉採取キットは使い捨てなので、いくつか作っておくといいかもしれません。
 
 # Quest: Living It Larvae
-betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.name=幼虫と暮らす
-betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.desc=ミツバチでBinnie's Geneticsを遊ぶには、幼虫が必要で、それを作る唯一の方法はアルベアリーの中の孵化場ブロックです。幼虫を持つことにはちょっとした副次的な特典があります。どの種の雄バチから得られるよりもずっと速いペースで生産されるのです。その余りは遺伝子プールに供給して、追加の未加工DNAにできます。実際の遺伝子改変のために、幼虫をいくらか待機させておくのを忘れずに！%n%nアルベアリーで使うミツバチは、改変するつもりのものにすべきです。すべての特性を上書きするつもりなら何でも構いませんが、おそらく次のどちらかにすべきです:%n%n1. 他のすべてが上書きされる、何らかの新しい種。%n2. 新しい種に切り替えたい、既存のスーパーミツバチ。%n%n幼虫はいずれ培養器で孵化し、挿入した遺伝子の特性に基づいて改変された雄バチになります。
+betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.name=幼虫ライフを満喫
+betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.desc=BinnieのGeneticsで蜂をいじるには§7《§r幼虫§7／Larvae》§rが必要です。幼虫を作る方法は、大型養蜂箱に組み込んだ§7《§r大型養蜂箱用孵化場§7／Hatchery》§rしかありません。幼虫にはちょっとしたおまけもあります: どの種の雄蜂よりも、ずっと速いペースで生産されるのです。余った幼虫は§7《§r遺伝子プール§7／Gene Pool》§rに入れれば、未加工のDNAを余分に得られます。ただし、実際の遺伝子改変に使う幼虫をいくつか取っておくのを忘れずに！%n%n大型養蜂箱で使う蜂は、改変したい蜂にしてください。すべての特性を上書きするつもりなら種類は問いませんが、次のどちらかにしておくのがよいでしょう:%n%n1. 新しい種で、それ以外の特性はすべて上書きするもの。%n2. 手持ちの超優秀な蜂で、種だけ新しいものに切り替えたいもの。%n%n幼虫はいずれ§7《§r培養槽§7／Incubator》§rで孵化し、組み込んだ遺伝子の特性をもとに改変された雄蜂になります。
 
 # Quest: Fluorescent Dye
 betterquesting.quest.TXoGYz4yQZa_Ei-7Xmmt-A.name=蛍光染料
@@ -11489,12 +11417,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.name=奇怪種
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.desc=§7《§r奇怪種§7／Ghastly》§rはガストをスポーンさせるので、十分気を付けてください。得意とするのはガストの涙です。繁殖力は1倍なので、雄蜂はマスターテンプレートの王女蜂と交配してください。蝙蝠種と天上種を交配してみましょう。
 
 # Quest: Smouldering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.name=くすぶる（Smouldering）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.desc=くすぶる雄バチはブレイズをスポーンさせ、特産品としてブレイズロッドを作ります。有害な効果で拠点が破壊されないよう、雄バチをテンプレートの王女と交配させましょう。また、地獄のような温度と通常の湿度という要件が興味深いです。Geneticsの順化装置を使ってミツバチに耐性を持たせるか、他の方法でバイオームを調整しましょう。ネザーで交配する必要があります。Ghastly（亡霊）とHateful（憎悪）から交配します。%n%nただし、ブレイズロッドのドロップを得るには、デフォルトの要件に合ったバイオームに置く必要があります。ごめんなさい。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.name=焦煙種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.desc=§7《§r焦煙種§7／Smouldering》§rの雄蜂はブレイズをスポーンさせ、得意とするのはブレイズロッドです。有害な効果で拠点が壊されないよう、雄蜂はテンプレートの王女蜂と交配してください。また、温度がネザー、湿度が普通という条件も興味深いところです。Geneticsの§7《§r順応機§7／Acclimatiser》§rで蜂に耐性を付けるか、ほかの方法でバイオームを調整しましょう。ネザーで交配する必要があります。奇怪種と憎悪種を交配してみましょう。%n%nただし、ブレイズロッドを落とさせるには、本来の条件に合ったバイオームに置く必要があります。ごめんなさい。
 
 # Quest: Refined
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5Q.name=精製種
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5Q.desc=ああ、ここにありました。このミツバチは文明全体の動力源となってきたことで知られています。アルベアリーや産業用養蜂箱のような最上位のミツバチの巣箱に適切なフレームと一緒に置けば、一部の油井より速く石油を生産できます。さらに、ディーゼル燃料も少量得られます！Oily（油性）とDistilled（蒸留）から交配します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5Q.desc=ああ、ついに来ました。この蜂は文明をまるごと支えてきたことで知られています。大型養蜂箱や§7《§r産業用養蜂箱§7／Industrial Apiary》§rのような最上位の養蜂設備に入れ、適切な巣枠を使えば、ある種の油井よりも速く石油を生産できます。さらに、ディーゼル燃料も少し手に入ります！油質種と蒸留種を交配してみましょう。
 
 # Quest: Distilled
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5g.name=蒸留種
@@ -11710,7 +11638,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkg.desc=紅砒種は資源として有�
 
 # Quest: Zinc
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkw.name=亜鉛種
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkw.desc=亜鉛は真鍮に混ぜると、序盤の優れたアイテムパイプになります。また、これらのミツバチは低確率でガリウムの巣板を生産し、回路やSMD部品を作る必要があるプレイヤーにとって非常に役立ちます。これらのミツバチには亜鉛ブロックが必要です。錫と鉄から交配します。%n%n亜鉛の巣板は遠心分離できません。今度は塩酸を使って化学反応器にかける必要があります。%n%n[note]交配者のメモ:%n%nおそらく他の金属への足がかりとしてこれを交配しただけでしょう。それでも、あのガリウムは侮れません！それを得るには女王が歓喜状態である必要があるので、温度と湿度の帯を正確に合わせる必要があります。歓喜状態でない場合は、養蜂場を指しているときにHUDにその旨が表示されます。デフォルトの帯はNORMAL/NORMALなので、普通の平原／草原のような場所ならおそらく大丈夫です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkw.desc=亜鉛を混ぜて作る真鍮は、序盤の優れたアイテムパイプになります。また、この蜂は低確率で§7《§rガリウムの巣板§7／Gallium Comb》§rも生産します。ガリウムは回路やSMD部品を作る必要があるプレイヤーにとって、とても役に立ちます。この蜂には亜鉛ブロックが必要です。錫鉱種と鉄鉱種を交配してみましょう。%n%n§7《§r亜鉛の巣板§7／Zinc Comb》§rは遠心分離できません。代わりに、塩酸を入れた化学反応器を使う必要があります。%n%n[note]養蜂家のメモ:%n%nこの蜂は、ほかの金属へ進むための足がかりとして交配しただけかもしれません。とはいえ、このガリウムは侮れません！ ガリウムを手に入れるには女王蜂が適正な環境にいる必要があるので、温度と湿度の範囲を正確に合わせなければなりません。養蜂箱に照準を合わせたとき、適正な環境でなければHUDにその旨が表示されます。初期の範囲は温度・湿度ともに普通なので、ありふれた平原や草原のような場所なら、たいてい大丈夫でしょう。[/note]
 
 # Quest: Lead
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIlA.name=鉛鉱種
@@ -11833,12 +11761,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.name=認識種
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItA.desc=§7《§r認識種§7／Aware》§rは、特に説明することのない蜂です。天上種と同調種を交配してみましょう。
 
 # Quest: Spirit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.name=精霊（Spirit）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.desc=精霊のミツバチは魂の巣板を与えてくれる最初のミツバチで、多くの魔法のフレームに使われる魂のこもった蝋（Soulful Wax）に必要です。Aware（覚醒）と、EtherealかAttunedのどちらかから交配します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.name=精神種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItQ.desc=§7《§r精神種§7／Spirit》§rは、最初に§7《§r魂の巣板§7／Soul Comb》§rが手に入る蜂です。魂の巣板は§7《§r魂の蝋§7／Soulful Wax》§rの材料で、魂の蝋は多くの魔法の巣枠に使われます。認識種と、天上種か同調種のどちらかを交配してみましょう。
 
 # Quest: Soul
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.name=魂（Soul）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.desc=魂のミツバチは魂の巣板を作る確率が最も高く、20パーセントです。まあ、Dreaming（夢見る）ミツバチを除けば、ですが。とにかく、Aware（覚醒）とSpirit（精霊）から交配しましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.name=霊魂種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAItg.desc=§7《§r霊魂種§7／Soul》§rは、魂の巣板を作る確率が最も高く、20%%です。まあ、夢見種は別ですが。とにかく、認識種と精神種を交配してみましょう。
 
 # Quest: Chaotic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAItw.name=混沌種
@@ -11853,12 +11781,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.name=魔相種
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.desc=§7《§r魔相種§7／Vis》§rは、パック全体でも最強クラスの蜂へとつながります。蜂の住居から75m以内にオーラ節が必要です。月相が条件を満たしていることも確認してください。天上種と黄泉種を交配してみましょう。%n%n[note]天文学者のメモ:%n%n満ちていく相と欠けていく相は交互の日に訪れます。月の次の相は日の出から始まり、その日一晩中同じ相のままです。前日に準備し、ベッドで眠って翌日を始め、すぐ取り掛かるのがよいでしょう。ところで、Minecraftにも月相があることを今知ったなら、おめでとう!%n%n交配者のメモ:%n%n特定の月相でしか突然変異しないからといって、他の月相では手を付けられないわけではありません。突然変異自体を出すには、はい、正しい月相が必要です。ただし始めるには予備の黄泉種か天上種の王女蜂が要り、それはいつでも準備できます。また、魔相種の特性が雄蜂や王女蜂に現れたら、あとは通常の交配で純系の王女蜂と雄蜂を作るだけです。それもいつでもできます。%n%n月相ばかり気にしがちですが、突然変異を起こすのに夜間である必要はありません。%n%n天上種と黄泉種の組み合わせは厄介です。この蜂用に新しい王女蜂が要るなら、攻撃性がなく天上種の気候に近い純系の王女蜂を使うのがよいでしょう。運が良ければ攻撃性を交配で落とし、灼熱環境なしでも機能する雑種の黄泉種ができたりします。交配した女王蜂が数サイクル優性の黄泉種特性を持つなら、養蜂用防護服が要るでしょう。[/note]
 
 # Quest: Rejuvenating
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.name=活性化（Rejuvenating）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.desc=活性化のミツバチはノードから25m以内で交配する必要があります。最寄りのノードをゆっくり充電します。VisとAttuned（調律）から交配します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.name=回春種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.desc=§7《§r回春種§7／Rejuvenating》§rは、オーラ節から25m以内で交配する必要があります。一番近くのオーラ節をゆっくりと充填します。魔相種と同調種を交配してみましょう。
 
 # Quest: Empowering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.name=強化（Empowering）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=強化のミツバチは近くのノードにランダムにアスペクトを追加し、莫大な力を蓄えられるようにします。交配の最高の確率は満月の間です。Rejuvenating（活性化）とVisから交配します。%n%n[note]ノードの最大サイズは数バージョンの間上限が設けられていましたが、今ではその上限は撤廃されました！GTNHのDiscordに行ってRunakaiを称えてもいいかもしれません。:)[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.name=奮起種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=§7《§r奮起種§7／Empowering》§rは、近くのオーラ節にランダムに相を追加し、莫大な力を蓄えさせます。交配に最も成功しやすいのは満月のときです。回春種と魔相種を交配してみましょう。%n%n[note]オーラ節の最大サイズは、いくつかのバージョンの間は上限が設けられていましたが、今ではその上限が撤廃されました！ GTNHのDiscordでRunakaiを称えてみてはいかがでしょう。:)[/note]
 
 # Quest: Edenic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvA.name=楽園種
@@ -11909,12 +11837,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxw.name=獄魂種 - ウィザー
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxw.desc=ウィザーのミツバチを使うと、ウィザースケルトンの頭蓋骨と少量のネザースターの粉を生み出せます。ネザースターのブロックが必要で、ジ・エンドで交配する必要があります。Withering（衰弱）とDraconic（ドラコニック）から交配します。
 
 # Quest: Withering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.name=衰弱（Withering）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=近づくすべての者に衰弱を与えます。ネザーで交配する必要があります。確率は低くなるので、今こそ突然変異率を上げるフレームを探す時です。Demonic（悪魔）とSpiteful（意地悪）から交配します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.name=衰弱種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=近づく者すべてを衰弱させます。ネザーで交配する必要があります。成功率は低いので、そろそろ突然変異率を上げる巣枠を探すときかもしれません。悪魔種と悪意種を交配してみましょう。
 
 # Quest: Spiteful
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.name=意地悪（Spiteful）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.desc=このミツバチがあなたに向ける純粋な軽蔑には畏敬の念すら覚えます。ネザーで交配する必要があります。適切な防護なしにその周りを歩き回らないでください。そう考えると、笑っているように見えます。Hateful（憎悪）とInfernal（地獄）から交配します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.name=悪意種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.desc=この蜂があなたに向けるむき出しの軽蔑には、畏怖の念すら覚えます。ネザーで交配する必要があります。適切な防護なしにそばを歩き回らないでください。あなたがそんなことを考えただけで、この蜂は笑っているようです。憎悪種と黄泉種を交配してみましょう。
 
 # Quest: Hateful
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyg.name=憎悪種
@@ -11946,15 +11874,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAM4g.desc=イコルの生産に不可欠�
 
 # Quest: Space Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMpg.name=宇宙の種
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMpg.desc=宇宙種は勤勉種と英雄種を交配することで入手できますが、氷点下の環境である必要があります。%n%nこれはあなたにとっては小さな一歩ですが、蜂にとっては大きな飛躍です。%n%n[note]そして、これは宇宙関連の種の始まりでもあります。NEIを確認して、必要な種を見つけ出してください。[/note]%n%n※また、衛星の種などは語源となったものから名前を取っていることが多いです。%n例: フォボス → 敗神 (§o敗§r走を表すギリシャ神話の§o神§r、ポボスから)
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMpg.desc=宇宙種は勤勉種と英雄種を交配すると手に入りますが、温度は極寒である必要があります。%n%nこれはあなたにとっては小さな一歩ですが、蜂にとっては大きな飛躍です。%n%n[note]これは宇宙関連の多くの蜂の出発点です。NEIを確認して、何を目指せるか見てみてください。[/note]%n%n※また、衛星の種などは語源となったものから名前を取っていることが多いです。%n例: フォボス → 敗神 (§o敗§r走を表すギリシャ神話の§o神§r、ポボスから)
 
 # Quest: Energium
 betterquesting.quest.B0XRo_S1RveAsKZSXms9vg.name=エネルジウム種
 betterquesting.quest.B0XRo_S1RveAsKZSXms9vg.desc=ルビーの粉とレッドストーンの粉を混ぜてエネルジウムの粉を作るのに飽きましたか？§7《§rエネルジウム種§7／Energium》§rなら、それを直接手に入れられます。便利でしょう？交配するには、ネザーのBoneyardの中で、巣の下にIC2過熱冷却材を置く必要があります。%n%n親種とは違い、この蜂は拠点を焼きません。ただし、養蜂用防護服を着ていないと、あなたに火をつけます！
 
 # Quest: Attuned
-betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.name=調律（Attuned）
-betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=いよいよMagic Beesに入ります。その平凡な（mundane）ミツバチの種の1つが調律（Attuned）の種です。これらはオーバーワールドで見つかる深層の蜂巣（Deep Hive）からすくい取ります。これらの巣は見つけるのが大変なので、王女と雄バチを手に入れるまでは、コインで巣を買うだけにすることを検討すべきです。ただし、本物のマゾヒストかコンプリート主義のガチ勢なら、出現場所についての情報をどうぞ:%n%n* Y=1からY=25まで%n* 石の中で、5面が囲まれている。バニラの石だけではありません。%n* 以下のタグを1つ以上持つバイオーム:%n   * MOUNTAINS: 実際の山はカウントされないことがあります。重要なのはバイオームの種類です。%n      * 例: 渓谷（Canyon）。%n   * HILLS: これも実際の丘はカウントされません。%n      * 例: 雪の針葉樹林（Snowy Coniferous Forest）。%n   * MAGICAL: 他とは違い、何かしら幻想的な面があります。%n      * 例: 魔法の森は明らかですが、桜の林（Cherry Blossom Grove）もカウントされます。%n* 小さなレッドストーンの鉱脈に囲まれている。これはしばしば周りの空いた空間を埋めています。%n%nまた、他のバイオームにもなぜか何でもありな感じで現れることがあります。うちの養蜂のインターンは緑豊かな砂漠（Lush Desert）で深層の蜂巣を見つけました:%n%nLush Desert [HOT, DRY, SAVANNA, LUSH, SANDY]%n%nNEIのオプションボタン（レンチ）、次にToolsボタン、次にData Dumpsボタン、最後にbiomesカテゴリーのDumpボタンをクリックすると、NEIでバイオームのデータを書き出せます。これでModpackのルートフォルダーに「dumps」ディレクトリが作られ、その中にbiome.csvが入ります。HILLS、MOUNTAINS、MAGICALのタグを持つリスト上のバイオームなら、深層の蜂巣が生成される可能性があります。これらのバイオームをNature's Compassに入れて、近くにあるか確認できます。%n%nプロスペクタースキャナーは、これらの小さな鉱石のポケット（痕跡、小さなサンプル）を拾います。表示付きの終盤のものがあれば、いくつかの赤いピクセルとして表示されます。大きいものはおそらくただの通常の鉱脈です。鉱石探知の杖は地表からではうまく機能しません。溶岩の脈やトンネルを追うと役立ちます。レッドストーンで満たされた鉱脈は、どちらのツールも飽和させてしまいます。%n%nもちろん、巣を買うだけなのが楽な方法です。%n%n[note]養蜂家のメモ:%n%nひどく運が悪くて非純血の王女になってしまったら、そこから雄バチをたくさん得て、その後で別の純血の王女を変換しましょう。ただし、基本の王女を使うと、ミツバチは一般（Common）の種になろうとします。選択肢は2つあります:%n%n1. アルベアリー安定化装置付きのアルベアリーを使って突然変異を防ぐ。%n2. 始める前に、調律の種の交配の可能性と一致しない王女を作る。[/note]
+betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.name=同調種
+betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=いよいよMagic Beesの蜂に入ります。その野生の蜂の一つが§7《§r同調種§7／Attuned》§rです。この蜂は、オーバーワールドで見つかる§7《§r深層の蜂巣§7／Deep Hive》§rから採取します。この蜂巣は探すのがとても大変なので、王女蜂と雄蜂が手に入るまでは、コインで蜂巣を買ってしまうことも考えてみてください。それでも探したいという筋金入りのマゾヒストや、コンプリートにこだわる頑張り屋さんのために、出現場所の情報を載せておきます:%n%n* Y=1からY=25まで%n* 石の中で、5面を囲まれていること。バニラの石に限りません。%n* 次のタグを1つ以上持つバイオーム:%n   * MOUNTAINS: 実際の山は含まれないことがあります。重要なのはバイオームの種類です。%n      * 例: Canyon。%n   * HILLS: こちらも、実際の丘は数に入りません。%n      * 例: Snowy Coniferous Forest。%n   * MAGICAL: ほかと違い、こちらは実際に幻想的な雰囲気があります。%n      * 例: Magical Forestは言うまでもなく、Cherry Blossom Groveも該当します。%n* 周りを小さなレッドストーンの鉱脈に囲まれていること。この鉱脈が周囲の空間を埋めていることがよくあります。%n%nほかのバイオームにも、なぜかひょっこり現れることがあります。うちの養蜂インターンは、Lush Desertで深層の蜂巣を見つけました:%n%nLush Desert [HOT, DRY, SAVANNA, LUSH, SANDY]%n%nバイオームデータはNEIから出力できます。"NEI設定"ボタン(レンチ)からツール、データの出力と進み、バイオームカテゴリの出力ボタンを押します。Modpackのルートフォルダに"dumps"ディレクトリが作られ、中にbiome.csvがあります。HILLS、MOUNTAINS、MAGICALのいずれかのタグを持つバイオームなら、どれでも深層の蜂巣が生成されます。それらのバイオームを大自然のコンパスに入れて、近くにあるか確認できます。%n%n地質解析スキャナーは、この蜂巣の周りにある小さな鉱石だまり(痕跡や小さなサンプル)を検出します。ディスプレイ付きのエンドゲーム向けのものなら、赤いピクセルが数個表示されるでしょう。それより大きいものは、おそらくただの普通の鉱脈です。ダウジングロッドは、地表からではあまり役に立ちません。溶岩の筋や洞窟をたどると見つけやすくなります。レッドストーンで埋まった鉱脈があると、どちらの道具も反応で埋め尽くされます。%n%nもちろん、蜂巣を買ってしまうのが一番楽な方法です。%n%n[note]養蜂家のメモ:%n%n運悪く遺伝子汚染個体の王女蜂を引いてしまったら、そこから雄蜂をたくさん取り、あとで別の純系個体の王女蜂を変換してください。ただし、基本種の王女蜂を使うと、蜂は平凡種に変わろうとします。選択肢は2つです:%n%n1. 大型養蜂箱用安定化装置を付けた大型養蜂箱を使い、突然変異を防ぐ。%n2. 始める前に、同調種との交配で突然変異が起きない種の王女蜂を用意しておく。[/note]
 
 # Quest: Uranus
 betterquesting.quest.L38n8nAGSHGtZuBgrrf1mg.name=天王星
@@ -11981,8 +11909,8 @@ betterquesting.quest.S8uP6eAqQ0Wc8ouKTvq2Hg.name=インフィニティ
 betterquesting.quest.S8uP6eAqQ0Wc8ouKTvq2Hg.desc=このミツバチを使うと、DTPFで溶融インフィニティを生産できます！%n%n[note]道路を走るインフィニティ（Infiniti）より速い！[/note]
 
 # Quest: Infernal
-betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.name=地獄（Infernal）
-betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=地獄のミツバチは平凡な（mundane）ミツバチです。巣から入手でき、祖先はいません。%n%n地獄の巣はネザーにあり、ネザークォーツに囲まれています。鉱石のチャンクにある大きなネザークォーツの塊は避けましょう。代わりに、ネザークォーツの小さなポケットを探します。ガストがはびこる開けた場所なら、どこでもそれが少し見えます。あるいは、トンネルを掘り進んでいれば、必然的にこうした小さなポケットにぶつかります。%n%nゾンビピグリンは、あなたが彼らのクォーツをかじっているのを見つけると怒るので、クォーツの周りのネザーラックを崩して、巣を囲めるような固い塊かどうかを確認するだけにしましょう。そうなら、採掘ハンマーを1～2回振るだけで地獄の巣が見つかる可能性が高いです。%n%nこれらの巣を手に入れる別の方法もあります。§oコインで買うのです！チャリーン！%n§o§r%n平凡なミツバチにしては、その溶融巣板は良いものです。遠心分離すると耐火蝋になり、耐火木材や耐火カプセルに使えます。%n%n[warn]地獄のミツバチには攻撃的な特性があるので、縄張りの中にいるとエンティティ、つまりあなたにダメージを与えます。扱い始める前に養蜂家のスーツを用意しましょう。あるいは、孤立した場所に設置すれば、ただ全速力で走ればいいだけです。ちなみに、これはすべての種類の攻撃的なミツバチで続けられる方法ではありません。[/warn]%n%n[note]交配者のメモ: 暑い／乾燥した気候を見つけられれば、これらのミツバチをオーバーワールドで動かせます。迷ったら、養蜂場を置いて、GUIの右上にどんな気候だと表示されているか見てみましょう。ミツバチが歓喜状態でなくても、交配用の雄バチは得られます。そうすれば、交配中に気難しい女王でサイクルを回すためにネザーと行ったり来たりする必要がありません。%n%nネザーウォートを使って機嫌を保ち、ソウルサンドも忘れずに！%n%n他の平凡なミツバチと交配して一般（Common）や栽培（Cultivated）のミツバチなどにはならないので、雄バチがあれば別の平凡な王女を地獄の王女に変換できます。ただし注意してください。例えば北極（Arctic）の王女でこれを試すと、灼熱／乾燥の気候が必要なのに受粉には雪も必要な地獄の王女になってしまうかもしれません。[/note]
+betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.name=黄泉種
+betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=§7《§r黄泉種§7／Infernal》§rは野生の蜂です。蜂巣から手に入り、祖先となる種はいません。%n%n§7《§r黄泉の蜂巣§7／Infernal Hive》§rはネザーにあり、ネザークォーツに囲まれています。鉱脈チャンクにある大きなネザークォーツの塊は避けてください。代わりに、ネザークォーツの小さな鉱石だまりを探しましょう。ガストがうようよいる開けた場所なら、どこでもぽつぽつと見えるはずです。あるいは、トンネルを掘り進んでいれば、いずれこうした小さな鉱石だまりにぶつかります。%n%nゾンビピッグマンは、自分たちのクォーツをかじっているところを見つけると怒ります。クォーツの周りのネザーラックだけを崩して、蜂巣を囲めるほど詰まった塊かどうかを確かめるとよいでしょう。そうなら、ハンマーを1、2回振るだけで、おそらく黄泉の蜂巣にたどり着けます。%n%nこの蜂巣を手に入れる方法はもう一つあります: §oコインで買えばいいのです！チャリーン！%n§o§r%n黄泉種の溶けた巣板は、野生の蜂としては優秀です。遠心分離すると耐熱性の蜜蝋になり、耐火性の木材や耐熱性カプセルに使えます。%n%n[warn]黄泉種は「攻撃的」の特性を持つので、活動範囲内にいるエンティティ、つまりあなたにダメージを与えます。扱い始める前に養蜂用防護服を用意しましょう。あるいは、離れた場所に設置するなら、全力で走って逃げるという手もあります。ちなみに、この手はどの攻撃的な蜂にも通用するわけではありません。[/warn]%n%n[note]養蜂家のメモ: 熱暑で乾燥地の気候を見つけられれば、この蜂はオーバーワールドでも飼えます。迷ったら養蜂箱を置き、GUIの右上に表示される気候を見てください。蜂が適正な環境になくても、交配用の雄蜂は取れます。そうすれば、交配中に気難しい女王蜂のために、ネザーを行ったり来たりしなくて済みます。%n%nネザーウォートで機嫌よくさせて、ソウルサンドも忘れずに！%n%n黄泉種はほかの野生の蜂と交配しても、平凡種や洗練種などにはなりません。なので、雄蜂があれば、ほかの野生の蜂の王女蜂を黄泉種の王女蜂に変換できます。ただし、少し注意が必要です。たとえば寒冷地の蜂の王女蜂でこれを試すと、灼熱で乾燥地の気候が必要なのに、受粉には雪も必要な黄泉種の王女蜂ができてしまうかもしれません。[/note]
 
 # Quest: Trinium
 betterquesting.quest.V3flGsmJS0KdoLi63cw0lw.name=トリニウム
@@ -12021,8 +11949,8 @@ betterquesting.quest.csd4ls5qRbSctFw65k9juw.name=バーナードF
 betterquesting.quest.csd4ls5qRbSctFw65k9juw.desc=バーナードF - Press F（で敬意を）
 
 # Quest: Gold
-betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.name=金
-betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=金を手に入れる方法は山ほどありますが、熱心な養蜂家のためにもう1つどうぞ。この交配チェーンはいずれサナリウムに到達できるようにしてくれます。金のブロックと暑い温度のバイオームが必要です。銅と鉛から交配します。
+betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.name=金鉱種
+betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=金を手に入れる方法はいくらでもありますが、養蜂に打ち込む人のためにもう一つ紹介しましょう。この交配の系統を進めると、いずれサナリウムにたどり着きます。金鉱種は銅鉱種と鉛鉱種を交配することで入手できますが、巣の下に金ブロックを設置し、温度が熱暑のバイオームで交配する必要があります。
 
 # Quest: Pluto
 betterquesting.quest.m6IZ4sQnQrekZK6pkb5dOg.name=冥王星
@@ -12087,7 +12015,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLQ.desc=少し探索すると、上に�
 
 # Quest: Welcome to the End!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.name=ジ・エンドへようこそ！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=ジ・エンドへようこそ！そしてもっと重要なのは、Hardcore Ender Expansionへようこそ。%n%nすでにエンダードラゴンと戦ったなら、戦い自体が通常よりはるかに手ごわかったことに気づいたでしょう。島の大部分が破壊されているかもしれませんが、心配無用です。鉱石やエンドストーンを集められるエンドの塊はたくさんあります。%n%nまず、HEEのほとんどで重要な触媒となるエンドパウダーを集めたいところです。何らかの飛行手段も強く推奨します。%n%nヒント: Pキー（割り当てを変えていなければ）を押すと、HEE関連の情報のキーリストが表示されます。目を通すと、ページを解放するには知識が必要だと分かるでしょう。ブロックやアイテム、特定のものを見ることでも知識が得られます。知識のメモを消費しても知識ポイントが得られます。手始めにいくつかどうぞ。幸運を祈ります！%n%n望むなら、伝承を求めて冒険家の日誌を探すこともできます。%n%n[note]追伸: Shiftを押しながらバニラの剣で卵を叩くとドロップします。[/note]%n%n[warn]ジ・エンドには見えない雨が降ります。採掘機を覆ってから、Discordで文句を言ってください。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=Welcome to the End! And more importantly, Hardcore Ender Expansion.%n%nIf you've already fought the Ender Dragon, you'll have noticed that the fight itself was challenging, far more than usual. Though much of the island may be destroyed, have no worry, there are plenty of End blobs out there for you to gather ore or endstone from.%n%nFirst, you will want to gather some End Powder, a key catalyst for most of HEE. Any means of flight is also highly recommended.%n%nHint: Press the P key (unless you rebound it) for a key list of information about HEE related stuff. Once you've looked through it you'll realize you need knowledge in order to unlock pages. Looking at blocks or items or certain things will also grant you knowledge. Consuming Knowledge Notes will also grant you knowledge points. Here are some for you to get started on. Good luck!%n%nYou can also search for the Adventurer's Diary for some lore if you want.%n%n[note]PS: Hold shift and whack the egg with a vanilla sword to get it to drop.[/note]
 
 # Quest: Dragon Essence Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLw.name=ドラゴンエッセンスの祭壇
@@ -12236,15 +12164,15 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFg.desc=魔法この先にある。
 
 # Quest: The Choice: Ordo
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-A.name=選択: Ordo
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-A.desc=クラスター6つと引き換えに、このノードを差し上げましょう。お役に立ちますように。あ、他のノードの近くに置きすぎないでください。Visを吸い取り始めるかもしれません...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-A.desc=6つの結晶株と引き換えに、このオーラ節をお渡しします。お役に立てれば幸いです。あ、他のオーラ節のすぐ近くに置かないでくださいね。Visが吸い取られ始めてしまうかもしれませんから...
 
 # Quest: The Choice: Aqua
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.name=選択: Aqua
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.desc=クラスター6つと引き換えに、このノードを差し上げましょう。お役に立ちますように。あ、他のノードの近くに置きすぎないでください。Visを吸い取り始めるかもしれません...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.desc=6つの結晶株と引き換えに、このオーラ節をお渡しします。お役に立てれば幸いです。あ、他のオーラ節のすぐ近くに置かないでくださいね。Visが吸い取られ始めてしまうかもしれませんから...
 
 # Quest: The Choice: Aer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-g.name=選択: Aer
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-g.desc=クラスター6つと引き換えに、このノードを差し上げましょう。お役に立ちますように。あ、他のノードの近くに置きすぎないでください。Visを吸い取り始めるかもしれません...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-g.desc=6つの結晶株と引き換えに、このオーラ節をお渡しします。お役に立てれば幸いです。あ、他のオーラ節のすぐ近くに置かないでくださいね。Visが吸い取られ始めてしまうかもしれませんから...
 
 # Quest: Not Just For Decoration
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-w.name=装飾用、だけじゃない
@@ -12328,23 +12256,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=魔導師は往々にして、�
 
 # Quest: The Choice: Ignis
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.name=選択: Ignis
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.desc=クラスター6つと引き換えに、このノードを差し上げましょう。お役に立ちますように。あ、他のノードの近くに置きすぎないでください。Visを吸い取り始めるかもしれません...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9A.desc=6つの結晶株と引き換えに、このオーラ節をお渡しします。お役に立てれば幸いです。あ、他のオーラ節のすぐ近くに置かないでくださいね。Visが吸い取られ始めてしまうかもしれませんから...
 
 # Quest: The Choice...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.name=選択...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=そろそろ、Visを得るためのオーラノードの場所をいくつか（あるいはたくさん）集めているはずです。また、ordoやignisなど、特定のアスペクトが不足していることにも気づいたかもしれません。さて、良い知らせです。クリスタルクラスターと引き換えに、私の古いノードの1つを差し上げましょう。どれも色あせていますが、それでも役に立つはずです。選べるのは1つだけなので、決める前によく考えてください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9Q.desc=今頃、Visを獲得できるオーラ節の場所をいくつか(あるいはたくさん)見つけているはずです。また、OrdoやIgnisといった特定の相が不足していることに気づいたかもしれません。さて、朗報です。結晶株をいくつか渡していただければ、私の古いオーラ節を1つ差し上げます。どれも幽々としてはいますが、それでも役に立つはずです。選べるのは1つだけなので、決める前によく考えてください。
 
 # Quest: The Choice: Terra
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.name=選択: Terra
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.desc=クラスター6つと引き換えに、このノードを差し上げましょう。お役に立ちますように。あ、他のノードの近くに置きすぎないでください。Visを吸い取り始めるかもしれません...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9g.desc=6つの結晶株と引き換えに、このオーラ節をお渡しします。お役に立てれば幸いです。あ、他のオーラ節のすぐ近くに置かないでくださいね。Visが吸い取られ始めてしまうかもしれませんから...
 
 # Quest: The Choice: Perditio
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.name=選択: Perditio
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=クラスター6つと引き換えに、このノードを差し上げましょう。お役に立ちますように。あ、他のノードの近くに置きすぎないでください。Visを吸い取り始めるかもしれません...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=6つの結晶株と引き換えに、このオーラ節をお渡しします。お役に立てれば幸いです。あ、他のオーラ節のすぐ近くに置かないでくださいね。Visが吸い取られ始めてしまうかもしれませんから...
 
 # Quest: This is the End...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.name=これで終わり...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.desc=...あなたの見習い期間は。6つの原初のアスペクトをすべて極め、エッセンシアとVisの弱い注入と強い注入を極め、熟練者のワンドもすでに作りました。しかし警告しておきます、若き者よ。先へ進むほど、闇と悪があなたを禁じられた魔術の道へと誘うでしょう。私は見てきました...天候の変化、ランダムなテレポート、さらにはウィザーが誰かのすぐ隣で私たちの宇宙に引き裂くように入ってくるのを。気を付けてください、友よ...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.name=これでおしまい...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.desc=...あなたの見習い期間のことです。%n%nあなたは6種の根源相すべてについて熟達し、エッセンシアとVisの注入について熟達し、ひとつの到達点といえる杖を作った。だが、若き者よ、気をつけなさい。この先では、より暗く、邪悪な意志が、禁じられた魔法の道へとあなたを誘惑してくるだろう。天気の変化、ランダムなテレポート、そして誰かのすぐそばで、我々の世界へと侵入してきているウィザー...様々な末路を見てきた。気をつけなさい、我が友よ...
 
 # Quest: Turning Liquids Into Essentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.name=液体をエッセンシアに
@@ -12368,19 +12296,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAQ.desc=PETAの活動家を喜ばせつ
 
 # Quest: Infinite... Lava?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.name=無限の...溶岩？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=まあ、ignisのセンチVisが少し必要ですが、でも、タダです。あと、高いです。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=IgnisのセンチVisが必要ではありますが...ほら、無料ですよ。お高くつきますけどね。
 
 # Quest: Infinite Water!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.name=無限の水！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=苦闘は終わりました。ついに無限の水を得る方法を発見しました。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=苦闘は終わりです。ついに、無限に水を手に入れる方法を見つけたのです。
 
 # Quest: Improved Armor: Samurai Style
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.name=改良された防具: 侍スタイル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.desc=まともな防具を手に入れる時です。これがあれば、あの地獄のモンスターたちも今ほど厄介ではなくなります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.name=改良型防具: サムライスタイル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.desc=まともな防具を入手するときです。これがあれば、インファーナルモンスターの攻撃も今までほど痛くはなくなるでしょう。
 
 # Quest: A New Way to "Farm" Resources
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.name=資源を「育てる」新しい方法
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.desc=通常の植物は主に食料を作るのに使われますが、これらの魔法の植物（Thaumic Basesの提供）は、昔ながらの良い資源を育ててくれます！%n%n具体的には、レドロン（レッドストーン用）、メタリート（鉄用）、ルクライト（金用）、ラズリア（ラピスラズリ用）を作れます。%n%n伝説の「虹色サボテン」もあり、さまざまな色で建築するのが好きな人の助けになるはずです...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.name=資源を「栽培」する新しい方法
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.desc=普通の植物はほとんどが食料を作るのに使われますが、これらの魔法の植物(Thaumic Basesの提供です)からは、昔ながらの資源が育ちます！%n%n具体的には、§7《§rレッドロン§7／Redlon》§r(レッドストーン用)、§7《§rメタリート§7／Metalleat》§r(鉄用)、§7《§rルクリット§7／Lucrite》§r(金用)、§7《§rラズリア§7／Lazullia》§r(ラピスラズリ用)を作れるようになります。%n%n伝説の「§7《§rニジイロサボテン§7／Rainbow Cacti》§r」もあり、いろいろな色で建築するのが好きな人の役に立つはずです...
 
 # Quest: Lead, Galena, Silver and Cryolite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACYg.name=鉛、方鉛鉱、銀、そして氷晶石
@@ -12395,12 +12323,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=鉄留めのグレートウッ�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.desc=金留めのグレートウッドの杖を作るには30Vis必要ですが、あなたの古い杖の上限は25です。ですから、まずは50Visを保持可能な鉄または銅留めのグレートウッドの杖を作製し、次のクエストで金留めのグレートウッドの杖を作りましょう。%n%n§3NEIの'U'コマンドで石突・杖身・ボス素材を確認し、GT:NH仕様の正確な杖のレシピを見つけましょう。
 
 # Quest: Gold-Banded Greatwood Scepter
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.name=金帯のグレートウッドの笏
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.desc=笏（セプター）は、ワンドの芯、原初のお守り、ワンドのキャップ3つ、黄昏の森のモンスターのドロップ、そしていくつかのネジから作ります。どんな種類の芯やキャップでも使えますが、キャップは互いに一致している必要があります。笏はフォーカスを保持できませんが、同じ芯のワンドの150パーセントのVisを保持し、キャップや使用者が身に付けた装備による割引に加えて、コストをさらに10パーセント割り引きます。%n%nあらゆるクラフトのニーズと、さらに先へ進むのに最適です！%n%n[note]笏を作るのに十分なVisの容量を得る方法はいくつかあります。まだ作れない場合は、まず融合（Fusion）に取り組んで、より良い割引の付いたブーツを作ってみてはどうでしょう。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.name=金留めのグレートウッドの錫杖
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.desc=錫杖は杖身、根源の魔除け、石突3個、黄昏の森のモブドロップ、スクリューでクラフトできます。どんな杖身や石突を使ってもいいですが、石突の種類は統一しなければいけません。錫杖には杖星を取り付けることができませんが、同じ杖身の普通の杖と比べて150%%のVis容量を誇ります。また、石突や装備によるVis消費軽減率に追加で10%%の軽減が乗ります。%n%nこの杖はクラフトやこの先の攻略進行に理想的といえます！%n%n[note]錫杖をクラフトするのに必要なVis容量を確保する方法はいくつかあります。まだ作れないようであれば、まずは注入の儀式をセットアップして、より軽減率の高いブーツを作るといいかもしれません。[/note]
 
 # Quest: Primal Charm
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=原初のお守り
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=新しいVis 50のワンドで、最大75のVisを保持する笏を作れるようになりました。%nまず、作るのにVis 50がかかる原初のお守りがいくつか必要です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=根源の魔除け
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=50 Vis貯蔵可能な新しい杖で、75 Vis貯蔵可能な§7《§r錫杖§7／Scepter》§rを作れます。%nまずは、クラフトに50 Vis要求される§7《§r根源の魔除け§7／Primal Charm》§rが必要になります。
 
 # Quest: Magic Feather
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAELg.name=魔法の羽根
@@ -12419,20 +12347,20 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.name=エンチャントテーブル 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAETA.desc=遂にやりましたね！%n%n50のVisを保持できる §7《§r杖§7／Wand》§r を手に入れれば、バニラのエンチャントテーブルを自作できるようになります。%n%n§9詳細な情報や作成方法については、 §7《§9ソーモノミコン§7／Thaumonomicon》§9 の §7《§9新地平術§7／New Horizons》§9 タブを参照してください。
 
 # Quest: Division Sigil
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.name=分割の印章
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.desc=チェストで印章を見つけましたか？ウィザーから手に入れましたか？それを起動する儀式について聞いたことがあるでしょう。%n%nエンチャント台、レッドストーンダスト8個、武器、そして生贄にしたい動物が必要です。金の投げ縄で捕まえて持っておくのが最も簡単な方法です。まだ完了していないなら、LVの金の投げ縄のクエストを確認してください。%n%n草原にエンチャント台を置き、周りをレッドストーンダストで囲みます。真夜中に、動物を台の上か近くに置いて倒します。印章でエンチャント台を右クリックすると、もう時間かどうか確認できます。もちろん印章も身に付けている必要があります。%n%n注意してください！あなたの行動には結果が伴います。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.name=除算のシジル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETQ.desc=チェストから§7《§r除算のシジル§7／Division Sigil》§rを見つけましたか？もしくはウィザーから入手しましたか？では、これを活性化する儀式のことは聞きましたか？%n%n儀式にはエンチャントテーブル、レッドストーン8個、武器、生贄となる動物が必要になります。動物については§7《§r金の投げ縄§7／Golden Lasso》§rを使って捕まえるのが最も簡単な方法でしょう。まだお持ちでなければ、LV項目にある金の投げ縄についてのクエストを確認してください。%n%n儀式をするにはまず、草原にエンチャントテーブルを設置し、周囲にレッドストーンを配置します。真夜中になったらエンチャントテーブルの近くで動物を放し、殺します。シジルを手に持ってエンチャントテーブルを右クリックすると、時間がきたかどうかを確認できます。また当然のことではありますが、シジルは手に持っている必要があります。%n%n気をつけてください！あなたの行動にはそれに伴った結果がついてきます。
 
 # Quest: Cursed Earth
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.name=呪われた土
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=呪われた土の上にスポーンする強化されたモンスターを倒すか、寝て消滅させることができます。シルクタッチのエンチャント付きのシャベルを使って呪われた土のブロックを掘り出しましょう。これらのブロックでMobスポナーを作ったり、バニラのスポナーの下に置いて、近くにいなくても動かしたりできます。%n%nネザーで呪われた土を使ってMobスポナーを組むと、設計が悪いと大きなTPSの問題を引き起こすことがあります。%n%n呪われた土がネザーのものに接していないことを確認してください。例えば大理石の上に置けますが、その大理石はネザーのもの（ネザーラック、レンガなど）に触れてはならず、空中に浮いている必要があります。また、呪われた土は最大1チャンクに限定し、壁を含めてチャンクの端から2ブロックの余白を設けましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.name=呪われた土壌
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAETw.desc=§7《§r呪われた土壌§7／Cursed Earth》§rにスポーンするパワーアップしたモンスターは殺してもいいですし、寝てデスポーンさせても構いません。シルクタッチのエンチャントがついたシャベルで呪われた土壌を回収しましょう。このブロックは湧き場を作ったり、バニラスポナーの下に配置して自分がいないときでもスポナーが動作し続けるようにしたりできます。%n%nネザーで呪われた土壌を使って湧き場を作った場合、うまく構築できていないとTPSへ多大な影響を及ぼす可能性があります。%n%n呪われた土壌がネザーのオブジェクトに接していないことを確認してください。例えば、大理石の上に設置することは可能ですが、その大理石はネザーのオブジェクト(ネザーラック、ネザーレンガなど)に接触してはならず、空中に浮いている必要があります。また、呪われた土壌は最大1チャンクまでとし、チャンクの端からは壁を含めて2ブロックの余裕を持たせてください。
 
 # Quest: Silky Jewel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.name=シルキージュエル
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.desc=§7《§rシルキージュエル§7／Silky Jewel》§r は Tinkers' Construct の改造用アイテムです。%n同Modのツールに付与することで §7《§rシルキー§7／Silky》§r の改造を施せます。%nこれはシルクタッチのエンチャントのように動作し、通常回収できないブロックを回収できるようになります。%n%nGT鉱石をブロックのまま回収できるようになります。%n%n草ブロックや §7《§r呪われた土壌§7／Cursed Earth》§r を回収するのにも便利です。%n%n§9詳細な情報や作成方法については、 §7《§9ソーモノミコン§7／Thaumonomicon》§9 の §7《§9新地平術§7／New Horizons》§9 タブを参照してください。%n%n§7《§9エンチャントテーブル§7／Enchantment Table》§9 の研究が前提です。
 
 # Quest: Blub Blub Blub.....
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.name=ブクブクブク.....
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=醸造台は、暗視、治癒、採掘速度上昇、跳躍などのさまざまなポーションを醸造するのに本当に重要です。毒のポーションやスプラッシュポーションも作れます。醸造機を作るのにも必要になります。%n%n基本のワンドで、ついに作れるようになりました。レシピはソーモノミコンのGTNHのページにあります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.name=ぶくぶくぶく.....
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=醸造台は、暗視、治癒、採掘速度上昇、跳躍などのさまざまなポーションを醸造するのにとても重要です。毒のポーションやスプラッシュポーションも作れます。§7《§r醸造機§7／Brewery》§rを作るのにも必要です。%n%n初歩的な杖があれば、ようやく醸造台を作れます。レシピは§7《§rソーモノミコン§7／Thaumonomicon》§rの§7《§r新地平術§7／New Horizons》§rタブにあります。
 
 # Quest: Ironwood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhg.name=魔法の金属 - 樹鉄
@@ -12487,8 +12415,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLg.name=棒が足りない？
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLg.desc=§7《§r黄昏の森§7／Twilight Forest》§r に数分以上滞在すればすぐに、 §7《§r林冠木§7／Canopy Tree》§r の群生地を発見できるはずです。そこら中にありますからね。%n%nこれらの巨大な気は、 §7《§rコークス炉§7／Coke Oven》§r で木炭を大量生産するための原木の供給源として優秀です。%nまた、成長時に §7《§r根§7／Roots》§r を生み出し、ここから大量の棒を採取することもできます。%n%n[warn]林冠木は成長時、周辺のブロックを'押し退けて'生成されることがあります。これはつまり、あなたの拠点の外壁やチェストが"食べられる"可能性を秘めているという意味です。植付場所は十分に吟味するよう、注意してください。%n%nあるいは、この性質を悪用して、本来行けるはずの無いどこかの"天井裏"へ不法侵入するという手もあります。[/warn]%n%n[note]まだご存知でない場合、 §7《§r雨林のオーク§7／Rainforest Oak》§r や §7《§r盆栽§7／Bonsai》§r もまた、最適な原木の供給源になり得ます。[/note]
 
 # Quest: 3 Plus 4, Carry the 2...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.name=3足す4、2繰り上がって...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.desc=注入を行うときは、安定性がどれくらいかを知っておくといつも役立ちます。秘術のそろばん（Arcane Abacus）は、注入祭壇がどれだけ安定しているか、そして存在する非対称性を一目で教えてくれます。%n%n今のところは、いくつかの種類の一般的な注入安定化ブロックと引き換えに1つ手に入れられます。ただし、交換が必要になったら回路がいくつかかかります！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.name=3たす4、2を繰り上げて...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.desc=注入の儀式を行う際は、安定状態まであとどれくらいか把握しておくのが重要です。§7《§r神秘の算盤§7／Arcane Abacus》§rは、祭壇の安定度、非対称な装飾の存在を一目でわかるように教えてくれます。%n%n今回は一般的な注入安定化ブロック何種類かと引き換えに1つ入手できますが、自力で作製する場合は、回路をいくつか消費することになります！
 
 # Quest: What Are You, a Seamstress?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyw.name=あんた、仕立て屋かい？
@@ -12499,16 +12427,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.name=K-Martスペシャル
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.desc=Visは1ポイントだって重要です。魔法のローブに身を包み、Visを節約しましょう。後々、さらに良いローブを作れるようになります。ただし、防御力はそこまでではないため、狩りに出かける前には着替えを忘れないでください。
 
 # Quest: Boots Are Made For Walking
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.name=ブーツは歩くためのもの
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.desc=そして泳ぐためのもの。この旅人のブーツがあれば、世界を巡る間あなたは目にも止まらぬ速さになります。作るには注入を研究しておく必要があります。%n%n§3「Getting Around...」タブには、より大きな割引の付いた電動版もあります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.name=ブーツは歩くためにある
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.desc=泳ぎにも使いますが...%n%nこの§7《§r旅人の靴§7／Boots of the Traveller》§rを履けば、世界中を駆け巡るあなたの姿は、残像を残し素早く過ぎ去っていくことでしょう。作製には注入の研究を完了する必要があります。%n%n§7《§3旅に出かけよう...§7／Getting Around...》§3タブでは、電動で、より優れたVis軽減率を誇る靴を紹介しています。
 
 # Quest: I Can See Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.name=何でも見える
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.desc=新しい杖があれば、§7《§r洞察の眼鏡§7／Goggles of Revealing》§rを 作成できます。オーラ節がはっきり見えるようになり、ソーモメーターよりもくっきり、しかも常時です！加えて、眼鏡はVis消費を5%%軽減します。%n%n簡単なレンズ強化を施せば、さまざまな視覚能力も得られます。%n%n後にはより高度な眼鏡を作れるほか、高度な防具に眼鏡を統合することもできます。%n%nTC Node Trackerを使えば、 オーラ節の位置を覚えるのは朝飯前です。デフォルトのキーはIです。スキャン済みのオーラ節を一覧から選ぶと、ワールド内に矢印が道を示してくれます。一覧の並び替えもできます。
 
 # Quest: Infinite Bats! Wait, What??
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.name=無限のコウモリ！待って、何？？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.desc=世界を歪める活動に引き寄せられた何千匹ものコウモリの絶え間ないキーキー音にうんざりしていませんか？この便利な装置を使って、それらを中央の場所に引き寄せ、そこで...処分しましょう。コーポラル・アトラクターはMobを引き寄せるか遠ざけるよう設定でき、与えたレッドストーンの強さを2で割った値が範囲になります。%n%nソウルモールドを使うと、アトラクターが引き寄せたり遠ざけたりするMobをフィルタリングできます。これで自動化のアイデアが湧くでしょう...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.name=無限のコウモリ！待った、なんて？？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI0w.desc=あなたが世界を歪めるような活動をしていると集まってくる何千匹ものコウモリの絶え間ない鳴き声にうんざりしていませんか？この便利な装置を使えば、コウモリを一か所に集め、そこで...処分することができます。§7《§rコーポラル・アトラクター§7／Corporeal Attractor》§rは、モブを引き寄せるか遠ざけるか設定可能で、適用されたレッドストーン信号強度を2で割った値で有効範囲を決定します。%n%n§7《§rSoul Mold§7／Soul Mold》§rを使えば、アトラクターが引き寄せたり遠ざけたりするモブを絞り込むことができます。これは自動化に良いアイディア源となることでしょう...。
 
 # Quest: Greedy Chest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIAg.name=貪欲なチェスト
@@ -12535,12 +12463,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.name=ちょうだいちょうだい�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.desc=貪欲なパールは、Automagyで次のセクションを解放するためにやり取りする必要がある次の物体です。貪欲なパールを作り、地面にものを投げ、右クリックを何度も素早く繰り返して貪欲なパールをそれらに投げつけ、砕けた（ハハ）パールを手に入れて、さらにいくつかの研究項目を解放しましょう。
 
 # Quest: It's Called the Thaumatorium, OK?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.name=ソーマトリウムって言うんだよ、いい？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=この装置を使うと、るつぼを自動化できます。詳しくはるつぼの右端にある研究を確認してください。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.name=ソーマトリウムって言うんです、いいですね？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=この装置を使うと、るつぼを自動化できます。詳しくは、るつぼの研究のずっと右にある研究を確認してください。
 
 # Quest: Growing Auram
 betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.name=Auramを育てる
-betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=集めるのに苦労しそうなエッセンシアの1つがAuramです。ネザーにまれに現れる空飛ぶ光の球がドロップする天上のエッセンスや、ノードから少し得たかもしれません。でも、それではとても十分な供給とは言えません。アウレリア（Aurelia）の植物がこれを解決してくれます。%n%n満月が頭上に見えると、アウレリアの花はおそらく光を糧にするために花びらを開きます。あなたにとって重要なのは、時々その花びらを落とすことで、それはAuramのエッセンシアの濃い供給源として地面から集められます。%n%n後で花びらを集められるよう、花の近くの地面は平らで何もない状態にしておきましょう。花自体は耕地ではなく草の上に植えるだけなので、近くに水源も必要ありません。%n%n[note]ガイアウォートもAuramのエッセンシアの育てられる供給源です。「Green Revolution」のクエストタブにクエストがあります。[/note]
+betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=集めるのに苦労しそうなエッセンシアの一つがAuramです。ネザーにまれに現れる、宙を漂う光の玉が落とす§7《§r天上のエッセンス§7／Ethereal Essence》§rや、§7《§rオーラ節§7／Node》§rから少し手に入れたことがあるかもしれません。しかし、それでは十分な供給源とは言えません。§7《§rアウレリア§7／Aurelia》§rという植物なら、この問題を解決できます。%n%n頭上に満月が見えていると、アウレリアの花は花びらを開きます。おそらく月の光を養分にするためでしょう。あなたにとって重要なのは、この花びらがときどき散ることです。散った花びらは地面から拾うことができ、Auramのエッセンシアを豊富に含んでいます。%n%n花の周りの地面は平らにして、何も置かないようにしておきましょう。そうすれば、あとで花びらを拾えます。花そのものは耕地ではなく草ブロックに植えるだけなので、近くに水源を用意する必要もありません。%n%n[note]§7《§rガイアウォート§7／Gaia Wart》§rも、育てて手に入るAuramのエッセンシアの供給源です。こちらは「緑の革命」のクエストタブにクエストがあります。[/note]
 
 # Quest: Thauminite Helmet
 betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.name=魔導鋼のヘルメット
@@ -12548,7 +12476,7 @@ betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=魔導金属を魔導鋼に仕�
 
 # Quest: The Burden of Knowledge
 betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知識の重荷
-betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=間違いを重ねすぎて、取り除く方法のないまま歪みを得すぎて、研究で行き詰まってしまいましたか？すべてをやり直せたらと思いますか？[warn]至福の忘却のポーション[/warn]こそ探している解決策です。%n%n[warn]すべての研究、発見したすべてのアスペクト、研究テーブルのすべての知識ポイント、ソーモメーターでスキャンしたすべて[/warn]の知識と引き換えに、すべての歪みが取り除かれます。防具による歪みには何の効果もないので、歪みのある防具を着ていると、軽い歪みのイベントは引き続き起こるかもしれません。これを飲む前に、何をしているのか絶対に確信してください。%n%n歪みに対処するにはより良い代替手段がある（発展的な魔導学のタブで確認できます）ことを覚えておいてください。これは最も安価なものにすぎません。%n%n[note]これはStrontioのかなり良い供給源でもあります。[/note]
+betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=失敗を重ねすぎて、取り除く手段のない歪みを溜め込み、研究で行き詰まってしまいましたか？すべてを最初からやり直せたらと思いませんか？[warn]至高の忘却のポーション[/warn]は、まさにあなたが探している解決策です。%n%n[warn]すべての研究、発見したすべての相、研究テーブルにあるすべての研究ポイント、ソーモメーターでスキャンしたすべてのもの[/warn]の知識と引き換えに、歪みがすべて取り除かれます。防具による歪みには効かないので、歪みの付いた防具を着ていると、小さな歪みのイベントはまだ起こるかもしれません。飲む前に、自分が何をしているのかを完全に理解しておいてください。%n%n歪みに対処するには、もっと良い方法もあることを覚えておいてください(§7《§r発展的な魔導学§7／Adept Thaumaturgy》§rタブで確認できます)。これは一番安上がりな方法にすぎません。%n%n[note]Strontioのなかなか良い入手源にもなります。[/note]
 
 # Quest: Comparing at a Distance
 betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.name=離れた場所から比較する
@@ -12559,12 +12487,12 @@ betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.name=汚染の警告
 betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=エッセンシアという形でVisを使い始めたので、§7《§r汚染§7／Taint》§rについて警告しておきます。%n%n正しく保管しないと、エッセンシアの状態のVisは不安定です。長く放置したり、るつぼから捨てたりすると、エッセンシアは分解します。ただしVisには戻りません。代わりに§7《§rフラックス§7／Flux》§rになります。%n%nフラックスは液体や気体として現れますが、それ自体はただの厄介者です。これに晒された魔導士は§7《§rフラックス症§7／Flux Flue》§rになることがあり、Visを通しにくくなりますが、一時的なものです。%n%nフラックスが濃くなると固まって§7《§r魔導スライム§7／Thaumic Slime》§rになります。互いに合体して大きくなろうとする奇妙な生き物です。危険ではありますが、たいていの相手と同じくクロスボウの矢には弱いです。%n%nしかし、フラックスを長く放置しすぎると土地を腐敗させ、触手となって固まります。これが汚染と呼ばれる災厄の現れです。§7《§r繊維状の汚染§7／Fibrous Tendril》§r(およびそれを凝り固めたブロック)は、歪めた魔法を糧にして§7《§r汚染された土地§7／Tainted Lands》§rを広げます。オーラ節は特に弱く、この歪んだ魔法に晒されると自身も汚染されます。%n%n触手を壊せば拡散は止まりますが、§oすべて§rを壊さない限り一時しのぎです。より効果的なのは汚染された土地そのものを壊すことです。このバイオームの外では、触手はすぐに枯れて死にます。%n%nるつぼの扱いが§o極端に§r雑だと、実際に汚染された土地を作り出せてしまいます。だから、無駄にするエッセンシアはできるだけ少なくし、無駄にしたものは片付けた方が賢明です。
 
 # Quest: Growing Glowstone the Magical Way
-betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=魔法の方法でグロウストーンを育てる
-betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.desc=グロウストーンの粉を提供してくれる植物はたくさんあります。しかし最良のものはグリオニア（Glieonia）かもしれません。この魔法の植物は成熟すると、グロウストーンの粉を直接2つ収穫できます。
+betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=魔法の力でグロウストーンを育てる
+betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.desc=グロウストーンダストが手に入る植物はたくさんありますが、一番良いのは§7《§rグリーオニア§7／Glieonia》§rかもしれません。この魔法の植物は、完全に成長したら収穫するとグロウストーンダストが直接2個手に入ります。
 
 # Quest: Timewood Tree
 betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.name=時の木
-betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=時の木の時辰儀（Timewood Clock）は黄昏の森で手に入る特殊なブロックです。半径16ブロック内のバニラの作物を加速させるのに使え、農場を大幅に速く効率的にします。%n%n手に入れるには、黄昏の森の巨大な木の中を探索し、中に隠された戦利品のチェストを探す必要があります。低確率で時の木の苗木が見つかります。時計は木が成長した後、その中に隠れて生成されます。%n[warn]%n木を育てた後、時の木の時辰儀自体を手に入れるにはシルクタッチのツールが必要です。[/warn]%n[note]%nシルクタッチなしで壊すと、代わりにバニラの金の時計がいくつかドロップします。[/note]
+betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=§7《§r時の木の時辰儀§7／Timewood Clock》§rは、§7《§r黄昏の森§7／Twilight Forest》§rで手に入る特別なブロックです。半径16ブロック以内のバニラの作物の成長を速められるので、農場をずっと速く、効率的にできます。%n%n手に入れるには、黄昏の森の巨大な木の中を探索し、そこに隠されたチェストを漁る必要があります。わずかな確率で§7《§r時の木の苗木§7／Tree of Time Sapling》§rが見つかります。時辰儀は、苗木が育ったあとの木の内部に隠れて生成されます。%n[warn]%n木を育てたあと、時の木の時辰儀そのものを手に入れるには、シルクタッチの道具が必要です。[/warn]%n[note]%nシルクタッチなしで壊すと、代わりにバニラの金の時計がいくつかドロップします。[/note]
 
 # Quest: Shadow Metal
 betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.name=シャドウメタル
@@ -12583,12 +12511,12 @@ betterquesting.quest.TvVeFhtYQCSmlekVCdADaQ.name=へんぺくりんな行商人
 betterquesting.quest.TvVeFhtYQCSmlekVCdADaQ.desc=旅の途中で、魔力に満ちた森の噂を聞いた。その森には、結晶片を含む魔法の品物を取引する、少し風変わりな小さな商人がいるのだという。世界中をめぐって宝石や金を集めているが、価値ある物を何一つ持たぬ旅人には冷たいらしい。%n%nその商人を見つけ出し、品物を手に入れることはできるだろうか。手がかりとなる場所があるとすれば…… §7《§r魔法の森§7／Magical Forest》§r である。%n%n[note]このクエストは、§7《§rペックの略奪者§7／Pech Forager》§r に限らず、どの種類のペックと遭遇しても達成されます。[/note]
 
 # Quest: Need More Sugar?
-betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.name=もっと砂糖が必要？
-betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.desc=ブライアーが砂糖を消費し始めるので、砂糖の生産も増やしたくなるかもしれません。%n%nスウィード（Sweed）は耕地ではなく草の上に植え、自ら広がって増えます。完全に成熟したら、砂糖とサトウキビの両方を収穫できます。
+betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.name=砂糖がもっと必要？
+betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.desc=§7《§rブライア§7／Briar》§rで砂糖を消費するようになるので、砂糖の生産量も増やしておくとよいでしょう。%n%n§7《§rスウィード§7／Sweed》§rは耕地ではなく草ブロックに植えます。ひとりでに広がって増えていきます。完全に成長したら収穫すると、砂糖とサトウキビが手に入ります。
 
 # Quest: Thaumic Dendrology
-betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.name=魔術の樹木学
-betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=Thaumcraftの苗木は序盤でかなり役立つことがあり、注入が使えるようになったので作れます。種類ごとに特別な特性があります:%n%n§6§l黄金の樫§r - 通常のリンゴの代わりに金のリンゴをドロップします。%n%n§c§lネザー§r - 設置するとMobがスポーンできる小さなネザーのバイオームを作ります。注意！この木の葉をブロックの上に置くと、そのブロックがネザー版に変わります。%n%n§d§lエンダー§r - 設置すると、こちらもMobがスポーンできる小さなエンドのバイオームを作ります。この木の葉をブロックの上に置くと、そのブロックがエンド版に変わります。（§3エンドストーンの素晴らしい供給源§r）%n%n§b§l平和§r - 葉の下に受動的な生き物を集めます。引き寄せられる動物の種類は植えたバイオームによって決まります。
+betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.name=魔導樹木学
+betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=Thaumcraftの樹木には、初期において非常に便利なものがあります。そして注入が可能になったため、それらの樹木を作れるようになりました。それぞれ特別な性質を持っています:%n%n§6§l黄金のオーク§r - 通常のリンゴの代わりに金のリンゴをドロップします。%n%n§c§lネザー§r - 植えられた場所に小さなネザーバイオームを生み出し、モブをスポーンさせます。気をつけて！この木の葉をブロックの上に置くと、そのブロックはネザー版のブロックに変わります。%n%n§d§lエンダー§r - 植えられた場所に小さなエンドバイオームを生み出し、モブをスポーンさせます。この木の葉をブロックの上に置くと、そのブロックはエンド版のブロックに変わります。(§3エンドストーンの優秀な供給源です。§r)%n%n§b§lピースフル§r - 葉の下に中立モブを誘引します。引き寄せられる動物の種類は植えられたバイオームによります。
 
 # Quest: Keeping Out the Riff-Raff
 betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.name=烏合の輩を締め出す
@@ -12612,7 +12540,7 @@ betterquesting.quest.cbv93MoJQESfsccTQMCwUA.desc=ついに、アイテムを溶�
 
 # Quest: Growing your own Knowledge!
 betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.name=自分の知識を育てよう！
-betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=「なんで何でもかんでも原初のアスペクトをこんなに使うんだ？」と思ったことはありませんか？もうそれを心配する必要はありません！%n%nローザ・ミステリア（Rosa Mysteria）のご紹介です。芽を結晶ブロックの上に植えると、そのブロックのエッセンスを使って同じ種類のアスペクトの欠片に育ちます！これらの欠片は大釜や錬金かまどに投げ入れたり、知識の断片として使って研究ポイントを得たりできます。混合クリスタルでさえ触媒として使えます！%n%n[warn]警告: 汚染された結晶ブロックの上にローザ・ミステリアを植えると、予§k期§rせ§kぬ§r結§k果§rを§k招§rき§kま§rす§k。§r[/warn]
+betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=「どうしてどれもこれも根源相をこんなに使うんだ？」と思ったことはありませんか？ でも、もうその心配はいりません！%n%n§7《§rローザ・ミステリア§7／Rosa Mysteria》§rを紹介しましょう。この新芽を§7《§r結晶ブロック§7／Crystal Block》§rの上に植えると、そのブロックのエッセンスを使って、同じ種類の相の結晶片に育ちます！ この結晶片は、るつぼや錬金かまどに投げ込んだり、§7《§r知識の断片§7／Knowledge Fragment》§rとして使って研究ポイントを得たりできます。混成結晶でさえ触媒として使えます！%n%n[warn]警告：ローザ・ミステリアを汚染結晶ブロックに植えると、予§k期§rせ§kぬ§r結§k果§rを§k招§rき§kま§rす§k。§r[/warn]
 
 # Quest: Solid, Directional Redstone
 betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.name=固体の指向性レッドストーン
@@ -12620,7 +12548,7 @@ betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.desc=レッドストーンの粉は�
 
 # Quest: Alleviating Warp
 betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.name=歪みを和らげる
-betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=毒やウィザーを受けたときは、少しの牛乳で解決します。歪みの効果のための、牛乳のようなものを作ってはどうでしょう？%n%nブライアー（Briar）がその答えの一部になります。この2ブロックの高さの植物は育つのに十分な光が必要で、収穫するとブライアーの種の袋を落とします。それを砂糖と適切な容器と一緒に秘術作業台で組み合わせると、ローズヒップシロップを作れます。%n%nローズヒップシロップは16個までスタックでき、牛乳と同じように使え、歪みの効果の一部（すべてではありません）と、フラックス・フルーとフラックス・ファージも取り除きます。%n%nこの植物は奇妙なライフサイクルを持っていて、種のさやは最初に黄色い点として現れ、成熟し始めるとピンクになり、そして§o消えて§r、完全に成熟して戻ってきます。それでも、機能するなら機能するのです。
+betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=毒や衰弱にかかったときは、牛乳を少し飲めば解決します。では、歪みの効果に効く、牛乳のようなものを作ってみてはどうでしょうか？%n%nその答えの一つが§7《§rブライア§7／Briar》§rです。高さ2ブロックのこの植物は、育つのに十分な明るさが必要で、収穫すると§7《§rブライアの種袋§7／Briar Seed Bag》§rが手に入ります。これを砂糖や適切な容器と一緒に§7《§r神秘の作業台§7／Arcane Workbench》§rで組み合わせると、§7《§rローズヒップシロップ§7／Rosehip Syrup》§rが作れます。%n%nローズヒップシロップは16個までスタックでき、牛乳と同じように使えるうえ、歪みの効果の一部(すべてではありません)や、§7《§rフラックス症§7／Flux Flu》§r、§7《§rフラックス疫§7／Flux Phage》§rも取り除けます。%n%nこの植物は奇妙な生活環をもっていて、種のさやはまず黄色い点として現れ、成熟し始めるとピンク色に変わり、それから§o消えて§rしまい、完全に成熟した姿で再び現れます。とはいえ、ちゃんと使えるならそれで良しとしましょう。
 
 # Quest: Counting Items
 betterquesting.quest.jvbdUzcgTfGX820wUPhxCQ.name=アイテムを数える
@@ -12628,15 +12556,15 @@ betterquesting.quest.jvbdUzcgTfGX820wUPhxCQ.desc=リモートコンパレータ�
 
 # Quest: Magical Plants
 betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.name=魔法の植物
-betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.desc=るつぼを作ったので、Thaumcraft独自の植物をたくさん作れるようになりました。その中には信じられないほど役立つものもあるので、よく見ておきましょう。%n%nこれらのほとんどの研究はThaumic Basesの下、「Thaumic Nature」から始まるところにあります。%n%n[note]これら以外にも、進行を続けるにつれて将来さらに多くの種類の植物が解放されます。[/note]
+betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.desc=§7《§rるつぼ§7／Crucible》§rを作ったので、Thaumcraft独自の植物をいろいろと作れるようになりました。中にはとても役に立つものもあるので、よく見ておきましょう。%n%nほとんどの植物の研究は§7《§r基礎魔導学§7／Thaumic Bases》§rタブにあり、§7《§r神秘の自然§7／Thaumic Nature》§rから始まります。%n%n[note]これ以外にも、先に進むにつれて解禁される植物があります。[/note]
 
 # Quest: Tube Madness
-betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.name=チューブの狂気
-betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=錬金炉から守護の瓶へ、さまざまな種類のエッセンシアでごちゃごちゃにせずにエッセンシアを移したいのですね？%n%nそれならここが正解です。バッファチューブと便利なワンドを使えば、瓶を1つずつ手で壊して置き直さなくても、チューブでエッセンシアを移してすべての瓶を満たせます。%n%n簡単な設備を作るには、神秘の蘭引からバッファチューブをメインラインとして置き、メインのバッファチューブのラインからチューブを出します。これらの通常のチューブを直接守護の瓶につなぎます。エッセンシアをバッファチューブに正しく流すには、バッファチューブの出力側をワンドでShift+右クリックして赤くします。これで帯が赤い帯に変わり、エッセンシアの吸引が制限されます。%n%nエッセンシアはバッファチューブから通常のチューブへ、そして守護の瓶へと押し出されます。すべての守護の瓶が収まるまで、必要に応じてバッファチューブを連結しましょう。%n§4%n注意: 守護の瓶のどれかが満杯になると、このシステムはエッセンシアで詰まってしまいます！%n%n§rさらに詳しい情報が欲しいなら、Thaumcraft 4のチューブについてより深い知識を得るために、xlstadalによるガイド「A Thaumaturge Guide to Laying Pipe」を確認してください。%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
+betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.name=管だらけの狂気
+betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=§7《§r錬金かまど§7／Alchemical Furnace》§rから§7《§r保護瓶§7／Warded Jar》§rへエッセンシアを運びたいけれど、ほかの種類のエッセンシアが混ざって詰まるのは避けたい、と思っていませんか？%n%nそれならここで解決です。§7《§rエッセンシアバッファ§7／Essentia Buffer》§rと手持ちの杖を使えば、瓶を1つずつ手で壊して置き直さなくても、エッセンシアを管で運んですべての瓶を満たせます。%n%n簡単な構成を作るには、§7《§r神秘の蘭引§7／Arcane Alembic》§rからエッセンシアバッファを幹線として並べ、その幹線から§7《§rエッセンシア管§7／Essentia Tube》§rを枝分かれさせます。この普通の管は、そのまま保護瓶につなぎます。エッセンシアがエッセンシアバッファへ正しく流れるようにするには、エッセンシアバッファの出力側を杖でシフト右クリックし、赤くなるまで切り替えます。帯が赤に変わり、エッセンシアの吸引力が制限されます。%n%nエッセンシアはエッセンシアバッファから普通の管へ押し出され、保護瓶に入ります。すべての保護瓶がつながるまで、必要なだけエッセンシアバッファを連ねてください。%n§4%n注意: 保護瓶のどれか1つでも満杯になると、このシステムはエッセンシアで詰まります！%n%n§rさらに詳しく知りたい場合は、xlstadal氏のガイド「A Thaumaturge Guide to Laying Pipe」を見てください。Thaumcraft 4の管について、より踏み込んだ知識が得られます。%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
 
 # Quest: Infinite Durability
 betterquesting.quest.yT18iStZRzKem7FYnZoRzw.name=無限の耐久値
-betterquesting.quest.yT18iStZRzKem7FYnZoRzw.desc=こいつに液体のInstrumentumをパイプで送り込めば、バニラの耐久値を持つものなら何でも修理できます！%n%n§3[note]Blood Magicのポーション、TiCのツール、GTのツール、充電式のツールには効きません。Instrumentum 1ポイントが耐久値8ポイントに相当します。[/note]
+betterquesting.quest.yT18iStZRzKem7FYnZoRzw.desc=Instrumentumの相をこの装置に注ぎ込むと、バニラの耐久値を持つものならなんでも修理できます！%n%n[note]Blood Magicのポーション類、TiCツール、GTツール、 充電式ツールには使えません。Instrumentum1ポイントは耐久値8ポイントに相当します。[/note]
 
 
 ## Quest Line: Adept Thaumaturgy
@@ -12648,8 +12576,8 @@ betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.name=通常の歪みを煙にして�
 betterquesting.quest.6pH9sRoUSbCDG8eWqXS_ow.desc=通常の歪みが多すぎますか？禊ぎの石鹸は高すぎますか？%n%nさて、幸いなことに、シルバーウッドの喫煙パイプとリラックスタバコを使って歪みを取り除けます。これは通常の歪みを取り除くための、かなり安価で持続可能な選択肢です（大量のVisを得る良い手段があれば、ですが）。%n%n一時的な歪みを減らす確率もあります。%n%n[note]リラックスタバコ1つごとに通常の歪みを減らす確率は10%%なので、たくさん必要になります。[/note]
 
 # Quest: Adept Thaumaturgy
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.name=熟練の魔術
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.desc=基本は極めました。師匠は禁じられた魔術について警告しましたが、とても魅力的に聞こえます。禁じられたものを少しくらい試しても害はないでしょう...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.name=発展的な魔導学
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABBA.desc=基礎は習得した。マスターは禁術のことを警告していたが、それは有望なものにも思える。禁術をかじっただけで痛い目を見ることはないと思うが...。
 
 # Quest: An Awesome Magic Conductor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABBQ.name=素晴らしい魔法の導体
@@ -13114,16 +13042,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQg.name=アスガルドで落とされ�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQg.desc=アスガルドで落とされ、地上に堕ちた強大な武器の噂を聞きました。これがその神秘のアイテムでしょうか？
 
 # Quest: Repaired it!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQw.name=修理した！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQw.desc=悲しいことに、ハンマーは壊れていました。でも、あなたにはそれを修理する技術と知識がありますよね？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQw.name=修理完了！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFQw.desc=残念なことに、そのハンマーは壊れていました。でも、あなたにはそれを直すだけの技術と知識がありますよね？
 
 # Quest: Super-Mjolnir
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFRA.name=スーパー・ミョルニル
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFRA.desc=ミョルニルに追加の調整を施して変化させました。今ではあなたを助けるガーディアンの雪だるまを召喚できます！
 
 # Quest: Sparking Nitor...?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSQ.name=きらめくナイター...？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSQ.desc=黄色！なんて醜い色！紫のナイターが欲しい！持ってきてくれたら、お返しに良いものをあげます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSQ.name=火花散るニトロ...？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSQ.desc=黄色！ なんて醜い色なんでしょう！ 紫色のニトロが欲しいんです！ 持ってきてくれたら、お礼にいいものをあげますよ。
 
 # Quest: Rechargeable Scribing Tools
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFSg.name=充電式の筆記用具
@@ -13150,24 +13078,24 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFUQ.name=何なんだこれ...？
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFUQ.desc=あなたは探索の過程で、淡い黄金色に輝く奇妙な球体を見つけた。何かに役に立つかもしれない。%n%n[note]§7《§r召雷具§7／Lightning Summoner》§r は帯電クリーパーがドロップする奇妙なアイテムです。%n%n研究を進めれば、自作することも可能です。[/note]
 
 # Quest: I Don't Want to Set the World on Fire
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.name=世界に火を付けたくはない
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.desc=ワンドフォーカス: 炎は、ダメージを与えてMobを燃え上がらせる短距離の円錐形の炎を吐き出せる基本のワンドフォーカスです。%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: レベルごとに与えるダメージを上げる%n§5錬金術師の火§r（偶数レベル）: 当たったMobがより長く燃え、ブロックに火を付ける%n§5火球§r（レベル3）: フォーカスが大きな爆発する火の玉を撃つようになり、§5錬金術師の火§rと組み合わせると地面に火を付ける%n§5火炎ビーム§r（レベル3）: 円錐形の炎をビームに集中させ、より多くのダメージを与え、より遠くまで届く
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.name=世界に火をつけたくはない
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXA.desc=§7《§r炎の杖星§7／Wand Focus: Fire》§rは基本的な杖星で、近距離に円錐状の炎を吹き出し、ダメージを与えてモブを炎上させます。%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5潜在能力§r：レベルごとに与えるダメージを増やします%n§5錬金術師の火§r(偶数レベル)：当たったモブがより長く燃え、ブロックにも火がつくようになります%n§5火球§r(レベル3)：大きな爆発する火の玉を撃ち出すようになります。§5錬金術師の火§rと組み合わせると、地面に火がつきます%n§5熱線§r(レベル3)：円錐状の炎を一本の光線に集束させ、より大きなダメージを、より遠くまで与えます
 
 # Quest: Diggy Diggy Hole
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.name=ディギー・ディギー・ホール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=ワンドフォーカス: 掘削は緑の光線を放ち、離れた場所からどんな硬さのブロックも（岩盤のような壊れないブロックを除く）採掘します。%n%nこのフォーカスは神秘の掘削機を動かすのにも必要です。掘削機で使うフォーカスは§5拡大§rでアップグレードすることを強く推奨します。レベルごとに半径が1増えるからです。%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: レベルごとにブロックの破壊速度を上げる%n§5財宝§r: バニラの幸運のように機能する%n§5拡大§r（偶数レベル）: レベルごとに隣接するブロックを追加で1つ壊す%n§5ダウジング§r（レベル3）: 鉱石からThaumcraftの天然鉱石をドロップすることがあるが、GTの鉱石には適用されない%n§5シルクタッチ§r（レベル5）: バニラのシルクタッチのように機能する
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.name=掘って掘って穴を掘れ
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXQ.desc=§7《§r発掘の杖星§7／Wand Focus: Excavation》§rは緑色の光線を放ち、離れた場所からどんな硬さのブロックでも掘ることができます(岩盤のような破壊不可能なブロックは除きます)。%n%nこの杖星は§7《§r神秘の掘削機§7／Arcane Bore》§rを動かすのにも必要です。掘削機で使う杖星には、§5拡大§rでアップグレードしておくことを強くおすすめします。レベルごとに範囲の半径が1ずつ広がります。%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5潜在能力§r：レベルごとにブロックを壊す速度を上げます%n§5秘宝§r：バニラの幸運と同じように働きます%n§5拡大§r(偶数レベル)：レベルごとに、隣接するブロックを1つ余分に壊します%n§5ダウジング§r(レベル3)：鉱石からThaumcraftの自然クラスターがドロップすることがあります。ただし、GTの鉱石には効果がありません%n§5シルクタッチ§r(レベル5)：バニラのシルクタッチと同じように働きます
 
 # Quest: Bzzap!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.name=ビリビリッ！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=ワンドフォーカス: ショックは稲妻を放ちます。狙った場所から最も近いMob／プレイヤーにわずかに追尾します。エンダーマンがテレポートして逃げる前に当てられるほど速いです！%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: レベルごとに与えるダメージを上げる%n§5稲妻の連鎖§r（レベル3）: 稲妻が近くの2体の生き物に連鎖するようになる。歪みのコウモリへの対処に最適！%n§5大地の衝撃§r（レベル3）: フォーカスが雷の球を撃つようになり、地面を帯電させる%n§5拡大§r（§5稲妻の連鎖§rが必要）: レベルごとに稲妻がさらに2体の対象に連鎖する。コウモリたちに誰がボスか教えてやれ！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXg.desc=§7《§r衝撃の杖星§7／Wand Focus: Shock》§rは稲妻を放ちます。稲妻は狙った位置から一番近いモブやプレイヤーへ、わずかに追尾します。エンダーマンがテレポートで逃げる前に当てられるほどの速さです！%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5潜在能力§r：レベルごとに与えるダメージを増やします%n§5稲妻の連鎖§r(レベル3)：稲妻が近くの2体の生き物へ連鎖するようになります。歪みで出てくるコウモリの相手にぴったりです！%n§5天変地異§r(レベル3)：地面を帯電させる雷の玉を撃ち出すようになります%n§5拡大§r(§5稲妻の連鎖§rが必要)：レベルごとに、稲妻が連鎖する対象が2体ずつ増えます。コウモリたちに、どちらが上かを思い知らせてやりましょう！
 
 # Quest: Trade Offer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.name=取引の申し出
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=ワンドフォーカス: 等価交換は、ワールド内のブロックをプレイヤーのインベントリのブロックと入れ替えられます。ブロックをShift+右クリックすると、フォーカスをそのブロックに同調させます。ブロックに同調させたら、単一のブロックを左クリックすると代わりのブロックに置き換えます。右クリックすると、少なくとも1面が空気に接している同じブロックの連続した5x5x5の範囲を変換します。これは薄い壁を通り抜けたり洞窟に入り込んだりすることがあるので注意してください。EBFのコイルのアップグレードや、黒曜石のように壊すのが遅い他のブロックの入れ替えに非常に便利です！チェストのようなタイルエンティティを持つブロックの破壊や設置には使えません。%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5拡大§r: レベルごとに最大範囲を各方向に1ブロック広げる%n§5財宝§r（レベル3）: バニラの幸運のように機能する%n§5建築家§r（レベル3）: その他のワンド切り替えのキー割り当てでフォーカスの作業範囲を変更できるようにする。キー割り当てと一緒にスニークすると、変更する軸が変わる。このアップグレードは作業範囲を平面にも変えるので、確定してさらにアップグレードを施す前に必ずテストすること%n§5シルクタッチ§r（レベル5）: バニラのシルクタッチのように機能する
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFXw.desc=§7《§r等価交換の杖星§7／Wand Focus: Equal Trade》§rは、ワールドにあるブロックを、プレイヤーのインベントリにあるブロックと入れ替えられます。ブロックをShift+右クリックすると、杖星がそのブロックに同調します。同調したら、ブロックを左クリックすると、そのブロック1つを代わりのブロックに置き換えます。右クリックすると、少なくとも1面が空気に接している同じブロックの、つながった5x5x5の範囲をまとめて置き換えます。薄い壁を突き抜けたり、洞窟の中まで届いたりするので注意してください。EBFのコイルのアップグレードや、黒曜石のように壊すのに時間がかかるブロックの入れ替えにとても便利です！ ただし、チェストのようなタイルエンティティを持つブロックを壊したり置いたりすることはできません。%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5拡大§r：レベルごとに、最大範囲を各方向に1ブロックずつ広げます%n§5秘宝§r(レベル3)：バニラの幸運と同じように働きます%n§5設計§r(レベル3)：「杖を切り替える」のキー割り当てで、杖星の作業範囲を変更できるようになります。スニークしながらこのキーを押すと、変更する軸が切り替わります。このアップグレードは作業範囲を平面にも変えるので、さらにアップグレードを重ねる前に、必ず試してから決めてください%n§5シルクタッチ§r(レベル5)：バニラのシルクタッチと同じように働きます
 
 # Quest: Snowball Fight!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.name=雪合戦！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=ワンドフォーカス: 冷気は、ブロックやMobに跳ね返る氷の玉を放ちます。%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: レベルごとに与えるダメージを上げる%n§5錬金術師の冷気§r（奇数レベル）: 当たったMobに移動速度低下を与える。レベルが高いほど効果の効力が上がる%n§5散弾§r（レベル3）: フォーカスが着弾時に砕ける破片を一斉に撃つようになる。通常のダメージ無敵時間は無視されるので、複数の破片が同時に同じMobに当たってすべてダメージを与えられる。§5効力§rはダメージの代わりに破片の数を増やす%n§5氷の岩§r（レベル3）: フォーカスがより大きく、よく跳ね、より致命的な氷の玉を撃つようになる
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYA.desc=§7《§r氷の杖星§7／Wand Focus: Frost》§rは、ブロックやモブに当たると跳ね返る氷の玉を放ちます。%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5潜在能力§r：レベルごとに与えるダメージを増やします%n§5錬金術師の氷§r(奇数レベル)：当たったモブに移動速度低下を付与します。レベルが高いほど効果が強くなります%n§5乱射§r(レベル3)：着弾すると砕ける破片を、まとめて撃ち出すようになります。通常のダメージ無敵時間が無視されるので、複数の破片が同じモブに同時に当たっても、すべてがダメージを与えます。§5潜在能力§rはダメージの代わりに破片の数を増やします%n§5大氷塊§r(レベル3)：より大きく、よく跳ね、より強力な氷の玉を撃ち出すようになります
 
 # Quest: Magical Base Defense
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYQ.name=魔法の拠点防衛
@@ -13179,11 +13107,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFYg.desc=ワンドフォーカス: 携�
 
 # Quest: Plague Inc.
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.name=プレイグ・インク
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=ワンドフォーカス: ペックの呪いは、プレイヤーが作ることのできない希少なワンドフォーカスです。ペックの魔法使いからしか入手できず、貴重なアイテムと物々交換するか、倒してワンドをドロップさせるかです。ペックの魔法使いは珍しく、ドロップ率もかなり低いので、物々交換を推奨します。[warn]攻撃されると、ペックはこのフォーカスをあなたに対して使います！[/warn]%n%nこのフォーカスは、明るい青緑色の尾を引く小さなエネルギーの球を放ちます。この弾は重力の影響を受けるので、遠くの対象に当てるには「弧を描くように」撃つ必要があります。弾がMobに当たると、ハート1つ分のダメージを与え、対象に毒、弱体化、移動速度低下のいずれかの効果をランダムに与えます。%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: 与える効果の効力を上げる。Mobに弱体化IIIを与えられるのは、Blood Magicに役立つかもしれない...%n§5延長§r（偶数レベル）: 与える効果の持続時間を延ばす%n§5ナイトシェイド§r（レベル5）: 3つの効果すべてを一度に与える
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZA.desc=§7《§rペックの呪いの杖星§7／Wand Focus: Pech's Curse》§rは、プレイヤーがクラフトできない珍しい杖星です。入手するには、§7《§rペックの魔法使い§7／Pech Mage》§rと貴重なアイテムを物々交換するか、倒して杖をドロップさせるしかありません。ペックの魔法使いは珍しく、ドロップ率もかなり低いので、物々交換がおすすめです。[warn]攻撃すると、ペックはこの杖星を使って反撃してきます！[/warn]%n%nこの杖星は、明るい青緑色の尾を引く小さなエネルギー弾を放ちます。この弾は重力の影響を受けるので、遠くの標的に当てるには「弧を描くように」撃つ必要があります。弾がモブに当たると、ハート1つ分のダメージを与え、毒、弱体化、移動速度低下のいずれかの効果をランダムに付与します。%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5潜在能力§r：付与する効果の強さを上げます。モブに弱体化 IIIを付与できるのは、Blood Magicで役に立つかもしれません...%n§5延長§r(偶数レベル)：付与する効果の持続時間を延ばします%n§5ナイトシェイド§r(レベル5)：3つの効果をすべて同時に付与します
 
 # Quest: It's Mesmerizing...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.name=魅了される...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.desc=ワンドフォーカス: 原初は、右クリックで原初のエネルギーの球を投げます。球は着弾すると爆発し、小さな確率で他の効果も引き起こします。着弾時に汚染を生むことがあり、着弾したブロックを破壊すると、ごくまれにノードを生み出します。基本のVisコストは常に変動します。[note]これとその弾を研究すれば、Visについての理解が深まるかもしれません。[/note]%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5追尾§r（レベル3）: 球が最も近い対象を追尾するが、汚染やノードを生むといった特殊効果の一部を失う
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.name=魅入られそう...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFZQ.desc=§7《§r根源の杖星§7／Wand Focus: Primal》§rは、右クリックで根源のエネルギーのオーブを投げつけます。オーブは着弾すると爆発し、低確率でほかの効果を引き起こすこともあります。着弾した場所に汚染を発生させることがあり、着弾したブロックを破壊した場合は、ごくまれにオーラ節を生み出します。基本のVis消費量は常に変動します。[note]この杖星と、その弾を研究すれば、Visへの理解が深まるかもしれません。[/note]%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5追尾§r(レベル3)：オーブが一番近い標的を追いかけるようになりますが、汚染やオーラ節を生み出すといった特殊な効果の一部が失われます
 
 # Quest: Pocket Furnace
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFaA.name=ポケットかまど
@@ -13230,8 +13158,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.name=汚染された核爆発
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcg.desc=ワンドフォーカス: 汚染の衝撃波は詠唱者の周りに強力な衝撃波を放ち、10ブロック先まで広がって、範囲内のすべてのMobにダメージを与えて空中に打ち上げます。このフォーカスを使った後、詠唱者は6秒間他のフォーカスを使えなくなります。%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: レベルごとに与えるダメージを上げる%n§5拡大§r: レベルごとに半径を2ブロック広げる。レベルごとに詠唱コストにPerditio、Terra、Aqua 2.5も加わる
 
 # Quest: Heat-Seeking Vis-sile
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.name=熱追尾式Visサイル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=ワンドフォーカス: Visシャードを使うと、35のダメージを与える追尾弾を撃てます。この弾は固体ブロックに跳ね返ります。10秒以内に対象に当たらないと、弾は消えます。%n%n[note]このフォーカスは杖星加工器で以下のアップグレードを受け付けます:[/note]%n§5倹約§r: レベルごとに詠唱のVisコストを10%%下げる%n§5効力§r: レベルごとに与えるダメージを上げる%n§5持続§r（レベル5）: 現在の対象が死ぬか範囲外に出ると、シャードは別の対象を探す
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.name=ホーミング・ヴィサイル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFcw.desc=Wand Focus: Vis Shardを使うと、35ダメージを与える追尾弾を放てます。この弾は固体ブロックに当たると跳ね返ります。10秒以内に標的に当たらなければ、弾は消えてしまいます。%n%n[note]この杖星は、杖星加工器で次のアップグレードを受け付けます：[/note]%n§5節約§r：レベルごとに、詠唱に必要なVisを10%%減らします%n§5潜在能力§r：レベルごとに与えるダメージを増やします%n§5Persistent§r(レベル5)：今の標的が死んだり範囲外に出たりすると、別の標的を追いかけるようになります
 
 # Quest: A Taste of Their Own Medicine
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFdA.name=目には目を
@@ -13440,8 +13368,8 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGw.name="端"に目を向ける
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGw.desc=ウェザーワックスおばあちゃんも気に入るだろう。%n%n§nカバーされているMod§r%n§9Witchery§r
 
 # Quest: Fire Burn and...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.name=炎よ燃えろ...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.desc=基本的な魔女術を始めるには、魔女のオーブンが必要です。%n%n魔女のオーブンは、レシピの最も基本的な材料であるヒューム（煙気）を得るために使います。%n%nこのオーブンは調理の過程で生じる副産物を捕らえることができます。オーブンを操作して画面を開くと、燃料スロットの右に追加のスロットがあります。このスロットには粘土の壺を入れる必要があります。何かを調理したときに粘土の壺があれば、確率で副産物が壺の1つに捕らえられます。これらの副産物は他のレシピの重要な材料です。調理したときにオーブンに粘土の壺がなければ、副産物は生まれません。%n%nオーブンのアップグレード%n%nオーブンの左右にヒュームファンネルかフィルター付きの煙突を置くと、オーブンをアップグレードできます。ヒュームファンネル1つごとに、調理速度が（かまどと比べて）さらに10パーセント上がり、副産物が生まれる確率がヒュームファンネルならさらに25パーセント、フィルター付きの煙突ならさらに30パーセント上がります。%n%nしたがって、完全にアップグレードしたオーブンは（かまどと比べて）130パーセントの速度で調理し、90パーセントの確率で副産物を生み出します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.name=火よ燃えよ、そして...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.desc=Witcheryの基本的な作業を始めるには、§7《§r魔女のオーブン§7／Witches Oven》§rが必要です。%n%n魔女のオーブンは、レシピに使う最も基本的な材料である臭気を得るのに使います。%n%nこのオーブンは、調理の過程で出る副産物を捕らえられます。オーブンを右クリックして画面を開くと、燃料スロットの右側にもう1つスロットがあります。ここには§7《§r陶器の瓶§7／Clay Jar》§rを入れてください。陶器の瓶が入った状態で何かを調理すると、一定の確率で副産物が瓶の1つに捕らえられます。これらの副産物は、ほかのレシピの重要な材料になります。陶器の瓶を入れずに調理すると、副産物は出ません。%n%nオーブンの強化%n%nオーブンの左右に§7《§r煙霧フィルタ§7／Fume Funnel》§rか§7《§rフィルタ付きの煙突§7／Filtered Fume Funnel》§rを設置すると、オーブンを強化できます。1つ設置するごとに、調理速度が(かまどと比べて)10%%ずつ上がり、副産物が出る確率も、煙霧フィルタなら25%%、フィルタ付きの煙突なら30%%ずつ上がります。%n%nしたがって、完全に強化したオーブンは(かまどと比べて)130%%の速度で調理し、副産物が出る確率は90%%になります。
 
 # Quest: Offerings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTQ.name=捧げ物
@@ -13769,7 +13697,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJUw.desc=変異の小枝は、ミュー�
 
 # Quest: Changing Biomes With Witchery
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcQ.name=Witcheryでバイオームを変える
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcQ.desc=Witcheryでバイオームを変える方法は2つあります。簡単な方法と難しい方法です。どちらをやるか選んでください（両方やっても構いません）。まずWitcheryの蒸留器が必要なことを忘れずに！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcQ.desc=Witcheryでバイオームを変える方法は、簡単な方法と難しい方法の2つがあります。どちらにするか選んでください(両方やっても構いません)。まずWitcheryの§7《§r蒸留器§7／Distillery》§rが必要なことを忘れずに！
 
 # Quest: The Easy Way to Change Biomes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcg.name=バイオームを変える簡単な方法
@@ -14566,7 +14494,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.desc=バニラの弓やTinkersの武
 
 # Quest: Better Than Barrels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.name=§a§nより良いバレル、より良い？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=§7《§rアイテムバレル§7／Better Barrel》§r と §7《§r引き出し§7／Drawer》§r は数種類のアイテムを複数スタック保持できるストレージ設備で、どちらもよく似ています。以下に違いを記すので、用途に合ったものを選択してください。%n%nバレルは1種類のアイテムしか保持できませんが、引き出しは最大で4種類のアイテムを保持できます。%n%nバレルと引き出しは、デフォルト状態ではどちらも合計64スタックのアイテムしか保持できませんが、アップグレードアイテムを使用して強化を行えます。%n複数種類を保持する引き出しはスロット間で最大スタック数が等分されるため、合計の最大スタック数は通常の引き出しと同等になります。%n%nアップグレードを最大まで施すと、バレルは最大で1,048,576スタック、引き出しは40,960スタックのアイテムを保持できるようになります。%n%n引き出しは §7《§r引き出し制御器§7／Drawer Controller》§r を使用することでストレージネットワークを構築できます。%n%n引き出しはストレージバレルとは異なり、上向き/下向きに設置することはできず、ストレージへのアクセスは正面からしか行えません。ただし、自動化の際は側面や上底面からもアクセスが可能です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=§7《§rアイテムバレル§7／Better Barrel》§r と §7《§r引き出し§7／Drawer》§r は数種類のアイテムを複数スタック保持できるストレージ設備で、どちらもよく似ています。以下に違いを記すので、用途に合ったものを選択してください。%n%nバレルは1種類のアイテムしか保持できませんが、引き出しは最大で4種類のアイテムを保持できます。%n%nバレルと引き出しは、デフォルト状態ではどちらも合計64スタックのアイテムしか保持できませんが、アップグレードアイテムを使用して強化を行えます。%n複数種類を保持する引き出しはスロット間で最大スタック数が等分されるため、合計の最大スタック数は通常の引き出しと同等になります。%n%nアップグレードを最大まで施すと、バレルは最大で1,048,576スタック、引き出しは40,960スタックのアイテムを保持できるようになります。%n%n引き出しは §7《§r引き出し制御器§7／Drawer Controller》§r を使用することでストレージネットワークを構築できます。%n%n引き出しには、ストレージへのアクセスは正面からしか行えないという欠点があります。ただし、自動化の際は側面や上底面からもアクセスが可能です。
 
 # Quest: Framing Drawers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2Q.name=§a§n引き出しの骨組み
@@ -14574,7 +14502,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2Q.desc=鉄や石の §7《§r引き出
 
 # Quest: Exploding Fluids For Power
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACFA.name=§2§n液体燃料の爆発的なパワー
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACFA.desc=§7《§r燃焼発電機§7／Comubstion Generator》§r は様々な可燃性の液体を燃焼させ、EU電力を生み出す、最も初歩的な発電機の一種です。%n%n§6単一式発電機は、必要なときにのみ燃料を消費するため、無駄な消費を起こしません。§r%n%nかまど燃料がそうであるように、液体燃料もそれぞれ固有の燃焼時間を持ちます。詳細について%n%n§7《§rTier 1 - LV時代§7／Tier 1 - LV》§r タブ左下あたりに位置している、石油処理のクエストラインを参照してください。%n%n§7《§r石油§7／Oil》§r を直接燃料として投入することもできますが、これはあまり推奨されません。石油に蒸留や脱硫などの処理を施した燃料の方が、格段に燃焼効率が上だからです。%n%nLV電圧時代において最も手軽で効率的な液体燃料の一つは、 §7《§r軽油§7／Light Fuel》§r です。%n%n§7《§rポンプ§7／Pump》§r を作成し、石油噴出孔§8(オイルスパウト)§rを探し出し、石油を汲み取りましょう。石油入手のより詳細なガイドについては、 §7《§rご機嫌よう男爵様、今日の'黒い金'の様子をお伺いしても？§7／Hello Baron, How's Your Black Gold Today?》§r クエストを参照してください。%n%n石油処理を行い、精製燃料による発電をメインに据えることを決定した場合... この燃焼発電機は、あなたの良き相棒となるはずです。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACFA.desc=§7《§r燃焼発電機§7／Comubstion Generator》§r は様々な可燃性の液体を燃焼させ、EU電力を生み出す、最も初歩的な発電機の一種です。%n%n§6単一式発電機は、必要なときにのみ燃料を消費するため、無駄な消費を起こしません。§r%n%nかまど燃料がそうであるように、液体燃料もそれぞれ固有の燃焼時間を持ちます。詳細について%n%n§7《§rTier 1 - LV時代§7／Tier 1 - LV》§r タブ左下あたりに位置している、石油処理のクエストラインを参照してください。%n%n§7《§r石油§7／Oil》§r を直接燃料として投入することもできますが、これはあまり推奨されません。石油に蒸留や脱硫などの処理を施した燃料の方が、格段に燃焼効率が上だからです。%n%nLV電圧時代において最も手軽で効率的な液体燃料の一つは、 §7《§r軽質燃料§7／Light Fuel》§r です。%n%n§7《§rポンプ§7／Pump》§r を作成し、石油噴出孔§8(オイルスパウト)§rを探し出し、石油を汲み取りましょう。石油入手のより詳細なガイドについては、 §7《§rご機嫌よう男爵様、今日の'黒い金'の様子をお伺いしても？§7／Hello Baron, How's Your Black Gold Today?》§r クエストを参照してください。%n%n石油処理を行い、精製燃料による発電をメインに据えることを決定した場合... この燃焼発電機は、あなたの良き相棒となるはずです。
 
 # Quest: Hydrogen, Methane or Some Farts... (Natural gas) 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACFQ.name=§2§n水素、メタン、あとは、おなら... (天然ガス)
@@ -14645,8 +14573,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADpQ.name=§9§nパワー・オブ・サ�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADpQ.desc=再生可能エネルギーに投資し、未来の地球環境を守りましょう。%n§7《§rソーラーパネル§7／Solar Panel》§r を作ってください。%n%n無印のソーラーパネルは1EU/tしか発電できません。ほとんどのケーブルや §7《§rマシン筐体§7／Machine Hull》§r 、GregTech機械にカバーとして貼り付けることができ、これを介して電力を取り出します。%n%nパネルの上部から日光が差し込んでいるときのみ発電を行えます。%n間にガラスなどの不透過ブロックがあっても機能するので、GregTech機械に貼り付けて使用する際は、これで雨による爆発を防いでください。%n%n§3GregTech機械は側面に雨が降っている場合でも爆発することに注意してください。§r%n%n§3§7《§3アルミニウム-鉄プレート§7／Aluminium-Iron Plate》§3 の作成にはMVの §7《§3成型プレス機§7／Forming Press》§3 が必要です。§r%n%n§4ソーラーパネルは時間の経過とともに汚れが溜まり、出力が低下します。%n水バケツをインベントリに入れた状態で右クリックして清掃を行ってください。%n§7《§4組立機§7／Assembler》§4 で追加の素材とクラフトすることで、汚れの溜まらないフルブロックのソーラーパネルを作成することもできます。
 
 # Quest: Power of the Sun ULV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADpg.name=§6§l太陽の力 ULV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADpg.desc=次に作れるソーラーパネルはULVのものです。8 EU/tを発電します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADpg.name=§9§nパワー・オブ・サン ULV
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADpg.desc=次に作れるソーラーパネルはULV電圧のものです。発電量は8 EU/tです。
 
 # Quest: Power of the Sun 1x1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADpw.name=§9§nパワー・オブ・サン §l1x1
@@ -14665,8 +14593,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAERw.name=§a§nさらにもっとコン�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAERw.desc=十分な量の金を手に入れられたなら、 §7《§r金チェスト§7／Gold Chest》§r を作成し、ストレージ容量を9x9に拡張できます。%n%n[note]§7《§3鉄チェスト§7／Iron Chest》§3 の容量に満足できませんか？%n§7《§3チェストアップグレード "鉄 -> 金"§7／Iron to Gold Chest Upgrade》§3 を使用して、既存の鉄チェストを金チェストへ強化することもできます。[/note]
 
 # Quest: Moron's Guide to Better Trees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.name=おバカでもわかる木の品種改良ガイド
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=Forestryの木にはさまざまな特性があります。有用な特性を持つ木を手に入れたら、その特性を他の木の種に交配で受け継がせられます。こうして、果実の種類も含め、望む特性をすべて兼ね備えた究極の木を手に入れられます！機械を作れるなら、Gendustryで遺伝子を抽出することもできます。%n%n[warn]チョウはラグの原因になるので、Forestryの木の交配は屋内か地下で行ってください。[/warn]%n%nクエストのためには、雑種ではなく「純血」の種を交配する必要があることを覚えておいてください。交雑は、良い種をすべて手に入れてからにした方がいいでしょう。%n%n木の交配を速めるには、チョウが逃げられないよう木を囲み、範囲と受粉速度に優れた特性を持つハチを交配しましょう。余裕があればフレームもあります。アルヴェアリーを作れるなら、より正確に行いたい場合はふるいも役立つかもしれません。ハチかチョウのどちらかが必要で、木同士では受粉しません。%n%n木には次の特性があります:%n§2苗木/繁殖力§r: 壊した葉から苗木が得られる確率。バイオマスなどの用途に使うのに良いです。バルサ、グーズベリー、スイートガムが狙い目です。%n%n対立遺伝子  ドロップ率%n最低   1%%%nより低い    2.5%%%n低       3.5%%%n平均 5%%%n高      10%%%n%n[warn]成熟/成長[/warn]: 苗木が木に育つ速さ。すぐに伐採して原木にするつもりなら重要です。クロミキイチゴが最速です。%n%n対立遺伝子    時間%n最遅  10%nより遅い   7%n遅      5%n平均 4%n速      3%nより速い   2%n最速  ?%n%n§d高さ§r: 木がどれだけ高く育つかを決めます。ジャイアントセコイアが最良ですが、少々大き§oすぎる§rかもしれません。%n%n対立遺伝子    値%n最小  25%%%nより小さい   50%%%n小      75%%%n平均 100%%%n大    125%%%nより大きい   150%%%n最大  175%%%n巨大  BIG%n%n§b太さ§r: 木の幅。太い木ほど葉と原木が多くなりますが、育て始めるのにより多くの苗木が必要です。すべての苗木は同じ種で同じ太さである必要があります。北西の角の苗木が新しい木の能力値を決め、木を成長させるには骨粉をそこに使う必要があります。ここでもジャイアントセコイアが最良です。%n%n対立遺伝子/サイズ%n1x1%n2x2%n3x3%n4x4%n%n収穫量: 壊した葉から果実が得られる確率。オーチャードアップルとチリペッパーが最良です。%n%n対立遺伝子  ドロップ率%n最低   2.5%%%nより低い    5%%%n低       10%%%n平均 20%%%n高       30%%%nより高い    ?%%%n%n§6樹液量§r: 2つのことを決めます: (1) 葉の上で果実が熟す速さ、(2) Forestryの発酵槽で苗木が生み出すバイオマスの量。ゲームの1tickごとに、果実のついた葉ブロックは1段階熟す確率があり、樹液量の値が高いほど熟す確率も高くなります。蜂蜜やフルーツジュースを使うと発酵槽の出力を増やせます。ブルーマホーとレッドメープルが最良です。NEIは解析済みの苗木（とおそらく雑種も）の発酵槽のレシピを表示しません。%n%n対立遺伝子  樹液量  熟す速さ%n最低    0.10          1x%nより低い     0.20          2x%n低        0.30          3x%n平均  0.40          4x%n高        0.60          6x%nより高い    0.80          8x%n最高   1.00         10x%n%n対立遺伝子  発酵槽のバイオマス（水）%n最低    50mB%nより低い     100mB%n低        150mB%n平均  200mB%n高        300mB%n%n[warn]耐火性[/warn]: 木材に適用されます。これを持つのはコーストとジャイアントセコイアだけです。%n%n§7効果§r: 木では使われないので、どれもなしです。%n%n以下は他のいくつかのパラメータについての詳しい情報です:%n%n§2成長§r: シピリの木は光の代わりに熱帯を持ち、温度90%%〜190%%、湿度90%%〜200%%のバイオームでしか交配できず、温度120%%〜190%%、湿度90%%〜200%%でしか育ちません。他のすべての木は育つのに光が必要なだけです。%n%n[note]縄張り/土壌[/note]: すべての木が平均を持っていますが、それが何を意味するのかはわかりません。おそらく、結局使われなかった下記に関係するものです。%n%n§3耐性§r: 砂の上に植えられるかどうか。これを持つのはデザートアカシアとグランディディエバオバブだけです。特性は「平原」か「平原、砂漠」のどちらかです。%n%n§5対応§r: 理論上どんな種類の果実をつけられるか。種によって決まります。木の果実の特性に何が表示されていても、この特性に挙げられた科の果実しか生み出せません。Extra Trees Modの木には4種すべてに対応するものがいくつかありますが、Forestry自体のものにはありません。%n%n§a果実§r: どの果実や木の実を生み出すかを決めます。果実/木の実ごとに異なる利点があります:%nプラムとチェリープラムはフルーツジュースを100Lしか生み出しませんが、液体抽出機や圧搾機で60%%の確率でマルチを生み出します。%nパパイヤはフルーツジュースを600L生み出しますが、マルチを生み出す確率は10%%しかありません。%nココナッツは種子油を300L生み出しますが、マルチを生み出す確率は25%%しかありません。%n果実/木の実を得るために葉ブロックを壊さなくて済むよう、Forestryのマルチファームを使いましょう。手動果樹園に設定し、先にすべてを配置してください。%n%n§b科§r: 果実の特性に挙げられた果実がどの科か、つまり仁果、核果、木の実、ジャングルのどれかを示します。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.name=サルでもわかるより良い木の交配
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=Forestryの木にはさまざまな特性があります。有用な特性を持つ木を手に入れたら、その特性を他の樹種へ交配で移せます。こうして、欲しい特性をすべて詰め込んだ究極の木が作れます。果実の種類まで含めてです！機械が作れるなら、Gendustryで遺伝子を取り出すこともできます。%n%n[warn]蝶はラグの原因になるので、Forestryの樹木交配は屋内か地下で行ってください。[/warn]%n%nクエストでは、雑種ではなく「純種」が必要です。良い種を全部揃えてから、特性の掛け合わせに進むのがよいでしょう。%n%n交配を速くするには、蝶が逃げられないよう木を囲い、活動範囲と受粉速度の良い蜂を用意してください。余裕があれば巣枠も使えます。大型養蜂箱が作れるなら、§7《§r大型養蜂箱用篩§7／Alveary Sieve》§rもより正確な交配の助けになります。蜂か蝶のどちらかが必要で、木同士では受粉しません。%n%n木には次の特性があります:%n§2苗木ドロップ率／繁殖力§r: 葉を壊したときに苗木が出る確率です。バイオマスなどへの加工向きです。バルサ、セイヨウスグリ、モミジバフウが狙い目です。%n%n特性値    §l §rドロップ率%n最低     §l  §r1%%%n低い     §l  §r2.5%%%n少し低い   3.5%%%n平均     §l  §r5%%%n少し高い   10%%%n%n[warn]成長速度[/warn]: 苗木が木になるまでの速さです。すぐ原木用に伐るなら重要です。クロミキイチゴが最速です。%n%n特性値    §l §r時間%n最遅     §l  §r10%n遅い     §l  §r7%n少し遅い   5%n平均     §l  §r4%n少し速い   3%n速い     §l  §r2%n最速     §l  §r?%n%n§d高さ§r: 木の高さを決めます。セコイアオスギが最良ですが、少し§o大きすぎる§rかもしれません。%n%n特性値     §l  §r値%n最少      §l   §r25%%%n小さい     §l  §r50%%%n少し小さい   75%%%n平均      §l   §r100%%%n少し大きい   125%%%n大きい     §l  §r150%%%n最大      §l   §r175%%%n巨大      §l   §rBIG%n%n§b太さ§r: 木の幅です。太いほど葉と原木は増えますが、成長開始に必要な苗木も増えます。苗木はすべて同じ種・同じ太さである必要があります。北西角の苗木が新しい木のステータスを決め、骨粉を与えて成熟させる場所でもあります。ここでもセコイアオスギが最良です。%n%n特性値／サイズ%n1x1%n2x2%n3x3%n4x4%n%n果実収穫量: 葉を壊したときに果実が出る確率です。セイヨウリンゴとトウガラシが最良です。%n%n特性値    §l §rドロップ率%n最低     §l  §r2.5%%%n低い     §l  §r5%%%n少し低い   10%%%n平均     §l  §r20%%%n少し高い   30%%%n高い     §l  §r?%%%n%n§6樹液量§r: 次の2つを制御します。(1) 葉上の果実が熟す速さ、(2) Forestryの発酵槽で苗木から得られるバイオマス量。果実付きの葉は毎ゲームtick、1段階熟す確率を持ち、樹液量が高いほど熟しやすくなります。発酵槽の出力はハチミツや果汁で増やせます。ブルーマホーとアメリカハナノキが最良です。分析済みの苗木は、おそらく雑種も含めて、発酵槽のレシピがNEIに出ません。%n%n特性値    §l §r樹液量   熟成速度%n最低     §l  §r0.10    §l  §r1x%n低い     §l  §r0.20     §l §r2x%n少し低い   0.30     §l §r3x%n平均     §l  §r0.40     §l §r4x%n少し高い   0.60     §l §r6x%n高い     §l  §r0.80     §l §r8x%n最高     §l  §r1.00    §l  §r10x%n%n特性値    §l §r発酵槽のバイオマス(水)%n最低     §l  §r50mB%n低い     §l  §r100mB%n少し低い   150mB%n平均     §l  §r200mB%n少し高い   300mB%n%n[warn]耐火性[/warn]: 木材に付きます。セコイアとセコイアオスギだけが持ちます。%n%n§7効果§r: 木では使われないため、どれもなしです。%n%nその他のパラメータについて:%n%n§2必要環境§r: グリーンハートは光ではなく熱帯で、温度90%%〜190%%・湿度90%%〜200%%のバイオームでのみ交配でき、成長には温度120%%〜190%%・湿度90%%〜200%%が必要です。他の木は光があれば育ちます。%n%n[note]活動範囲／最適環境[/note]: すべての木が平均です。それが何を意味するかは不明です。おそらく後述の特性と関係する未使用の項目でしょう。%n%n§3育成可能環境§r: 砂に植えられるかどうかです。キャメルソーンとアフリカバオバブだけが持ちます。特性は平原、または平原・砂漠です。%n%n§5果樹タイプ§r: 理論上どの系統の果実を付けられるかです。種で決まります。果物特性に何と出ていても、この特性に載った系統の果実しか付きません。Extra Treesには4系統すべてに対応する木がいくつかありますが、Forestry本体にはありません。%n%n§a果物§r: 付ける果実やナッツを決めます。種類ごとの利点は次のとおりです:%nスモモとベニバスモモは果汁が100Lしか出ませんが、液体抽出機や圧搾機で60%%の確率でマルチが出ます。%nパパイヤは果汁600Lですが、マルチが出る確率は10%%だけです。%nココナッツは種油300Lですが、マルチが出る確率は25%%だけです。%n葉を壊さずに果実やナッツを取るなら、Forestryのマルチファームを使い、果樹園に設定してからすべてを置いてください。%n%n§b果物タイプ§r: 果物特性に載っている果実が、リンゴ・スモモ・ナッツ・カカオ豆のどの系統かを示します。
 
 # Quest: Kinetic Power HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEcQ.name=§5§n動力の利用 §lHV
@@ -14854,7 +14782,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYA.desc=クリーンルームの壁を�
 
 # Quest: E_TOO_MANY_KEYS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.name=§9§nエラー_キーが多すぎます
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=エラー: キー操作が多すぎて104キーボードには収まりません。%n%nこのModpackには多くのキー操作があります。キー操作が重複して割り当てられるのを防ぐため、デフォルトではほとんどが設定されていません。また、NEIのキーバインドはインベントリ左下の NEI Config から設定する必要があることに注意してください。%n%n以下はデフォルトで利用できるキー操作の一部です:%n%n%n§2§lBetterQuesting§r%nGRAVE - §7クエストブックを開きます%n%n§5§lDraconic Evolution§r%nV - §7持っているアイテムを視点先のブロックに配置します%n%n§3§lJourneyMap§r%nB - §7ウェイポイントを作成します§r%nCtrl+B - §7ウェイポイントマネージャーを開きます§r%nJ - §7フルスクリーンマップを開きます§r%n= - §7ズームイン(ミニマップでも機能します)§r%n- - §7ズームアウト§r%n%n§d§lShare Where I am§r%nInsert - §7他プレイヤーにも見える一時的なビームを視点先に設置します§r%nShift+Insert - §7他プレイヤーにも見える一時的なビームを§n現在位置§r§7に設置します§r%nCtrl+Insert - §7視点先の位置をチャットで共有します§r%nCtrl+Shift+Insert - §7現在位置をチャットで共有します§r%n%n§9§lWaila§r - 視点先のブロックやMobの情報を表示するModです%nNUMPAD1 - §7HUDの表示/非表示を切り替えます§r%nNUMPAD3 - §7視点先のブロックのレシピを表示します§r%nNUMPAD4 - §7視点先のブロックのクラフト用途を表示します§r%n%n%n[note]非標準のキー配列を利用している場合、GTNHのJava17-25バージョンを使用することで、キーバインドに特定のキーを割り当てられるようになるかもしれません。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=エラー: キー操作が多すぎて104キーボードには収まりません。%n%nこのModpackには多くのキー操作があります。キー操作が重複して割り当てられるのを防ぐため、デフォルトではほとんどが設定されていません。%n%n以下はデフォルトで利用できるキー操作の一部です:%n%n%n§2§lBetterQuesting§r%nGRAVE - §7クエストブックを開きます%n%n§5§lDraconic Evolution§r%nV - §7持っているアイテムを視点先のブロックに配置します%n%n§3§lJourneyMap§r%nB - §7ウェイポイントを作成します§r%nCtrl+B - §7ウェイポイントマネージャーを開きます§r%nJ - §7フルスクリーンマップを開きます§r%n= - §7ズームイン(ミニマップでも機能します)§r%n- - §7ズームアウト§r%n%n§d§lShare Where I am§r%nInsert - §7他プレイヤーにも見える一時的なビームを視点先に設置します§r%nShift+Insert - §7他プレイヤーにも見える一時的なビームを§n現在位置§r§7に設置します§r%nCtrl+Insert - §7視点先の位置をチャットで共有します§r%nCtrl+Shift+Insert - §7現在位置をチャットで共有します§r%n%n§9§lWaila§r - 視点先のブロックやMobの情報を表示するModです%nNUMPAD1 - §7HUDの表示/非表示を切り替えます§r%nNUMPAD3 - §7視点先のブロックのレシピを表示します§r%nNUMPAD4 - §7視点先のブロックのクラフト用途を表示します§r%n%n%n[note]非標準のキー配列を利用している場合、GTNHのJava17-25バージョンを使用することで、キーバインドに特定のキーを割り当てられるようになるかもしれません。[/note]
 
 # Quest: Safety First
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.name=§c§n安全第一
@@ -15243,6 +15171,10 @@ betterquesting.quest.5pXaevjTR-atLo3tdEZMEw.desc=説明なし
 betterquesting.quest.87VYEeyaTWGSnRhRwAhrLw.name=トリガー: ロケットシャトル スキップ
 betterquesting.quest.87VYEeyaTWGSnRhRwAhrLw.desc=説明なし
 
+# Quest: Trigger: The Roots of Magic
+betterquesting.quest.89FPlXAUS1iUHJlEg0iK7Q.name=トリガー: 魔術の「根」源
+betterquesting.quest.89FPlXAUS1iUHJlEg0iK7Q.desc=説明なし
+
 # Quest: Trigger: Naquadria Skip
 betterquesting.quest.8EErMy6nSaORxRLGLEKZMQ.name=トリガー: ナクアドリア スキップ
 betterquesting.quest.8EErMy6nSaORxRLGLEKZMQ.desc=説明なし
@@ -15491,11 +15423,49 @@ betterquesting.quest.xcpJ6bs3R-i9KuADhiHOXw.desc=説明なし
 betterquesting.quest.xirTmg1QQo6Ix9Z2Ezl4EQ.name=Trigger: ストーン・リリー - チュートリアルスキップ
 betterquesting.quest.xirTmg1QQo6Ix9Z2Ezl4EQ.desc=
 
+# Quest: Trigger: Twilight Portal Skip
+betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.name=Trigger: Twilight Portal Skip
+betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.desc=
+
 # Quest: Trigger: Rocket Tier 8 Skip
 betterquesting.quest.zDoZ8PcTSFWF8Jh5diM0_Q.name=トリガー: ロケット Tier 8 スキップ
 betterquesting.quest.zDoZ8PcTSFWF8Jh5diM0_Q.desc=説明なし
-
-# ===== Twist Space Technology =====
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.name=ラポトロニック・エネルギー貯蔵ユニット
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.desc=L.E.S.U.はGregTechで今でも利用可能な最古の機械の1つです。起源はMinecraft 1.3.Xですが、このModpackに合うよう作り直されています。LESUケーシングをほぼ無限に追加でき、巨大なエネルギー貯蔵になります。バッテリーの中に住むこともできるかもしれません。%n%n[note]追伸: ひどい性能なので作らないでください。いつか誰かが作り直すか強化してくれるかもしれません。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.name=L.E.S.U.アップグレード - LV Tier
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.desc=LESUのどこかにこれだけのセルを追加すると、ULVからLVにアップグレードされます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.name=L.E.S.U.アップグレード - MV Tier
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.desc=さらにセルを追加すると、貯蔵容量が増えるだけでなく、MV電圧も使えるようになります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.name=L.E.S.U.アップグレード - HV Tier
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.desc=HV Tierへのアップグレードには、まず1スタックを超えるケーシングが必要です。ケーシングが増えれば、エネルギーも容量も増えます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.name=L.E.S.U.アップグレード - EV Tier
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.desc=LESUケーシング約8スタックで、このアップグレードによりLESUでEV電圧が使えるようになります。ここまでは簡単です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.name=L.E.S.U.アップグレード - IV Tier
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.desc=LESUケーシング24スタック。インベントリには収まりますが、作るのはまた別の問題です。%n%n[note]インベントリを空けたくなければ、十分な数が揃ったらチェックボックスにチェックを入れてください。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.name=L.E.S.U.アップグレード - LuV Tier
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.desc=LESUが提供できる最高の電圧Tierに到達するには、さらにLESUケーシングを追加する必要があります。合計8193個のケーシング（以下のすべてのアップグレードとこの追加分）で、LuVの入力電圧が使えるようになります。%n%n[note]そうしてもいいのですが、自動クラフトが終わったらチェックボックスにチェックを入れるだけでいいかもしれません。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=ネットワークカードを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.desc=ビットコイン6枚でネットワークカードを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.name=Tier 1ワイヤレスネットワークカードを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5w.desc=ビットコイン12枚でTier 1ワイヤレスネットワークカードを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.name=Tier 1メモリーを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6A.desc=ビットコイン4枚でTier 1メモリチップ2枚を売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.name=Tier 1グラフィックカードを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6Q.desc=ビットコイン4枚でTier 1グラフィックカードを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.name=ケーブルを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG6w.desc=ビットコイン2枚でケーブル16本を売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.name=Tier 1スクリーンを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7A.desc=ビットコイン3枚でTier 1スクリーンを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.name=Tier 1ハードドライブを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7Q.desc=ビットコイン8枚でTier 1ハードドライブを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.name=フロッピーディスクを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7g.desc=ビットコイン1枚でフロッピーディスクを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.name=キーボードを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG7w.desc=ビットコイン2枚でキーボードを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.name=Tier 1マイクロチップを購入
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8A.desc=ビットコイン2枚でTier 1マイクロチップを売ってあげましょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.name=コインの両替
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG8Q.desc=ドージコイン32枚をビットコイン1枚に換えましょう。
 betterquesting.questline._-aiEKuQSJy_zPlDW08sDA.name=Twist Space Technology
 betterquesting.questline._-aiEKuQSJy_zPlDW08sDA.desc=§cTwist Space Technology クエストブックページ%n%n§4§f§c%n%n§f執筆・管理: §6Aditya%n%n§f協力: §dAnnie Penndragon
 betterquesting.quest.y_5DY6ztRdSchZ-nYQrTPw.name=本当のツイスト核融合

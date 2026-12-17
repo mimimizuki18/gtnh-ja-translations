@@ -16,7 +16,6 @@ ic2.blockRTGenerator2=RTG POWARZ 2
 ic2.blockKineticGenerator2=KINETIC POWA 2
 
 ic2.HydrofluoricAcid=産業用濃フッ化水素酸入りセル
-ic2.SulfurDioxide=二酸化硫黄入りセル
 ic2.SulfuricApatite=硫酸燐灰石混合物入りセル
 ic2.SulfurousAcid=亜硫酸入りセル
 
@@ -24,17 +23,15 @@ ic2.HydrogenChloride=産業用濃塩化水素
 ic2.LithiumHydroxide=水酸化リチウム入りセル
 ic2.SulfuricLithium=硫酸リチウム混合物入りセル
 
-ic2.UraniumHexaFluoride=六フッ化ウラン入りセル
-ic2.ThoriumTetraFluoride=四フッ化トリウム入りセル
-ic2.UraniumTetraFluoride=四フッ化ウラン入りセル
-
 
 ic2.itemArmorHazmatHelmetEx=発展型防護ヘルメット
 ic2.itemArmorHazmatChestplateEx=発展型防護スーツ
 ic2.itemArmorHazmatLeggingsEx=発展型防護レギンス
 ic2.itemArmorRubBootsEx=発展型防護ブーツ
-
-# ===== IndustrialCraft 2 (based on Citringo's translation, revised for GTNH) =====
+ic2.SulfurDioxide=二酸化硫黄入りセル
+ic2.UraniumHexaFluoride=六フッ化ウラン入りセル
+ic2.ThoriumTetraFluoride=四フッ化トリウム入りセル
+ic2.UraniumTetraFluoride=四フッ化ウラン入りセル
 ic2.itemCellEmpty=空のセル
 ic2.itemCellLava=溶岩入りセル
 ic2.itemCellWater=水入りセル

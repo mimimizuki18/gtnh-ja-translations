@@ -37,5 +37,3 @@ tcnodetracker.node.deletehint=%s のマークを削除
 tcnodetracker.key.togglenode=オーラ節オーバレイの切り替え
 tcnodetracker.tracked=追跡中: %s
 tcnodetracker.iswaypoint=ウェイポイントを有効化
-
-

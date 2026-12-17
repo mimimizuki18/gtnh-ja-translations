@@ -258,7 +258,6 @@ ttresearch.page.GOLEM_CONNECTOR.2=また、別のブロックで右クリック�
 ttresearch.page.GOLEM_CONNECTOR.3=便宜上、このブロックの取り扱い方については、外部リンクでドキュメントを用意している。ここでEnterキーを押すとページが開く。<BR><BR>残念ながら、これは一部のシステムにおいて機能しない。ページが開かなかった場合は、Webブラウザで"vazkii.us/tt/docs.php"と入力すること。
 # Note: For people who localize the mod. If you have custom documentation, feel free to include in your PR a
 # link to it and the short URL (see above) you want for it on my website and I'll add it.
-ttresearch.webpage.peripherals=https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation
 
 # -- GASEOUS ILLUMINAE
 ttresearch.name.GASEOUS_LIGHT=気化したイルミナエ

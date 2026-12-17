@@ -78,7 +78,9 @@ sodium.options.use_vertex_objects.tooltip=頂点データがどのように描�
 sodium.options.use_block_face_culling.name=ブロック面のカリング
 sodium.options.use_block_face_culling.tooltip=有効にすると、カメラに面しているブロックの側面だけが描画用に送信されます。これにより、描画処理の非常に早い段階で多数のブロック面を削除でき、メモリー帯域幅とGPUの処理時間を削減できます。リソースパックによってはこの設定によって不具合が発生する場合があるため、ブロックに穴が開いているように見える場合は無効にしてください。
 sodium.options.use_compact_vertex_format.name=コンパクトな頂点フォーマット
-sodium.options.use_compact_vertex_format.tooltip=有効にすると、よりコンパクトな頂点フォーマットがチャンクの描画に使用されます。特に内蔵型グラフィックカードにおいて、グラフィックに関するメモリー使用量と帯域幅の必要量が大幅に削減されますが、位置とテクスチャの座標属性の精度が低下するため、一部のリソースパックでZファイティングが発生する可能性があります。
+sodium.options.use_compact_vertex_format.tooltip=有効にすると、よりコンパクトな頂点フォーマットがチャンクの描画に使用されます。特に内蔵型グラフィックカードにおいて、グラフィックに関するメモリ使用量と帯域幅の必要量が大幅に削減されますが、位置とテクスチャの座標属性の精度が低下するため、一部のリソースパックでZファイティングが発生する可能性があります。シェーダーパックやVertex Pullingが有効になっている場合は使えません。
+sodium.options.use_vertex_pulling.name=Vertex Pulling
+sodium.options.use_vertex_pulling.tooltip=If enabled, a smaller vertex format will be used for rendering chunks, which reduces graphics memory usage, especially with a shader pack.\n\nNot available on Direct3D 12.
 sodium.options.use_fog_occlusion.name=霧のオクルージョン
 sodium.options.use_fog_occlusion.tooltip=有効にすると、霧のエフェクトで完全に隠れると判断されたチャンクは描画されなくなり、パフォーマンスが向上します。霧のエフェクトがより強い場合(水中など)、より劇的な改善が期待できますが、場合によっては空と霧の間に望ましくないビジュアルアーティファクトが発生する可能性があります。
 sodium.options.use_entity_culling.name=エンティティのカリング
@@ -89,8 +91,12 @@ sodium.options.use_particle_culling.name=パーティクルのカリング
 sodium.options.use_particle_culling.tooltip=有効にすると、視認できる位置にあると判断されたパーティクルのみが描画されます。これにより、付近に多くのパーティクルがある場合、フレームレートが大幅に向上します。
 sodium.options.animate_only_visible_textures.name=視認できるテクスチャだけをアニメーションさせる
 sodium.options.animate_only_visible_textures.tooltip=有効にすると、視認できる位置にあると判断されたアニメーションテクスチャのみが更新されます。特に重いリソースパックの場合、ハードウェアによっては、フレームレートを大幅に向上させることができます。一部のテクスチャがアニメーションされない問題が発生した場合は、この設定を無効にしてください。
-sodium.options.translucency_sorting.name=透過性のソート
-sodium.options.translucency_sorting.tooltip=有効にすると、透過される地形(水、色付きガラス、氷)と透過されるタイルエンティティが後ろから前に正しくソートされるようになります。無効にすると透過ブロックが多い場合にパフォーマンスが向上しますが、アーティファクトが発生する原因となります。この設定を変更するとチャンクが再読み込みされます。
+sodium.options.translucency_mode.name=Translucency Sorting
+sodium.options.translucency_mode.tooltip=Fast sorts translucent terrain (water, stained glass, ice) and translucent tile entities back to front so overlapping layers draw correctly. Fancy also draws translucent terrain, translucent tile entities, particles, weather and clouds into separate layers that blend correctly over one another; it uses more video memory and GPU time and has no effect with a shader pack. Off is fastest but causes layering artifacts. Changing this reloads chunks.
+sodium.options.use_hidden_fluid_culling.name=Fluid & Gas Culling
+sodium.options.use_hidden_fluid_culling.tooltip=Culls quads from fluids and gases that the player can't typically see.
+sodium.options.block_entities_before_translucent_terrain.name=Tile Entities Before Translucent Terrain
+sodium.options.block_entities_before_translucent_terrain.tooltip=If enabled, translucent tile entities are drawn before translucent terrain (water, stained glass, ice), so that the latter does not hide the former behind it. Tile Entities in front of terrain may hide the terrain, and glows in front of terrain may appear behind it. Always on with Fancy translucency sorting.
 sodium.options.cpu_render_ahead_limit.name=CPUの描画前処理の制限
 sodium.options.cpu_render_ahead_limit.tooltip=CPUがGPUに対して最大で何フレーム先まで処理を進められるかを指定します。低い値を設定すると入力の遅延が抑えられ、高い値を設定するとフレームタイムの不均一さが軽減されます。値が低すぎたり高すぎたりすると、フレームレートが不安定になることがあります。0に設定すると無効になります。SDL-GPU バックエンドはこの設定を無視し、独自のバックプレッシャーを適用します。
 sodium.options.cpu_render_ahead_limit.value=%s フレーム
@@ -196,6 +202,9 @@ options.iris.saveCompiledShaders.unsupported=Your graphics driver cannot save co
 options.iris.saveCompiledShaders.progress=Compiling Shaders
 options.iris.saveCompiledShaders.progressStep=Shader folder %s of %s: %s
 options.iris.saveCompiledShaders.baseFolder=(default shaders)
+options.iris.shaderSettingsInScreenshots.on=Screenshot Settings: ON
+options.iris.shaderSettingsInScreenshots.off=Screenshot Settings: OFF
+options.iris.shaderSettingsInScreenshots.tooltip=Saves the shader pack settings inside F2 screenshots. Drop a screenshot on this screen to load them.
 options.iris.back=戻る
 options.iris.reset=リセット
 options.iris.reset.tooltip=すべての設定をリセットし、適用しますか?
@@ -244,6 +253,7 @@ options.dynamiclights.entities.disableall=全て無効
 options.dynamiclights.entities.enableshown=Enable Shown
 options.dynamiclights.entities.disableshown=Disable Shown
 
+options.angelica.mods.page=Mods
 options.angelica.search.no_results=一致するオプションがありません
 options.angelica.fontconfig=フォント設定...
 options.angelica.fontconfig.title=フォント設定
@@ -400,6 +410,12 @@ sodium.options.use_render_pass_optimization.tooltip=スプライトの透明度�
 
 options.angelica.aggressiveChunkLoading=アグレッシブなチャンク読込
 options.angelica.aggressiveChunkLoading.tooltip=周囲のチャンクの読み込みが完了しているかに関わらず、読み込まれたチャンクを即座に描画するようになります。描画距離の境界付近にあるチャンクの体感的な読込み速度が向上します。これにより描画されたチャンクは、付近のチャンクが読み込まれると自動的に再構築されます。描画距離が短いサーバーにおいて有用です。
+options.angelica.menuBlur=Menu Blur
+options.angelica.menuBlur.tooltip=Blurs the world behind open menus like the inventory or the pause menu. Chat is never blurred. Excluded menus and background colors can be changed in the Angelica config.
+options.angelica.menuBlurRadius=Menu Blur Strength
+options.angelica.menuBlurRadius.tooltip=How strong the menu blur is. Higher values blur more.
+options.angelica.menuBlurFadeTime=Menu Blur Fade Time
+options.angelica.menuBlurFadeTime.tooltip=How long the menu blur takes to fade in after a menu opens. 0 shows it instantly.
 angelica.debug.verbose.on=Verbose F3: shown
 angelica.debug.verbose.off=Verbose F3: hidden
 angelica.debug.group.rendering=Rendering
@@ -508,13 +524,13 @@ angelica.debug.entry.minecraft.visualize_solid_faces.tooltip=Tints solid block f
 angelica.debug.entry.minecraft.visualize_water_levels.tooltip=Shows nearby water volumes with their flow level from 1 to 8
 angelica.debug.entry.minecraft.visualize_entity_supporting_block.tooltip=Outlines the block each nearby grounded entity stands on; yours is red, others green
 angelica.debug.entry.angelica.chunk_minimap.tooltip=Small map of chunk render states in the corner
-angelica.debug.chunk_borders.on=Chunk borders: shown
-angelica.debug.chunk_borders.off=Chunk borders: hidden
-angelica.debug.help.options=F3 + F6 = Edit debug options
-angelica.debug.help.hitboxes=F3 + B = Show hitboxes
-angelica.debug.help.chunk_borders=F3 + G = Show chunk borders
-angelica.debug.help.verbose=F3 + V = Verbose renderer info
-angelica.debug.help.graphs=Alt + F3 = FPS and TPS graphs
+angelica.debug.chunk_borders.on=チャンク境界: 表示
+angelica.debug.chunk_borders.off=チャンク境界: 非表示
+angelica.debug.help.options=F3 + F6 = デバッグ設定の編集
+angelica.debug.help.hitboxes=F3 + B = ヒットボックスの表示
+angelica.debug.help.chunk_borders=F3 + G = チャンク境界の表示
+angelica.debug.help.verbose=F3 + V = 詳細なレンダラー情報
+angelica.debug.help.graphs=Alt + F3 = FPSとTPSのグラフ
 options.angelica.texteffects.rgb_colors=RGBカラー
 options.angelica.texteffects.rgb_colors.tooltip=次の構文による16進数カラーを有効化: %s
 options.angelica.texteffects.gradients=グラデーション
@@ -533,7 +549,8 @@ options.angelica.texteffects.ampersand_conversion=アンパサンドの変換
 options.angelica.texteffects.ampersand_conversion.tooltip=レンダリング時に %s プレフィックスコードをフォーマットコードに変換します
 
 sodium.options.multidraw_mode.name=マルチドローのモード
-sodium.options.multidraw_mode.tooltip=地形の描画において描画コマンドのディスパッチをどのように行うか制御します。§l直接§rではglMultiDrawElementsBaseVertexを使用します(デフォルト、GL 3.2+)。§l間接§rではGPU間接レンダリング(GL 4.3+)を使用し、一部ハードウェアにおいてCPUのオーバーヘッドを低減する可能性があり、GPU / Hi-Z カリングを使用するには必須です。§l個別§rでは個別のドローコールを送信します。
+sodium.options.multidraw_mode.tooltip=地形の描画において描画コマンドのディスパッチをどのように行うか制御します。§l自動§r (デフォルト) ではあなたのドライバに合ったモードを選びます。§l直接§rではglMultiDrawElementsBaseVertexを使用します(GL 3.2+)。§l間接§rではGPU間接レンダリング(GL 4.3+)を使用し、一部ハードウェアにおいてCPUのオーバーヘッドを低減する可能性があり、GPU / Hi-Z カリングを使用するには必須です。§l個別§rでは個別のドローコールを送信します。
+sodium.options.multidraw_mode.auto=Auto (%s)
 sodium.options.multidraw_mode.direct=直接
 sodium.options.multidraw_mode.indirect=間接
 sodium.options.multidraw_mode.individual=個別
@@ -544,3 +561,5 @@ sodium.options.upload_method.buffer_subdata=バッファサブデータ
 sodium.options.upload_method.map_buffer=マップバッファ範囲
 sodium.options.enable_deferred_batching.name=パーティクルバッチ処理
 sodium.options.enable_deferred_batching.tooltip=パーティクルをinstanced quadとして描画するか、インスタンシングが利用できない場合に描画を統合するかを決めます。パーティクルが正しくレンダリングされない場合は、無効にしてください。
+sodium.options.translucency_sorting.name=透過性のソート
+sodium.options.translucency_sorting.tooltip=有効にすると、透過される地形(水、色付きガラス、氷)と透過されるタイルエンティティが後ろから前に正しくソートされるようになります。無効にすると透過ブロックが多い場合にパフォーマンスが向上しますが、アーティファクトが発生する原因となります。この設定を変更するとチャンクが再読み込みされます。

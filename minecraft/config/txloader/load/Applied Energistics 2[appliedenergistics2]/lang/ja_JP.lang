@@ -46,6 +46,9 @@ tile.appliedenergistics2.BlockSkyStone.SmallBrick.name=スカイストーン小�
 tile.appliedenergistics2.BlockSkyChest.name=スカイストーンチェスト
 tile.appliedenergistics2.BlockSkyChest.Block.name=滑らかなスカイストーンチェスト
 tile.appliedenergistics2.BlockSkyCompass.name=隕石探知コンパス
+gui.appliedenergistics2.CompassMode=Search mode: %s
+gui.appliedenergistics2.CompassSkyStone=Sky Stone
+gui.appliedenergistics2.CompassToggle=Shift + right-click to switch search mode
 tile.appliedenergistics2.BlockCraftingMonitor.name=クラフティングモニター
 tile.appliedenergistics2.BlockCraftingStorage.name=§61k§r  クラフティングストレージ
 tile.appliedenergistics2.BlockCraftingStorage4k.name=§e4k§r クラフティングストレージ
@@ -162,6 +165,7 @@ chat.appliedenergistics2.WirelessInOtherDim=%d §e「%d§e」§rはディメン�
 chat.appliedenergistics2.WirelessHighlighterPrefix=無線
 chat.appliedenergistics2.WirelessHighlighterNetworkPrefix=ネットワーク §e「%s§e」§rの無線 -
 chat.appliedenergistics2.WirelessHighlighterColorPrefix=ネットワーク §e「%s§e」§rの無線（色 §e「%s§e」§r） -
+chat.appliedenergistics2.CableSwapped=ケーブルを換装しました: %s → %s
 chat.appliedenergistics2.ControllerAnimation=コントローラーのアニメーション: %s
 
 # Creative Tabs
@@ -326,6 +330,8 @@ gui.appliedenergistics2.StoredItems=貯蔵アイテム
 gui.appliedenergistics2.StoredStacks=格納スタック
 gui.appliedenergistics2.Terminal=ターミナル
 gui.appliedenergistics2.InterfaceTerminal=インターフェースターミナル
+gui.appliedenergistics2.InterfaceUpgrades=Upgrades
+chat.appliedenergistics2.InterfaceUpgradeRemovalBlocked=Remove the patterns from the rows that would be disabled before removing this capacity card.
 gui.appliedenergistics2.InterfaceTerminalHint=インターフェースターミナル上で表示/非表示
 gui.appliedenergistics2.PatternOptimization=パターンの最適化を許可
 gui.appliedenergistics2.PatternOptimizationHint=このインターフェースのパターンを、パターン最適化装置が変更できるようにします。
@@ -492,9 +498,32 @@ gui.appliedenergistics2.CPUAllowAll=すべて
 gui.appliedenergistics2.CPUOnlyAllowNonPlayer=プレイヤー以外からのみ
 gui.appliedenergistics2.CPUOnlyAllowPlayer=プレイヤーからのみ
 gui.appliedenergistics2.CPUSourcePlayer=要求者
+gui.appliedenergistics2.CPUPriority=Priority
+gui.appliedenergistics2.CPUPriorityHint=§7Shift+scroll to change, Ctrl+Shift for steps of 10
 gui.appliedenergistics2.CPUSourceMachineRequested=機械からの要求
 gui.appliedenergistics2.UpgradesInstalled=装着済みのアップグレード
 gui.appliedenergistics2.FakeUpgrade=次のアップグレードを装着しているのと同じ動作をします:
+gui.appliedenergistics2.PatternTargetsTitle=Send to interface
+gui.appliedenergistics2.PatternTargetsMatch=Compatible
+gui.appliedenergistics2.PatternTargetsUnknown=Unknown
+gui.appliedenergistics2.PatternTargetsNotReady=Not formed
+gui.appliedenergistics2.PatternTargetsCardFromInventory=Full: installs a Pattern Capacity Card from your inventory
+gui.appliedenergistics2.PatternTargetsCardFromNetwork=Full: installs a Pattern Capacity Card from the network
+gui.appliedenergistics2.PatternTargetsNone=No confirmed target for this pattern
+gui.appliedenergistics2.PatternTargetsShowUnconfirmed=Show unconfirmed targets
+gui.appliedenergistics2.PatternTargetsHideUnconfirmed=Hide unconfirmed targets
+gui.appliedenergistics2.PatternTargetsFreeSlots=Free slots: %s
+gui.appliedenergistics2.PatternTargetsClick=Click to put the pattern here
+gui.appliedenergistics2.PatternTargetsNeedsCard=+ capacity card
+gui.appliedenergistics2.PatternTargetsConflictTitle=A pattern for this output already exists
+gui.appliedenergistics2.PatternTargetsConflictOutput=Already have: %s
+gui.appliedenergistics2.PatternTargetsSameRecipe=Same recipe
+gui.appliedenergistics2.PatternTargetsOtherRecipe=Different recipe
+gui.appliedenergistics2.PatternTargetsExtract=Extract
+gui.appliedenergistics2.PatternTargetsExtractTooltip=Takes the existing pattern into your inventory
+gui.appliedenergistics2.PatternTargetsMore=+%s more
+gui.appliedenergistics2.PatternTargetsHasSame=already has it
+gui.appliedenergistics2.PatternTargetsHasSameTooltip=This interface already holds the same pattern
 
 gui.appliedenergistics2.NetworkBytesDetails=ネットワークのバイト数詳細
 gui.appliedenergistics2.Items=アイテム
@@ -540,7 +569,7 @@ gui.appliedenergistics2.GuiWirelessKitNameFieldDesc=ワールド内のコネク�
 
 gui.appliedenergistics2.GuiDimensionalCoord=§cX: %s§r,§aY: %s§r,§9Z: %s§r,§5ディメンション: %s
 gui.appliedenergistics2.GuiDimensionalCoordShort=§c%s§r, §a%s§r, §9%s§r, §5%s
-gui.appliedenergistics2.GuiDimensionalCoordNoDim=§cX: %s§r,§aY: %s§r,§9Z: %s
+gui.appliedenergistics2.GuiDimensionalCoordNoDim=§cX: %s§r, §aY: %s§r, §9Z: %s
 gui.appliedenergistics2.GuiDimensionalCoordShortNoDim=§c%s§r, §a%s§r, §9%s
 
 gui.appliedenergistics2.itemMEStackPacketDesc1=システムへの搬入で余ったもの
@@ -590,6 +619,11 @@ gui.tooltips.appliedenergistics2.ItemName=アイテム名
 gui.tooltips.appliedenergistics2.ResetDiagnostics=診断データをリセット
 gui.tooltips.appliedenergistics2.ResetStats=ダブルクリックで診断データをリセット
 gui.tooltips.appliedenergistics2.CPUName=CPU名
+gui.tooltips.appliedenergistics2.CPUPriority=Priority
+gui.tooltips.appliedenergistics2.CPUPriorityDisplay=Priority Display
+gui.tooltips.appliedenergistics2.CPUPriorityDisplay_Badge=Badge before the CPU name
+gui.tooltips.appliedenergistics2.CPUPriorityDisplay_Compact=Small number in the row corner
+gui.tooltips.appliedenergistics2.CPUPriorityDisplay_Off=Hidden, tooltip only
 gui.tooltips.appliedenergistics2.NumberOfStorageMemory=ストレージメモリーの量
 gui.tooltips.appliedenergistics2.NumberOfCoProcessors=コプロセッサーの数
 gui.tooltips.appliedenergistics2.CPUCrafting=クラフトの進捗
@@ -691,6 +725,7 @@ gui.tooltips.appliedenergistics2.SearchStringTooltip=右クリックで検索バ
 gui.tooltips.appliedenergistics2.SaveSearchString=検索文を保存する
 gui.tooltips.appliedenergistics2.SaveSearchStringYes=はい
 gui.tooltips.appliedenergistics2.SaveSearchStringNo=いいえ
+gui.tooltips.appliedenergistics2.SaveSearchStringSelect=Yes, select all
 gui.tooltips.appliedenergistics2.DoublePattern=パターンを2倍化
 gui.tooltips.appliedenergistics2.DoublePatternHint=可能であれば入出力のアイテム数を2倍にする。Shiftを押しながらだと8倍になる。右クリックをすると1/2倍、1/8倍になる。ホイールクリックすると倍率を変更できる。
 gui.tooltips.appliedenergistics2.DoublePatterns=パターンを2倍
@@ -948,6 +983,7 @@ waila.appliedenergistics2.IOBusSpeed=速度: %s %s/t
 
 # Baubles Extended
 slot.Terminal=§aターミナル§7
+slot.PortableCellWorkbench=§aPortable Cell Workbench§7
 
 waila.appliedenergistics2.wireless.connected=%sと接続中
 waila.appliedenergistics2.wireless.connected.multiple=%s 台の無線に接続中（Shiftで詳細）
@@ -1135,6 +1171,7 @@ item.appliedenergistics2.ToolNetherQuartzWrench.name=ネザークォーツのレ
 
 item.appliedenergistics2.ItemPaintBall.name=ペイントボール
 item.appliedenergistics2.ToolPortableCell.name=ポータブルセル
+item.appliedenergistics2.ToolPortableCellWorkbench.name=Portable Cell Workbench
 item.appliedenergistics2.ToolNetworkTool.name=ネットワークツール
 item.appliedenergistics2.ToolAdvancedNetworkTool.name=発展型ネットワークツール
 item.appliedenergistics2.ToolChargedStaff.name=チャージスタッフ
@@ -1246,6 +1283,18 @@ commands.ae2.ProfilerFailedDim=そのディメンションはありません
 commands.ae2.ToggleFullAccess=セキュリティターミナルの設定を無視して、OPがAEに完全にアクセスできるかを切り替えます
 commands.ae2.ToggleDebugTiming=デバッグ用のティック管理ログを切り替えます
 commands.ae2.ToggleDebugPathfinding=経路探索のデバッグログを切り替えます
+commands.ae2.PatternTargets=Checks the encoded pattern in your hand against every interface (CRIB included) of the grid you look at, or of the grid at [x y z]. Add "list" to print each interface, "x100" to run the check 100 times.
+commands.ae2.PatternTargetsNoPattern=Hold an encoded pattern
+commands.ae2.PatternTargetsAverage=%s runs, average: %s µs, best: %s µs
+commands.ae2.PatternTargetsResult=Interfaces: %s, distinct keys: %s, match: %s, no match: %s, unknown: %s, time: %s µs
+commands.ae2.PatternTargetsEntry=%s at %s %s %s: %s, free slots: %s
+commands.ae2.PatternTargetsMatch=match
+commands.ae2.PatternTargetsNoMatch=no match
+commands.ae2.PatternTargetsUnknown=unknown
+commands.ae2.PatternTargetsNotReady=machine not formed
+commands.ae2.PatternTargetsConflict=Already in %s at %s %s %s, slot %s: %s
+commands.ae2.PatternTargetsSameRecipe=same recipe
+commands.ae2.PatternTargetsOtherRecipe=different recipe
 
 # Achievements
 achievement.ae2.Compass=隕石ハンター
@@ -1314,6 +1363,7 @@ key.cycle_controller_animation.desc=コントローラーの標準アニメー�
 key.container_interaction.desc=容器アイテムの操作
 key.wireless_extra_action.desc=無線の追加操作
 key.wireless_mode_switch.desc=無線のモード切り替え
+key.open_portable_cell_workbench.desc=Open Portable Cell Workbench
 
 # NEI
 nei.options.keys.gui.pattern_view=パターンを表示

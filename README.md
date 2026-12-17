@@ -1,11 +1,11 @@
-# GTNH 2.9.0 日本語化パック（非公式）
+# GTNH 2.9.3 日本語化パック（非公式）
 
-GT New Horizons 2.9.0 用の日本語化ファイル一式です。
+GT New Horizons 2.9.3 用の日本語化ファイル一式です。
 公式の日本語訳 [GTNH-Translations](https://github.com/GTNewHorizons/GTNH-Translations) をベースに、未翻訳部分の追加や用語の統一を行っています。
 
 ## 対象バージョン
 
-- GT New Horizons **2.9.0**
+- GT New Horizons **2.9.3**（2.9.0 で使う場合は [2.9.0-r5](https://github.com/mimimizuki18/gtnh-ja-translations/releases/tag/2.9.0-r5) をどうぞ）
 - 必要なもの: TX Loader（GTNH に同梱）
 
 ## 内容
@@ -16,11 +16,12 @@ GT New Horizons 2.9.0 用の日本語化ファイル一式です。
 | GregTech 系（GT, TecTech, BartWorks, GT++ など） | 用語の統一、未訳の追加、マルチブロックのツールチップ（`forceload/gregtech/lang/ja_JP/tooltip/*.md`） |
 | クエストブック | 用語の統一、TST 関連の追加 |
 | IC2 | 未訳の追加 |
-| Twist Space Technology (TST) 0.8.0 | 全訳 |
-| Programmable Hatches 0.2.1p7 | 全訳（説明文の一部は jar への追加が必要。下記参照） |
+| Amazing Trophies | トロフィーの名前（`config/amazingtrophies/lang`） |
+| Twist Space Technology (TST) 0.8.6 | 全訳 |
+| Programmable Hatches 0.2.1p14 | 全訳（説明文の一部は jar への追加が必要。下記参照） |
 | [123Technology](https://github.com/CallmeSHaobe/123Technology) 2.2.1.4 | 全訳＋クエストライン（GTNH には同梱されていない追加MOD。入れていなければ何も起きません） |
 
-`load/GregTech[ic2]/lang/en_US.lang` と `load/Twist Space Technology[gtnhcommunitymod]/lang/en_US.lang` は、
+`load/GregTech[ic2]/lang/en_US.lang` は、
 NEI の「翻訳しない（英語表示）」モードで英語名が正しく出るようにするための英語ファイルです。
 
 ## 導入方法
@@ -28,6 +29,8 @@ NEI の「翻訳しない（英語表示）」モードで英語名が正しく�
 1. ゲームを終了します。
 2. このリポジトリの `minecraft/config` フォルダを、インスタンスの `.minecraft/config` に上書きコピーします。
    （`.minecraft/config/txloader/...` に入ればOKです）
+   以前の版を入れている場合は、先に `.minecraft/config/txloader/forceload/gregtech/lang/ja_JP/tooltip` フォルダを消してください。
+   古い説明文が残ると、新しい説明文より優先されてしまいます。
 3. ゲームの言語を「日本語」にします。
 
 ### Programmable Hatches の説明文（任意）

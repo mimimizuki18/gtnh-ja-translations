@@ -87,7 +87,7 @@ tile.blockTranslucent.name=光る琥珀
 
 # BiblioCraft
 item.BiblioGlasses.name=愛書家の眼鏡
-item.seatBack.name=Seat Back
+item.seatBack.name=背もたれ
 tile.BiblioBookcase.name=収納本棚
 tile.BiblioBorderlessPainting.name=絵画用額縁
 tile.BiblioCase.name=ショーケース
@@ -118,67 +118,6 @@ tile.BiblioWorkbench.name=おしゃれな作業台
 tile.BookcaseFilled.name=収納本棚
 
 # BiblioWoodsBoP
-item.seatBack.name=Seat Back
-tile.BiblioWoodBookcase.name=Bookcase
-tile.BiblioWoodcase.name=Case
-tile.BiblioWoodClock.name=Clock
-tile.BiblioWooddesk.name=Desk
-tile.BiblioWoodFancySign.name=Fancy Sign
-tile.BiblioWoodFancyWorkbench.name=Fancy Workbench
-tile.BiblioWoodlabel.name=Label
-tile.BiblioWoodMapFrame.name=Map Frame
-tile.BiblioWoodPaintingT0.name=Painting Frame
-tile.BiblioWoodPaintingT1.name=Painting Frame
-tile.BiblioWoodPaintingT2.name=Painting Frame
-tile.BiblioWoodPaintingT3.name=Painting Frame
-tile.BiblioWoodPaintingT4.name=Painting Frame
-tile.BiblioWoodpotshelf.name=Potion Shelf
-tile.BiblioWoodrack.name=Tool Rack
-tile.BiblioWoodSeat.name=Seat
-tile.BiblioWoodshelf.name=Shelf
-tile.BiblioWoodtable.name=Table
-
-# BiblioWoodsForestry
-item.seatBack.name=Seat Back
-tile.BiblioWoodClock.name=Clock
-tile.BiblioWoodClock2.name=時計
-tile.BiblioWoodFancySign.name=Fancy Sign
-tile.BiblioWoodFancySign2.name=おしゃれな看板
-tile.BiblioWoodFancyWorkbench.name=Fancy Workbench
-tile.BiblioWoodFancyWorkbench2.name=おしゃれな作業台
-tile.BiblioWoodFstBookcase.name=収納本棚
-tile.BiblioWoodFstBookcase2.name=収納本棚
-tile.BiblioWoodFstcase0.name=ショーケース
-tile.BiblioWoodFstcase1.name=ショーケース
-tile.BiblioWoodFstdesk.name=書斎机
-tile.BiblioWoodFstdesk2.name=書斎机
-tile.BiblioWoodFstlabel.name=ラベル
-tile.BiblioWoodFstlabel2.name=ラベル
-tile.BiblioWoodFstpotshelf.name=ポーション棚
-tile.BiblioWoodFstpotshelf2.name=ポーション棚
-tile.BiblioWoodFstrack.name=ツールラック
-tile.BiblioWoodFstrack2.name=ツールラック
-tile.BiblioWoodFstshelf.name=アイテム棚
-tile.BiblioWoodFstshelf2.name=アイテム棚
-tile.BiblioWoodFsttable.name=テーブル
-tile.BiblioWoodFsttable2.name=テーブル
-tile.BiblioWoodMapFrame.name=Map Frame
-tile.BiblioWoodMapFrame2.name=地図用額縁
-tile.BiblioWoodPaintingT0.name=Painting Frame
-tile.BiblioWoodPaintingT0b.name=絵画用額縁
-tile.BiblioWoodPaintingT1.name=Painting Frame
-tile.BiblioWoodPaintingT1b.name=絵画用額縁
-tile.BiblioWoodPaintingT2.name=Painting Frame
-tile.BiblioWoodPaintingT2b.name=絵画用額縁
-tile.BiblioWoodPaintingT3.name=Painting Frame
-tile.BiblioWoodPaintingT3b.name=絵画用額縁
-tile.BiblioWoodPaintingT4.name=Painting Frame
-tile.BiblioWoodPaintingT4b.name=絵画用額縁
-tile.BiblioWoodSea2t.name=腰掛け
-tile.BiblioWoodSeat.name=Seat
-
-# BiblioWoodsNatura
-item.seatBack.name=背もたれ
 tile.BiblioWoodBookcase.name=収納本棚
 tile.BiblioWoodcase.name=ショーケース
 tile.BiblioWoodClock.name=時計
@@ -197,6 +136,36 @@ tile.BiblioWoodrack.name=ツールラック
 tile.BiblioWoodSeat.name=腰掛け
 tile.BiblioWoodshelf.name=アイテム棚
 tile.BiblioWoodtable.name=テーブル
+
+# BiblioWoodsForestry
+tile.BiblioWoodClock2.name=時計
+tile.BiblioWoodFancySign2.name=おしゃれな看板
+tile.BiblioWoodFancyWorkbench2.name=おしゃれな作業台
+tile.BiblioWoodFstBookcase.name=収納本棚
+tile.BiblioWoodFstBookcase2.name=収納本棚
+tile.BiblioWoodFstcase0.name=ショーケース
+tile.BiblioWoodFstcase1.name=ショーケース
+tile.BiblioWoodFstdesk.name=書斎机
+tile.BiblioWoodFstdesk2.name=書斎机
+tile.BiblioWoodFstlabel.name=ラベル
+tile.BiblioWoodFstlabel2.name=ラベル
+tile.BiblioWoodFstpotshelf.name=ポーション棚
+tile.BiblioWoodFstpotshelf2.name=ポーション棚
+tile.BiblioWoodFstrack.name=ツールラック
+tile.BiblioWoodFstrack2.name=ツールラック
+tile.BiblioWoodFstshelf.name=アイテム棚
+tile.BiblioWoodFstshelf2.name=アイテム棚
+tile.BiblioWoodFsttable.name=テーブル
+tile.BiblioWoodFsttable2.name=テーブル
+tile.BiblioWoodMapFrame2.name=地図用額縁
+tile.BiblioWoodPaintingT0b.name=絵画用額縁
+tile.BiblioWoodPaintingT1b.name=絵画用額縁
+tile.BiblioWoodPaintingT2b.name=絵画用額縁
+tile.BiblioWoodPaintingT3b.name=絵画用額縁
+tile.BiblioWoodPaintingT4b.name=絵画用額縁
+tile.BiblioWoodSea2t.name=腰掛け
+
+# BiblioWoodsNatura
 
 # BiomesOPlenty
 item.ancientStaff.name=古の杖

@@ -114,8 +114,9 @@ mm.gui.smart_copy.off=オフ
 mm.info.error.out_of_eu=マターマニピュレーターはエネルギー不足です。
 mm.info.error.could_not_place=残り%sブロックを配置できませんでした。
 mm.info.finished_placing=ブロックの設置が完了しました。
-mm.info.warning.could_not_find=アイテムが見つかりません、%dブロックは一時的にスキップされます。
+mm.info.warning.could_not_find=アイテムが見つかりません、%sブロックは一時的にスキップされます。
 mm.info.warning.of_item=  %s x %s
+mm.info.analyzed=Analyzed %s blocks
 mm.info.placed_remaining=%sブロック設置しました (残り%s)
 mm.info.warning.only_message=ブロックで警告 %s, %s, %s: %s
 mm.info.warning.with_block=ブロックで警告 %s, %s, %s (%s): %s
@@ -187,6 +188,7 @@ mm.info.error.cannot_extract_while_qc_on=QCが稼働しているとき、アイ�
 mm.info.error.too_many_upgrades=アップグレードを過剰に導入しようとしました: 過剰分は消去しました (これはバグです、報告してください)
 mm.info.error.could_not_place_blocks=クラッシュしたため、ブロックを設置できませんでした。詳細はログを参照してください。
 mm.info.missing=%s%s: %s%s%s (%s%s%s missing)
+mm.info.work_pending=Waiting for other builds
 
 mm.direction.down=下
 mm.direction.east=東
@@ -215,6 +217,8 @@ mm.enum.uplink_status.ok=Ok
 mm.enum.uplink_status.no_plasma=プラズマ不足
 mm.enum.uplink_status.ae_offline=MEネットワークに接続できません
 mm.enum.uplink_status.no_hatch=MEハッチがありません
+
+mm.scanner.uplink.stored_plasma=Stored Plasma: %s EU
 
 mm.enum.what.corners=頂点
 mm.enum.what.edges=辺
@@ -326,3 +330,8 @@ mm.tooltip.moving.cut_b=切り取り元の座標B: %s
 mm.tooltip.exchanging.removable=除去可能なブロック: %s
 mm.tooltip.exchanging.replacing=置き換え先のブロック: %s
 mm.tooltip.cable=ケーブル: %s
+
+# Quantum Uplink
+gt.blockmachines.hatch.mmuplink.me.name=Quantum Uplink ME Connector Hatch
+gt.blockmachines.hatch.mmuplink.me.tooltip=Quantum Uplink ME connector hatch.\nChange ME connection behavior by right-clicking with wire cutter.\nClear all stored plans and cancel all jobs by right-clicking with a screw driver.
+gt.blockmachines.multimachine.mmuplink.name=Matter Manipulator Quantum Uplink

@@ -1,3 +1,5 @@
+bq_standard.nei.title=BetterQuesting
+
 bq_standard.task.retrieval=入手タスク
 bq_standard.task.optional_retrieval=任意タスク
 bq_standard.task.crafting=クラフトタスク
@@ -64,6 +66,8 @@ bq_standard.importer.hqm_quest.name=HQMクエストインポート
 bq_standard.importer.hqm_quest.desc=Json形式のHQMのクエストデータをインポートします。奇妙なことにHQMはJson出力後に番号付けをするため、クエストの依存関係等でクエスト間に他のクエストへの参照が含まれる場合、エラーが発生する可能性があります。
 
 item.bq_standard.loot_chest.name=報酬チェスト
+
+bq_standard.nei.quest_placeholder=クエスト - %s
 
 bq_standard.tooltip.fixed_loot=報酬セット: %s
 bq_standard.tooltip.fixed_loot_size=%s個のアイテムを含む
