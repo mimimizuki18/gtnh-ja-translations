@@ -9950,7 +9950,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=この部分では、アダプ�
 
 # Quest: Online Shopping?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=オンラインショッピング - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=What do I use all of these bitcoins for??%n%nComplete this quest to unlock OpenComputers trades in the Vending Machine. %n%nPut Bitcoins in the machine input to buy parts, or trade 32 Dogecoins for 1 Bitcoin if you run out.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=このビットコイン、いったい何に使えばいいの？？%n%nこのクエストを完了すると、自動販売機でOpenComputersの取引が解放されます。%n%nマシンの入力にビットコインを入れて部品を買いましょう。足りなくなったら、ドージコイン32枚をビットコイン1枚と交換できます。
 
 # Quest: Cable Camouflage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH0A.name=ケーブルの迷彩
@@ -12015,7 +12015,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLQ.desc=少し探索すると、上に�
 
 # Quest: Welcome to the End!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.name=ジ・エンドへようこそ！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=Welcome to the End! And more importantly, Hardcore Ender Expansion.%n%nIf you've already fought the Ender Dragon, you'll have noticed that the fight itself was challenging, far more than usual. Though much of the island may be destroyed, have no worry, there are plenty of End blobs out there for you to gather ore or endstone from.%n%nFirst, you will want to gather some End Powder, a key catalyst for most of HEE. Any means of flight is also highly recommended.%n%nHint: Press the P key (unless you rebound it) for a key list of information about HEE related stuff. Once you've looked through it you'll realize you need knowledge in order to unlock pages. Looking at blocks or items or certain things will also grant you knowledge. Consuming Knowledge Notes will also grant you knowledge points. Here are some for you to get started on. Good luck!%n%nYou can also search for the Adventurer's Diary for some lore if you want.%n%n[note]PS: Hold shift and whack the egg with a vanilla sword to get it to drop.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=ジ・エンドへようこそ！そしてもっと重要なのは、Hardcore Ender Expansionへようこそ。%n%nすでにエンダードラゴンと戦ったなら、戦い自体が通常よりはるかに手ごわかったことに気づいたでしょう。島の大部分が破壊されているかもしれませんが、心配無用です。鉱石やエンドストーンを集められるエンドの塊はたくさんあります。%n%nまず、HEEのほとんどで重要な触媒となるエンドパウダーを集めたいところです。何らかの飛行手段も強く推奨します。%n%nヒント: Pキー（割り当てを変えていなければ）を押すと、HEE関連の情報のキーリストが表示されます。目を通すと、ページを解放するには知識が必要だと分かるでしょう。ブロックやアイテム、特定のものを見ることでも知識が得られます。知識のメモを消費しても知識ポイントが得られます。手始めにいくつかどうぞ。幸運を祈ります！%n%n望むなら、伝承を求めて冒険家の日誌を探すこともできます。%n%n[note]追伸: Shiftを押しながらバニラの剣で卵を叩くとドロップします。[/note]
 
 # Quest: Dragon Essence Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLw.name=ドラゴンエッセンスの祭壇
