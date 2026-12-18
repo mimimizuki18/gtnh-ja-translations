@@ -1,0 +1,3 @@
+ナナイトが有機回路を構築できるようになります
+ウエットウエアとバイオウエアの回路基板のレシピを解放します
+#include:gregtech:pcb-factory-upgrade

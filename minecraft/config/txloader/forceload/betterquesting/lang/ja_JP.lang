@@ -622,7 +622,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACGA.desc=§7《§r型 (プレート)§7�
 
 # Quest: How Can I Carry All These Items?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.name=§c§nこんなにたくさんどうやって運ぶんだ？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.desc=最初の §7《§rスチール§7／Steel》§r を作った今、小さな §7《§rバックパック§7／Backpack》§r を作れるようになりました！%n%n36スロットの、チェストよりも少し大きなストレージ容量を持ちます。気に入らない場合でも、後の時代へ進めば更に大きくすることもできるので、作っておいて損はないはずです。%n%nバックパックは最大で4つまでインベントリに入れることができます。%n%nバックパックを背負うと、拾ったアイテムを自動的に収納するよう設定できます。%n%n操作設定から "Open Backpacks" のキーが割り当てられていること、またそれが競合していないことを確認してください。%nこの操作はバックパックを背負っているときのみ、 Shift+<Open Backpacks Key> で機能します。§r%n%nバックパックを手に持った状態でShift+右クリックを押すと、お好きな名前を付けることができます！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.desc=最初の §7《§rスチール§7／Steel》§r を作った今、小さな §7《§rバックパック§7／Backpack》§r を作れるようになりました！%n%n容量は36スロットで、小さなチェストより9スロット多くなっています。後でアップグレードすることもできます。%n%nバックパックは最大で4つまでインベントリに入れて持ち運べます。%n%nバックパックは背負うこともでき、アイテムを自動的に拾うように設定できます。%n操作設定で「バックパックの開閉」にキーを割り当て、ほかのキーと競合していないか確認してください。%nスニークしながらそのキーを押すと背中のスロットの画面が開くので、そこにバックパックを装備します。%n装備した後は、そのキーを押すだけでバックパックが開きます。%n%n名前を変えるには、バックパックを手に持ち、スニークしながら右クリックします。
 
 # Quest: Upgrade of the Upgrade of the...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVA.name=§c§nアップグレードのアップグレードの...
@@ -3781,7 +3781,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKew.desc=多くのTecTechマルチブロ
 
 # Quest: Lasers Solve Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.name=§b§lレーザーはすべてを解決する
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=レーザーハッチは大量のアンペアの電力を送るための上位の手段で、その量はなんと256Aから始まります。1024/4096/16384以上と、そこからさらに続きます。非常に強力なので、いつも§o素晴らしい§rTecTech以外で対応している機械はわずかです: LSC、MBF、EnF、PSS。レーザー真空パイプ、ソースハッチ、ターゲットハッチは塗装するのを忘れずに。また、ソース = 出力、ターゲット = 入力です。レーザー真空パイプは分岐も曲がりもしません。レーザーの向きを変えるには[note]アクティブ変圧器[/note]を使います。後には、レーザー真空ミラーを使ってレーザー真空パイプを曲げられるようになります。ただし分岐はできません。%n%n[note]レーザーハッチは、GUIで動作アンペアを調整できます。[/note]%n%n[warn]非常に高アンペアのハッチを使う際は注意してください。すべてのレーザーハッチには 1EU/s × 最大アンペア の常時電力ロスがあります。例えば、256Aのレーザーソースハッチと256Aのレーザーターゲットハッチは、流れている電力量に関係なく、どちらも256 EU/sを失います。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=レーザーハッチは大量のアンペアの電力を送るための上位の手段で、その量はなんと256Aから始まります。1024/4096/16384以上と、そこからさらに続きます。非常に強力なので、いつも§o素晴らしい§rTecTech以外で対応している機械はわずかです: LSC、発熱炉床（ExH）、EnF、PSS。レーザー真空パイプ、ソースハッチ、ターゲットハッチは塗装するのを忘れずに。また、ソース = 出力、ターゲット = 入力です。レーザー真空パイプは分岐も曲がりもしません。レーザーの向きを変えるには[note]アクティブ変圧器[/note]を使います。後には、レーザー真空ミラーを使ってレーザー真空パイプを曲げられるようになります。ただし分岐はできません。%n%n[note]レーザーハッチは、GUIで動作アンペアを調整できます。[/note]%n%n[warn]非常に高アンペアのハッチを使う際は注意してください。すべてのレーザーハッチには 1EU/s × 最大アンペア の常時電力ロスがあります。例えば、256Aのレーザーソースハッチと256Aのレーザーターゲットハッチは、流れている電力量に関係なく、どちらも256 EU/sを失います。[/warn]
 
 # Quest: Enriched Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.name=§b§n濃縮ナクアダインゴット
@@ -3845,7 +3845,7 @@ betterquesting.quest.J9eklidSTbyHgMgImYT3-g.desc=§2プリズマリン§rを手�
 
 # Quest: Prismarine!? What Do I Need That For?
 betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.name=§b§lプリズマリン！？何に使うの？
-betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.desc=§5§lプリズマリン§rは、海の奥深くにある構造物に由来すると長く噂されてきた古代の素材です。これの作り方を学ぶことは非常に重要で、この物質をさらに探究することで技術の進歩につながるかもしれません。%n%nプリズマリンは、任意タスクで資源ごとに示されているように、いくつかの方法で入手できます:%n%n§31. Botaniaで、§n錬金触媒または錬金の泉§r§3を使って§nネザークォーツ§r§3を直接§nプリズマリン§r§3に変換する%n§r%n§22. §n赤色の藻類バイオマス§r§2と§nケルタスクォーツ§r§2の粉を§nオートクレーブ§rで使う%n§r%n§c3. §n赤色の藻類バイオマス§r§cと§nプリズマティックの巣板§r§cを§nオートクレーブ§rで使う%n§r%nどの方法を選ぶかは完全にあなた次第で、これまでに整えたインフラによります。いずれにせよ、将来かなりの量のプリズマリンが必要になるので、頑丈なセットアップを作っておくのが賢明です。%n%n[warn]ナクアライト絶縁箔を64個持てば、プリズマリンラインのクエストをスキップできます。[/warn]
+betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.desc=§5§lプリズマリン§r は、海の奥深くにある構造物に由来すると長く噂されてきた古代の素材です。作り方を学ぶことは重要で、その性質を探究することで技術の進歩につながるかもしれません。%n%nプリズマリンを入手する方法は2つあります。%n%n§31. Botaniaの錬金触媒または錬金の泉を使って、ネザークォーツを直接§lプリズマリン§r§3に変換する。§r%n%n§22. 赤色の藻類バイオマスに、ケルタスクォーツの粉かプリズマリンクリスタルのどちらかを組み合わせてDim Prismarineを作る。それをレーザー刻印機で加工するとプリズマリンになる。§r%n%nレーザー刻印機の方法を使っていて、さらに手間をかけてプリズマティックのミツバチまで交配しているなら、その巣板をレシピに加えるとプリズマリンの生産量が2倍になります。%n%nこれまでに整えた設備に合う方法を選びましょう。いずれにせよ、プリズマリンを安定して供給できるようにしておいてください。後で大量に必要になります。%n%n[warn]ナクアライト絶縁箔を64個持てば、プリズマリンラインのクエストをスキップできます。[/warn]
 
 # Quest: Prismatic Gas
 betterquesting.quest.Oh_EQhvBQUqHeVcUyifCXQ.name=§b§nプリズマガス
@@ -4565,7 +4565,7 @@ betterquesting.quest.j4pFVWCCSBGZsTyI7wpCYA.desc=大量のエネルギーと量�
 
 # Quest: Eternal Coil Upgrade
 betterquesting.quest.jSgzKTJOTiSm6ArYis30dg.name=§9§l§nエターナルコイルへのアップグレード
-betterquesting.quest.jSgzKTJOTiSm6ArYis30dg.desc=時空を超え、現実を超えて。あなたはかつて存在しなかったものを覗き込み、それをまず液体に、そして固体にしました。あらゆる困難をものともせず、それは安定化されました。それを見つめると、宇宙全体を手のひらに収められるような気がします。%n%nかつてあなたは、宇宙の無限に高密度なサンプルである天上の特異点を通じて、ほぼすべての素材を1つにまとめることができました。しかし、これをDTPFの規模で自動化するのはばかげており、励起テッセラクトの発見がなければ、あなたの進歩は完全に止まっていたでしょう。時空そのものを物理的に具現化するには、まず空間の第4次元を具現化する必要がありました。それがテッセラクト、4次元の立方体です。%n%n立方体！あなたの周りのほとんどすべてのものは立方体でできています。あなたは4次元世界の現実を垣間見ただけですが、それを使ってスペースタイムを凝縮することに成功しました。スペースタイムは自在に成形でき、完全なエターナルの混合物にできます。言うまでもなく、無限に高密度で、無限に安定した多次元素材を維持するには、生きた回路では足りません。%n%nエターナルコイルは現在最終のアップグレードで、13,501 Kに達します。これでDTPFが本当に輝きます！
+betterquesting.quest.jSgzKTJOTiSm6ArYis30dg.desc=時空を超え、現実を超えて。あなたはかつて存在しなかったものを覗き込み、それをまず液体に、そして固体にしました。あらゆる困難をものともせず、それは安定化されました。それを見つめると、宇宙全体を手のひらに収められるような気がします。%n%nかつてあなたは、宇宙の無限に高密度なサンプルである天上の特異点を通じて、ほぼすべての素材を1つにまとめることができました。しかし、これをDTPFの規模で自動化するのはばかげており、励起テッセラクトの発見がなければ、あなたの進歩は完全に止まっていたでしょう。時空そのものを物理的に具現化するには、まず空間の第4次元を具現化する必要がありました。それがテッセラクト、4次元の立方体です。%n%n立方体！あなたの周りのほとんどすべてのものは立方体でできています。あなたは4次元世界の現実を垣間見ただけですが、それを使ってスペースタイムを凝縮することに成功しました。スペースタイムは自在に成形でき、完全なエターナルの混合物にできます。言うまでもなく、無限に高密度で、無限に安定した多次元素材を維持するには、生きた回路では足りません。%n%nエターナルコイルは現在最終のアップグレードで、13,501Kに達します。これでDTPFが本当に輝きます！
 
 # Quest: UIV Superconductors
 betterquesting.quest.kvqtI5rrRrOhi5jhPR-s4A.name=§9§l§nUIV超伝導体
@@ -4887,7 +4887,7 @@ betterquesting.quest.fTEQD_w8TTerm_ETSVcBmA.desc=スターゲイトの骨組み�
 
 # Quest: Simulating a Solar System
 betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.name=§4§l§n太陽系をシミュレートする
-betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=本物とほぼ同じくらい高価でしょう？ご心配なく、このスターゲイトと現在のものは始まりにすぎません。%n%n[note]私たちの旅は現在の終点にたどり着き、UXV、別名EOHの時代に入ります。%n%n時は2023年、ゲームはさらに先へ先へと押し広げられ続けています。EOHが登場し、UXVまでの機械部品も揃いました。マルチブロックには、1tick未満のOC、バッチモード、ボイド保護、そしてクラフティング入力バス、ストッキングハッチ、レベルメンテナーなど数多くのAE2の追加要素を含む、果てしない量のQoLが加わりました。自動化はかつてないほど簡単になりましたが、目標はかつてないほど遠くに置かれました。ナクアダ燃料には多くのTierができ、終盤まで競争力を保ち、（修正された）ダイソンとも張り合えるようになりましたが、最大化したEOHが生み出す膨大な電力（12.8 TEU/t！）には及びません。%n%n当初スターゲイトのレシピは不可能に思え、何百もの最大化したEOHを何か月も稼働させる必要があったため、より現実的に達成できるよういくつか調整が必要でした。これが変更された後、レースが再び始まり、今回は§aJohny709§rと§aGDCloud§rの間で争われました。§aJohny§rは終盤で燃え尽き、§aGDCloud§rは静かな挑戦者§aStarStack§rに追い抜かれ、§a2023年6月26日§rに彼らが最初にこの挑戦を制覇しました。%n%n最初の達成者というだけでなく、この時代はグループランの時代の始まりでもありました。§aBallers Run§r（この時代の幕開けとなった）、§aBee Run§r（NHプロジェクトとその運営全体に幅広い変化をもたらした）、§aCell Run 2§r（当時史上最速のスターゲイト到達ランで、わずか73日。レベルメンテナー管理のラインなど、多くの自動化技術を広めた）といった大規模なランがありました。%n%nさらに、このバージョンでは初めてGTNH Godsを達成したプレイヤーが現れました。3回目のランでスターゲイトに到達するもので、§a2024年6月23日§rに§aCell Run 2§rの一員として§aGDCloud§rが獲得しました。その後このスターゲイトでは他に3人がこの目標を達成しました。§a2024年9月29日§rに§aRamspace§r、そして§a2024年11月17日§rにグループランで§aStaffiX§rと§aserenibyss§rです。%n%n追伸: いつものリストです:%n-HILE、液体シェイパー、工業用オートクレーブなど、多くの新しい処理マルチブロック%n-神々の炉、ブラックホール圧縮機、反物質発電、精密組立機T4%n-DTPFの収束、コンポーネント組立ラインのTierボーナス、メガ真空冷凍機の亜空間冷却、準安定オガネソン用のMK5核融合のスキップ%n-ワイヤレスデータハッチ、ワイヤレス光ハッチ、不確定性解決装置%n-人工宇宙セル、スマートブロッキングモード[/note]
+betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=本物とほぼ同じくらい高価でしょう？ご心配なく、このスターゲイトと現在のものは始まりにすぎません。%n%n[note]私たちの旅は現在の終点にたどり着き、UXV、別名EOHの時代に入ります。%n%n時は2023年、ゲームはさらに先へ先へと押し広げられ続けています。EOHが登場し、UXVまでの機械部品も揃いました。マルチブロックには、1tick未満のOC、バッチモード、ボイド保護、そしてクラフティング入力バス、ストッキングハッチ、レベルメンテナーなど数多くのAE2の追加要素を含む、果てしない量のQoLが加わりました。自動化はかつてないほど簡単になりましたが、目標はかつてないほど遠くに置かれました。ナクアダ燃料には多くのTierができ、終盤まで競争力を保ち、（修正された）ダイソンとも張り合えるようになりましたが、最大化したEOHが生み出す膨大な電力（12.8 TEU/t！）には及びません。%n%n当初スターゲイトのレシピは不可能に思え、何百もの最大化したEOHを何か月も稼働させる必要があったため、より現実的に達成できるよういくつか調整が必要でした。これが変更された後、レースが再び始まり、今回は§aJohny709§rと§aGDCloud§rの間で争われました。§aJohny§rは終盤で燃え尽き、§aGDCloud§rは静かな挑戦者§aStarStack§rに追い抜かれ、§a2023年6月26日§rに彼らが最初にこの挑戦を制覇しました。%n%n最初の達成者というだけでなく、この時代はグループランの時代の始まりでもありました。§aBallers Run§r（この時代の幕開けとなった）、§aBee Run§r（NHプロジェクトとその運営全体に幅広い変化をもたらした）、§aCell Run 2§r（当時史上最速のスターゲイト到達ランで、わずか73日。レベルメンテナー管理のラインなど、多くの自動化技術を広めた）といった大規模なランがありました。%n%nさらに、このバージョンでは初めてGTNH Godsを達成したプレイヤーが現れました。3回目のランでスターゲイトに到達するもので、§a2024年6月23日§rに§aCell Run 2§rの一員として§aGDCloud§rが獲得しました。その後このスターゲイトでは他に3人がこの目標を達成しました。§a2024年9月29日§rに§aRamspace§r、そして§a2024年11月17日§rにグループランで§aStaffiX§rと§aserenibyss§rです。%n%n追伸: いつものリストです:%n-HILE、大量固化機、工業用オートクレーブなど、多くの新しい処理マルチブロック%n-神々の炉、ブラックホール圧縮機、反物質発電、精密組立機T4%n-DTPFの収束、コンポーネント組立ラインのTierボーナス、メガ真空冷凍機の亜空間冷却、準安定オガネソン用のMK5核融合のスキップ%n-ワイヤレスデータハッチ、ワイヤレス光ハッチ、不確定性解決装置%n-人工宇宙セル、スマートブロッキングモード[/note]
 
 # Quest: T3 Exo-Foundry
 betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.name=§4§l§nT3エクソファウンドリー
@@ -6670,7 +6670,7 @@ betterquesting.quest.MbFXZcovQ1GRxQCeS2PUuw.desc=黒曜石の樽の携帯版で�
 
 # Quest: Manipulator Upgrades
 betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.name=§8§lマニピュレーターのアップグレード
-betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.desc=マターマニピュレーターを手に入れたので...もっと良くしてみては？%n%nこれらのアップグレードを作れば、使う際のQoLが大幅に向上します。%n%n[note]作る前に、対応するMMのTierに注意してください！[/note]
+betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.desc=マターマニピュレーターを手に入れたので...もっと良くしてみては？%n%nこれらのアップグレードは任意ですが、作っておくと便利になり、QoLが向上します。%n%n[note]作る前に、対応するMMのTierに注意してください！[/note]
 
 # Quest: Obsidian Chest
 betterquesting.quest.QMlw6Z67T5-y_qflA7On2Q.name=§8黒曜石チェスト
@@ -7260,23 +7260,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=この施設は、ロケット�
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§lより良いガラスへのアップグレード、EVガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=ホウケイ酸ガラスの次のTierはチタンです。作れば、バクテリア槽で上位のレシピが使えたり、MBFで上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=ホウケイ酸ガラスの次のTierはチタンです。作れば、バクテリア槽で上位のレシピが使えたり、発熱炉床（ExH）で上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
 
 # Quest: IV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.name=§9§nIVガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=ホウケイ酸ガラスの次のTierはタングステン鋼です。作れば、バクテリア槽で上位のレシピが使えたり、MBFで上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。%n%n[note]追伸: 機械を作るためだけに使いたいなら、トリウム・イットリウムガラスのブロックを確認してください。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=ホウケイ酸ガラスの次のTierはタングステン鋼です。作れば、バクテリア槽で上位のレシピが使えたり、発熱炉床（ExH）で上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。%n%n[note]追伸: 機械を作るためだけに使いたいなら、トリウム・イットリウムガラスのブロックを確認してください。[/note]
 
 # Quest: LuV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.name=§d§nLuVガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=ホウケイ酸ガラスの次のTierはロジウムメッキパラジウムです。作れば、バクテリア槽で上位のレシピが使えたり、MBFで上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=ホウケイ酸ガラスの次のTierはロジウムメッキパラジウムです。作れば、バクテリア槽で上位のレシピが使えたり、発熱炉床（ExH）で上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
 
 # Quest: ZPM Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.name=§b§nZPMガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=ホウケイ酸ガラスの次のTierはイリジウムです。作れば、バクテリア槽で上位のレシピが使えたり、MBFで上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=ホウケイ酸ガラスの次のTierはイリジウムです。作れば、バクテリア槽で上位のレシピが使えたり、発熱炉床（ExH）で上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
 
 # Quest: UV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.name=§2§nUVガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=ホウケイ酸ガラスの次のTierはオスミウムです。作れば、バクテリア槽で上位のレシピが使えたり、MBFで上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=ホウケイ酸ガラスの次のTierはオスミウムです。作れば、バクテリア槽で上位のレシピが使えたり、発熱炉床（ExH）で上位のエネルギーハッチが使えたり、LSCでより良いキャパシターが使えたりします。あるいは単に機械のレシピに使ってもいいでしょう。
 
 # Quest: Bacterial Vat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAQ.name=§6§nバクテリア槽
@@ -7384,11 +7384,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMSA.desc=粉砕工程はインジウム�
 
 # Quest: Infinity Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.name=§6§nインフィニティコイルへのアップグレード
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc="宇宙そのものの猛烈な熱量で溶解させる。"%n%n§7《§rインフィニティ§7／Infinity》§r...%nこの信じ難い物質は、その性質上コイルブロックへの加工は不可能だと信じられてきました。極限の温度下でも驚異的な安定性を示す一方で、その特性ゆえにコイル状への加工ができなかったためです。%n%nしかし積み重なる技術革新の末、あなたはある方法を思いつきました。%nウエットウェア、あるいはより高度なバイオウエアの電子回路を組み込むことで、この物質を"現実"へと固定することに成功しました。あなたが数か月かけて作り上げた回路が"観測者"の役割を果たすことで、このエキゾチックな物質の形状を制御します。%n%nそしてこれからは、この §7《§rインフィニティコイルブロック§7／Infinity Coil Block》§r があなたのマルチブロック装置を見守り続けることでしょう...。%n%n%nインフィニティコイルブロックは11,701Kの熱を生み出せます。%n%n§7《§r電気高炉§7／Electric Blast Furnace》§r へ組み込むこともできますが、 §7《§rメガ・電気高炉§7／Mega Electric Blast Furnace》§r や §7《§r次元超越プラズマフォージ§7／Dimensionally Transcendent Plasma Forge》§r への使用が推奨されます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc="宇宙そのものの猛烈な熱量で溶解させる。"%n%n§7《§rインフィニティ§7／Infinity》§r...%nこの信じ難い物質は、その性質上コイルブロックへの加工は不可能だと信じられてきました。極限の温度下でも驚異的な安定性を示す一方で、その特性ゆえにコイル状への加工ができなかったためです。%n%nしかし積み重なる技術革新の末、あなたはある方法を思いつきました。%nウエットウェア、あるいはより高度なバイオウエアの電子回路を組み込むことで、この物質を"現実"へと固定することに成功しました。あなたが数か月かけて作り上げた回路が"観測者"の役割を果たすことで、このエキゾチックな物質の形状を制御します。%n%nそしてこれからは、この §7《§rインフィニティコイルブロック§7／Infinity Coil Block》§r があなたのマルチブロック装置を見守り続けることでしょう...。%n%n%nインフィニティコイルブロックは11,701Kの熱を生み出せます。%n%n§7《§r電気高炉§7／Electric Blast Furnace》§r へ組み込むこともできますが、 §7《§r発熱炉床§7／Exothermic Hearth》§r や §7《§r次元超越プラズマフォージ§7／Dimensionally Transcendent Plasma Forge》§r への使用が推奨されます。
 
 # Quest: Eternal Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.name=§9§l§nエターナルコイルへのアップグレード
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.desc=時空を超え、現実を超えて。あなたはかつて存在しなかったものを覗き込み、それをまず液体に、そして固体にしました。あらゆる困難をものともせず、それは安定化されました。それを見つめると、宇宙全体を手のひらに収められるような気がします。%n%nかつてあなたは、宇宙の無限に高密度なサンプルであるエターナル・シンギュラリティを通じて、ほぼすべての素材を1つにまとめることができました。しかし、これをDTPFの規模で自動化するのはばかげており、励起テッセラクトの発見がなければ、あなたの進歩は完全に止まっていたでしょう。時空そのものを物理的に具現化するには、まず空間の第4次元を具現化する必要がありました。それがテッセラクト、4次元の立方体です。%n%n立方体！あなたの周りのほとんどすべてのものは立方体でできています。あなたは4次元世界の現実を垣間見ただけですが、それを使ってスペースタイムを凝縮することに成功しました。スペースタイムは自在に成形でき、完全なエターナルの混合物にできます。言うまでもなく、無限に高密度で、無限に安定した多次元素材を維持するには、生きた回路では足りません。%n%nエターナルコイルは現在最終のアップグレードで、13,501 Kに達します。これでDTPFが本当に輝きます！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.desc=時空を超え、現実を超えて。あなたはかつて存在しなかったものを覗き込み、それをまず液体に、そして固体にしました。あらゆる困難をものともせず、それは安定化されました。それを見つめると、宇宙全体を手のひらに収められるような気がします。%n%nかつてあなたは、宇宙の無限に高密度なサンプルであるエターナル・シンギュラリティを通じて、ほぼすべての素材を1つにまとめることができました。しかし、これをDTPFの規模で自動化するのはばかげており、励起テッセラクトの発見がなければ、あなたの進歩は完全に止まっていたでしょう。時空そのものを物理的に具現化するには、まず空間の第4次元を具現化する必要がありました。それがテッセラクト、4次元の立方体です。%n%n立方体！あなたの周りのほとんどすべてのものは立方体でできています。あなたは4次元世界の現実を垣間見ただけですが、それを使ってスペースタイムを凝縮することに成功しました。スペースタイムは自在に成形でき、完全なエターナルの混合物にできます。言うまでもなく、無限に高密度で、無限に安定した多次元素材を維持するには、生きた回路では足りません。%n%nエターナルコイルは現在最終のアップグレードで、13,501Kに達します。これでDTPFが本当に輝きます！
 
 # Quest: Algae Pond
 betterquesting.quest.Ds_ok-hRS2ODJNs3LUP9kw.name=§6§n藻類養殖場
@@ -9949,7 +9949,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=基本的な電力表示
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=この部分では、アダプターの使い方を学びます。例えばEBFのバッテリーバッファの隣に置き、ケーブルでコンピューターに接続します。%n次に、コンピューター上でluaと入力してLUA環境を開きます。ここでは保存やプログラムの試行を気にせずにいろいろ試せます。%n%n「component.list()」と入力すると、componentの.listのすべてのテーブルが表示されます。探しているのはgt_batterybufferです。%n近くにものが多すぎると表示されないことがあり、コンポーネントのリスト全体を検索する方法は初心者には高度すぎます。%n%nでは、それに変数を割り当てましょう。例えば「a = component.gt_batterybuffer」。これで「a」を呼び出して、batteryBufferがどんなメソッドを持っているか確認できます。%nこの例で使うのは「getBatteryCharge」メソッドです。「a.getBatteryCharge(1)」と入力すると、component内のgt_batterybufferの最初のインベントリスロットからgetBatteryChargeメソッドを呼び出します。%n%n2x2のバッテリーバッファを使っているなら、「for i=1, 4 do print(a.getBatteryCharge(i)) end」のように入力できます。%nほら、これですべてのバッテリーのEUの値が見えます。では、これで何ができるでしょう？%n%n「batteryCharge = 0」という変数を作り、「for i=1, 4 do batteryCharge = batteryCharge + a.getBatteryCharge(i) end」としてみてください。%n%nこれでprint(batteryCharge)で合計の充電量が表示されます。これを使ったプログラムの例がこちらです。%n%nテープドライブを入れて「install」と入力し、指示に従ってCにインストールします。それから編集して、テストして、どう動くか理解しましょう。%n%n今のところはこれくらいでいいでしょう。おめでとうございます！実験して学び、できるだけGoogleで調べるのを忘れずに！%nこのクエストラインは将来また更新されますが、今のところはここが良い区切りだと思います。
 
 # Quest: Online Shopping?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=オンラインショッピング - Tier 1
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=オンラインショッピング？
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=このビットコイン、いったい何に使えばいいの？？%n%nこのクエストを完了すると、自動販売機でOpenComputersの取引が解放されます。%n%nマシンの入力にビットコインを入れて部品を買いましょう。足りなくなったら、ドージコイン32枚をビットコイン1枚と交換できます。
 
 # Quest: Cable Camouflage
@@ -10168,7 +10168,7 @@ betterquesting.quest.-IWmYEgKSGi0M7rtP59zaw.desc=1kと同じです。
 
 # Quest: AE Tier 2 Fluid Storage
 betterquesting.quest.0J3hYoBeTpe_OnXMU9zRDA.name=AE Tier 2 流体ストレージ
-betterquesting.quest.0J3hYoBeTpe_OnXMU9zRDA.desc=このプロセッサーを使うと、256k、1024k、4096、16384kの流体ストレージ部品を作れます。%n%nこれらの部品は、アドバンスド流体ストレージハウジングと組み合わせて流体ストレージセルにする必要があります。
+betterquesting.quest.0J3hYoBeTpe_OnXMU9zRDA.desc=このプロセッサーを使うと、256k、1024k、4096k、16384kの流体ストレージ部品を作れます。%n%nこれらの部品は、アドバンスド流体ストレージハウジングと組み合わせて流体ストレージセルにする必要があります。
 
 # Quest: Quantum Entangled Singularities
 betterquesting.quest.0qhnm9tYQfmKHzWPUlb8iw.name=量子もつれ特異点
@@ -15424,7 +15424,7 @@ betterquesting.quest.xirTmg1QQo6Ix9Z2Ezl4EQ.name=Trigger: ストーン・リリ�
 betterquesting.quest.xirTmg1QQo6Ix9Z2Ezl4EQ.desc=
 
 # Quest: Trigger: Twilight Portal Skip
-betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.name=Trigger: Twilight Portal Skip
+betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.name=トリガー: 黄昏の森ポータル スキップ
 betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.desc=
 
 # Quest: Trigger: Rocket Tier 8 Skip

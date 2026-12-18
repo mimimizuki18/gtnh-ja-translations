@@ -1,0 +1,11 @@
+#include:gregtech:nanochip-module
+すべての{yellow:CC}を整理します
+{hr}
+初期設定では、同じ{color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:色}の入力をそれぞれの出力に均等に分けます
+GUIで従うべき{dark_green:「ルール」}を作ると動作を上書きできます
+{dark_green:ルール}は入力の{color-pattern:red,yellow,green,aqua,light_purple:色}（{dark_purple:複数可}）、出力の{color-pattern:red,yellow,green,aqua,light_purple:色}（{dark_purple:複数可}）、供給されるレッドストーン信号、アイテムフィルターで設定できます
+{dark_green:ルール}のすべての条件が満たされると{yellow:CC}が転送されます
+同じ{color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:色}の{yellow:VCO}が複数ある場合、入力された{yellow:CC}をそれらに均等に分けようとします
+{white:データスティック}で{dark_green:ルール}をコピー/ペーストできます
+{hr}
+{light_purple:{italic:全工程のかなめ！}}
