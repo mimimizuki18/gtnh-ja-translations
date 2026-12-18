@@ -9,6 +9,6 @@
 Tier 2にアップグレードすると{color_mode:亜空間冷却}が解放されます
 任意で{color_cold:エキゾチック冷却材}を供給すると{color_mechanic:パーフェクトオーバークロック}を行います
 {color_cold:溶融インフィニティ}を{color_cold:{var:booster_drain} {L}/s}: {color_mechanic:1}
-{color_cold:溶融時空}を{color_cold:{var:booster_drain} {L}/s}: {color_mechanic:2}
+{color_cold:溶融スペースタイム}を{color_cold:{var:booster_drain} {L}/s}: {color_mechanic:2}
 {color_cold:溶融エタニティ}を{color_cold:{var:booster_drain} {L}/s}: {color_mechanic:3}
 {hr}

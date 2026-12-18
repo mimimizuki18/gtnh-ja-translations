@@ -103,7 +103,7 @@ serverutilities.backups.retention_policy=バックアップの保持方針
 serverutilities.backups.compression_level=圧縮レベル
 serverutilities.backups.backup_folder_path=バックアップフォルダーのパス
 serverutilities.backups.additional_backup_files=追加でバックアップするファイル
-serverutilities.backups.backup_buildcraft_zone_maps=Back Up BuildCraft Zone Maps
+serverutilities.backups.backup_buildcraft_zone_maps=BuildCraftのゾーンマップもバックアップ
 serverutilities.backups.use_separate_thread=別スレッドで実行
 serverutilities.backups.prefer_speed_over_backup_consistency=バックアップの一貫性より速さを優先
 serverutilities.backups.display_file_size=ファイルサイズを表示
@@ -132,7 +132,7 @@ serverutilities.debugging.dev_sidebar_buttons=開発者用サイドバーボタ�
 serverutilities.debugging.gui_widget_bounds=GUIウィジェットの境界を表示
 serverutilities.debugging.log_events=イベントのログ
 serverutilities.debugging.log_chunkloading=チャンクロードのログ
-serverutilities.debugging.log_backup_writes=Log Writes During Backups
+serverutilities.debugging.log_backup_writes=バックアップ中の書き込みを記録
 
 serverutilities.login=ログイン
 serverutilities.login.enable_motd=MOTDを有効化
@@ -147,7 +147,7 @@ serverutilities.mixins.farmlandtramplingprotection=耕地の踏み荒らし防�
 
 # Multiplayer Browser "Message of the Day"
 serverutilities.motd=サーバーのMotD
-serverutilities.motd.update_frequency=MotD Update Frequency (Milliseconds)
+serverutilities.motd.update_frequency=MotDの更新間隔（ミリ秒）
 serverutilities.motd.line1=MotDの1行目
 serverutilities.motd.line2=MotDの2行目
 
@@ -162,7 +162,7 @@ serverutilities.world.spawn_dimension=スポーンディメンション
 serverutilities.world.unload_erroring_chunks=エラーのあるチャンクのアンロード
 serverutilities.world.rtp_min_distance=最小 /rtp 距離
 serverutilities.world.rtp_max_distance=最大 /rtp 距離
-serverutilities.world.restore_home_warp_rotation=Restore Home/Warp saved player rotation
+serverutilities.world.restore_home_warp_rotation=ホーム/ワープに保存したプレイヤーの向きを復元
 serverutilities.world.forced_spawn_dimension_time=強制スポーンディメンションの時間
 serverutilities.world.forced_spawn_dimension_weather=強制スポーンディメンションの気候
 serverutilities.world.disable_player_suffocation_damage=プレイヤーの窒息によるダメージの無効化
@@ -615,7 +615,7 @@ serverutilities.lang.homes.not_set=「%s」は不明なホームです！
 serverutilities.lang.homes.cooldown=%sでホームへ移動可能になります！
 serverutilities.lang.homes.limit=これ以上ホームを設定することができません！
 serverutilities.lang.homes.spectator=最初にスペクテイターモードを終了してください！
-serverutilities.lang.homes.cross_dim=You can't teleport to a home located in another dimension!
+serverutilities.lang.homes.cross_dim=別のディメンションにあるホームにはテレポートできません！
 
 # TPA
 serverutilities.lang.tpa.from_to=%s -> %s
@@ -643,7 +643,7 @@ commands.tree_base.available_subcommands=使えるサブコマンド: %s
 # Backup
 cmd.backup_start=サーバーのバックアップを開始しました！
 cmd.backup_stop=サーバーのバックアップを中止しました！
-cmd.backup_stop_pending=Backup work was cancelled, but some of it is still finishing in the background.
+cmd.backup_stop_pending=バックアップ作業は取り消されましたが、一部はまだ裏で終わるのを待っています。
 cmd.backup_end_1=サーバーのバックアップが%sで完了しました！
 cmd.backup_end_2=サーバーのバックアップが%sで完了しました！ (%s)
 cmd.backup_fail=ワールドを保存できませんでした！ (%s)
@@ -677,11 +677,11 @@ cmd.backup_prune_allowance=サイズの許容量: %2$s のうち %1$s を使用�
 cmd.backup_prune_no_allowance=サイズの許容量は設定されていません。
 cmd.backup_prune_limit=保護されたバックアップを削除しないとローテーションのサイズ許容量を満たせません。保護されたバックアップは残します。
 cmd.backup_prune_error=バックアップの整理を飛ばしました: %s
-cmd.backup_prune_legacy_active=retention_policy is unset; legacy retention is active
+cmd.backup_prune_legacy_active=retention_policy が未設定です。従来の保持方式が有効です
 cmd.backup_size=現在のワールドのサイズ: %s、バックアップフォルダーの合計サイズ: %s
 cmd.backup_list_none=バックアップが見つかりませんでした
 cmd.backup_list_error=バックアップを一覧できません: %s
-cmd.backup_list_header=Backups: %s files, %s
+cmd.backup_list_header=バックアップ: %s ファイル、%s
 cmd.backup_list_file=  %s | %s | %s
 cmd.backup_when=%s (%s)
 cmd.backup_age_seconds=%s 秒前

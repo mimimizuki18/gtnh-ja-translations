@@ -1,27 +1,27 @@
 # Test block names
-tile.light_under_stair.name=Directional Shading Test Block
+tile.light_under_stair.name=方向による陰影のテストブロック
 tile.model_test.name=テストブロック
 tile.model_test_tint.name=テストブロック（色付け）
 tile.model_test_tint_mul.name=テストブロック（色付け乗算）
 tile.model_test_lectern.name=書見台のテストブロック
-tile.outline_test_flush_halves.name=Outline Shape Test (Flush Halves)
-tile.outline_test_diagonal_edge.name=Outline Shape Test (Diagonal Edge)
-tile.outline_test_corner_touch.name=Outline Shape Test (Corner Touch)
-tile.outline_test_cross.name=Outline Shape Test (Cross)
-tile.outline_test_nested.name=Outline Shape Test (Nested)
-tile.outline_test_frame.name=Outline Shape Test (Frame)
-tile.outline_test_hopper.name=Outline Shape Test (Hopper)
-tile.outline_test_zero_plate.name=Outline Shape Test (Zero-Thickness Plate)
-tile.outline_test_tiny.name=Outline Shape Test (Tiny Box)
-tile.outline_test_checker.name=Outline Shape Test (Checkerboard)
-tile.outline_test_sphere.name=Outline Shape Test (Sphere)
-tile.outline_test_precision.name=Outline Shape Test (Float Precision)
-tile.outline_test_empty.name=Outline Shape Test (Empty Shape)
-tile.outline_test_slope.name=Outline Shape Test (Slope)
-tile.outline_test_slope_on_slab.name=Outline Shape Test (Slope on Slab)
-tile.outline_test_pyramid.name=Outline Shape Test (Pyramid)
+tile.outline_test_flush_halves.name=外枠の形のテスト（揃った半分）
+tile.outline_test_diagonal_edge.name=外枠の形のテスト（斜めの辺）
+tile.outline_test_corner_touch.name=外枠の形のテスト（角の接触）
+tile.outline_test_cross.name=外枠の形のテスト（十字）
+tile.outline_test_nested.name=外枠の形のテスト（入れ子）
+tile.outline_test_frame.name=外枠の形のテスト（フレーム）
+tile.outline_test_hopper.name=外枠の形のテスト（ホッパー）
+tile.outline_test_zero_plate.name=外枠の形のテスト（厚さゼロの板）
+tile.outline_test_tiny.name=外枠の形のテスト（極小の箱）
+tile.outline_test_checker.name=外枠の形のテスト（市松模様）
+tile.outline_test_sphere.name=外枠の形のテスト（球）
+tile.outline_test_precision.name=外枠の形のテスト（浮動小数点の精度）
+tile.outline_test_empty.name=外枠の形のテスト（空の形）
+tile.outline_test_slope.name=外枠の形のテスト（斜面）
+tile.outline_test_slope_on_slab.name=外枠の形のテスト（ハーフブロック上の斜面）
+tile.outline_test_pyramid.name=外枠の形のテスト（ピラミッド）
 tile.rng_test.name=乱数テストブロック
-tile.rotation_test.name=Face Rotation UVLock Test Block
+tile.rotation_test.name=面の回転UV固定のテストブロック
 tile.weighted_rng_test.name=重み付き乱数テストブロック
 
 # Configuration
@@ -314,5 +314,5 @@ commands.title.times.single=%s のタイトルの表示時間を変更しまし�
 commands.title.icon.single=%s のタイトルのアイコンを変更しました
 
 # Brigadier command errors
-gtnhlib.chat.command.incomplete=Incomplete command
-gtnhlib.chat.command.more_usages=... and %s more
+gtnhlib.chat.command.incomplete=コマンドが不完全です
+gtnhlib.chat.command.more_usages=...ほか %s 件

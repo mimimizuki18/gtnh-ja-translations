@@ -3,6 +3,6 @@
 {white:ニュートロニウム}: {gold:{var:tier_1_para}}
 {red:インフィニティ}: {gold:{var:tier_2_para}}
 {dark_gray:超越金属}: {gold:{var:tier_3_para}}
-{dark_purple:時空}: {gold:{var:tier_4_para}}
+{dark_purple:スペースタイム}: {gold:{var:tier_4_para}}
 {dark_aqua:ユニバーシウム}: {gold:{var:tier_5_para}}
 {hr}

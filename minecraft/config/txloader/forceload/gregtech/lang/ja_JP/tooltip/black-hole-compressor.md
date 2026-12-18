@@ -8,10 +8,10 @@
 安定度が{color_amount:0}になると、ブラックホールは{color_danger:不安定}になります
 ブラックホールが不安定になるとレシピを消失させ、最終的には自ら閉じてしまいます！
 {hr}
-レーザーの後ろのハッチに{color_amount:時空}を{color_amount:1 {L}/s}投入すると、減衰を{bold:停止}できます
-時空の投入で稼いだ時間が合計{color_time:30}秒に達するごとに、毎秒のコストが{color_danger:2倍}になります！
+レーザーの後ろのハッチに{color_amount:スペースタイム}を{color_amount:1 {L}/s}投入すると、減衰を{bold:停止}できます
+スペースタイムの投入で稼いだ時間が合計{color_time:30}秒に達するごとに、毎秒のコストが{color_danger:2倍}になります！
 {color_key:{lang:gt.item.black_hole.collapser.name}}を入れるとブラックホールが閉じます
-安定度を回復して時空のコストをリセットするには、ブラックホールを閉じて新しく開いてください
+安定度を回復してスペースタイムのコストをリセットするには、ブラックホールを閉じて新しく開いてください
 {hr}
 {color_mode:圧縮機は回路20}、{color_mode:ニュートロニウム圧縮機は回路21}を使用します
 {color_tier:電圧}Tierごとに並列処理数{color_parallel:8}

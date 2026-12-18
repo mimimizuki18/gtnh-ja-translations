@@ -132,18 +132,18 @@ beamline.in_pre=マルチブロックのビームライン入力
 beamline.in_pre.hdr=§lマルチブロックのビームライン入力: §r
 beamline.particle=粒子
 beamline.particle.fmt=粒子: §6%s (%s)§r
-beamline.nei.energy_range=Energy: %s-%s eV
+beamline.nei.energy_range=エネルギー: %s-%s eV
 beamline.energy.eV.fmt=エネルギー: §4%s§r eV
 beamline.energy.keV.fmt=エネルギー: §4%s§r keV
-beamline.nei.focus=Focus: %s
-beamline.nei.minimum_focus=Focus: >=%s
+beamline.nei.focus=焦点: %s
+beamline.nei.minimum_focus=焦点: %s以上
 beamline.focus.fmt=フォーカス: §9%s§r
-beamline.nei.amount=Amount: %s
+beamline.nei.amount=量: %s
 beamline.amount.fmt=量: §d%s§r
-beamline.nei.rate=Rate: %s
-beamline.nei.material_energy=Max Material Energy: %s keV
-beamline.nei.particle_energy=Max Particle Energy: %s keV
-beamline.nei.energy_ratio=Energy Ratio: %s
+beamline.nei.rate=レート: %s
+beamline.nei.material_energy=素材の最大エネルギー: %s keV
+beamline.nei.particle_energy=粒子の最大エネルギー: %s keV
+beamline.nei.energy_ratio=エネルギー比: %s
 beamline.temperature=温度
 beamline.temperature.fmt=温度: §4%s§r K
 beamline.coolusage=冷却材使用量
@@ -187,8 +187,8 @@ particle.alpha=アルファ粒子
 
 beamcrafting.energy_A=最小エネルギー 1
 beamcrafting.energy_B=最小エネルギー 2
-beamcrafting.nei.amount_A=Amount 1: %s
-beamcrafting.nei.amount_B=Amount 2: %s
+beamcrafting.nei.amount_A=量1: %s
+beamcrafting.nei.amount_B=量2: %s
 
 tooltip.gtnhlanth.particle.rest_mass=静止質量: %f MeV
 tooltip.gtnhlanth.particle.charge=電荷: %s e
